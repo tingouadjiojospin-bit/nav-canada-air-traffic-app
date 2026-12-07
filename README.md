@@ -69,3 +69,7 @@ Statistics Canada. *Table 23-10-0296-01, Aircraft movements, by class of operati
 
 ---
 **Author:** Jospin Ngouadjio · [GitHub](https://github.com/tingouadjiojospin-bit)
+
+## Author
+
+**Jospin Ngouadjio** - [GitHub](https://github.com/tingouadjiojospin-bit) · [LinkedIn](https://www.linkedin.com/in/jospin-ngouadjio-06255618a)
