@@ -121,7 +121,7 @@ st.markdown(f"""
   <div class="hero-chips">
     <span class="chip">🛬 {n_airports} airports</span>
     <span class="chip">📅 {df['date'].min():%Y} to {last_month:%b %Y}</span>
-    <span class="chip">🤖 Random Forest forecast</span>
+    <span class="chip">📈 Random Forest forecast</span>
     <span class="chip">🧭 K-Means airport types</span>
   </div>
 </div>
@@ -173,13 +173,12 @@ with tab2:
     l12 = a[a['date'] > last_month - pd.DateOffset(months=12)]
     p12 = a[(a['date'] <= last_month - pd.DateOffset(months=12)) & (a['date'] > last_month - pd.DateOffset(months=24))]
     c1, c2, c3, c4 = st.columns(4)
-    c1.metric('Average per month (last 12 months)', f"{l12['total'].mean():,.0f}",
+    c1.metric('Monthly average (12 months)', f"{l12['total'].mean():,.0f}",
               f"{(l12['total'].sum() / p12['total'].sum() - 1) * 100:+.1f}% vs previous year" if len(p12) else None)
     c2.metric('Itinerant share', f"{l12['itinerant'].sum() / l12['total'].sum():.0%}")
     busiest = int(a.groupby(a['date'].dt.month)['total'].mean().idxmax())
     c3.metric('Busiest month (average)', pd.Timestamp(2000, busiest, 1).strftime('%B'))
-    c4.metric('Record month', f"{a['total'].max():,.0f}", a.loc[a['total'].idxmax(), 'date'].strftime('%b %Y'),
-              delta_color='off')
+    c4.metric(f"Record month ({a.loc[a['total'].idxmax(), 'date']:%b %Y})", f"{a['total'].max():,.0f}")
 
     section('Monthly movements')
     fig = go.Figure()

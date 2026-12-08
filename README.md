@@ -6,6 +6,8 @@ An interactive web app to explore, forecast and compare the air traffic of **121
 
 ![App screenshot](assets/screenshot.png)
 
+![Airport explorer](assets/explorer.png)
+
 ## What the app does
 
 | Tab | What you can do |
