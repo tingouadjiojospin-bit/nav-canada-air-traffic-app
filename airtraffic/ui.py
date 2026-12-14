@@ -51,6 +51,17 @@ def fmt_num(x, d=1):
     return _fr(s) if lang() == "fr" else s
 
 
+def fmt_short(x):
+    """Compact number: 8.4k, 1.2M."""
+    if _bad(x):
+        return "–"
+    if abs(x) < 1000:
+        return fmt_int(x)
+    value, unit = (x / 1e6, "M") if abs(x) >= 1e6 else (x / 1e3, "k")
+    s = f"{value:.1f}"
+    return (s.replace(".", ",") + "\u00a0" + unit) if lang() == "fr" else s + unit
+
+
 def fmt_pct(x, d=1, sign=True):
     if _bad(x):
         return "–"

@@ -28,12 +28,12 @@ def airport_profile(monthly, months=36):
 def _names(centers):
     """Give a readable name to each cluster from its average profile."""
     c, names = centers.copy(), {}
-    for name, col, how in [("training", "itinerant_share", "min"), ("commercial", "log_size", "max"),
+    for name, col, how in [("training", "itinerant_share", "min"), ("northern", "summer_ratio", "min"),
                            ("seasonal", "summer_ratio", "max")]:
         k = c[col].idxmin() if how == "min" else c[col].idxmax()
         names[k] = name
         c = c.drop(k)
-    names[c.index[0]] = "northern"
+    names[c.index[0]] = "commercial"
     return names
 
 

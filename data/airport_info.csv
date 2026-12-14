@@ -1,127 +1,122 @@
 airport,icao,oa_name,lat,lon,match_score,log_size,itinerant_share,summer_ratio,seasonality_cv,pc1,pc2,group,name,province
-"Abbotsford, British Columbia",CYXX,Abbotsford International Airport,49.0253,-122.361,1.14,9.7099,0.4038,0.4145,0.1938,-2.0045,-1.4496,training,Abbotsford,British Columbia
-"Baie-Comeau, Quebec",CYBC,Baie-Comeau Airport,49.1325,-68.2044,1.14,6.3133,0.9077,0.9887,0.4003,1.6404,0.1019,seasonal,Baie-Comeau,Quebec
-"Boundary Bay, British Columbia",CZBB,Boundary Bay Airport,49.0743,-123.0069,1.14,9.9234,0.3353,0.9845,0.3644,-0.8237,-2.7851,training,Boundary Bay,British Columbia
-"Brandon Municipal, Manitoba",CYBR,Brandon Municipal Airport,49.91,-99.9519,1.14,8.0954,0.2953,0.3478,0.167,-1.6019,-1.2089,training,Brandon Municipal,Manitoba
-"Buffalo Narrows, Saskatchewan",CYVT,Buffalo Narrows Airport,55.8419,-108.418,1.1,5.6158,0.9748,0.5969,0.3037,1.1811,1.2091,seasonal,Buffalo Narrows,Saskatchewan
-"Calgary International, Alberta",CYYC,Calgary International Airport,51.1188,-114.0099,1.18,9.7357,0.9961,0.2766,0.122,-1.7377,0.8283,commercial,Calgary International,Alberta
-"Calgary/Springbank, Alberta",CYBW,Calgary / Springbank Airport,51.104,-114.3694,1.14,9.3928,0.4535,0.2497,0.1247,-2.2726,-0.8536,training,Calgary/Springbank,Alberta
-"Campbell River, British Columbia",CYBL,Campbell River Airport,49.9508,-125.271,1.14,8.2852,0.3778,0.9011,0.4726,0.2868,-2.2572,training,Campbell River,British Columbia
-"Castlegar, British Columbia",CYCG,Castlegar/West Kootenay Regional Airport,49.2964,-117.632,0.485,6.2002,0.5159,0.9905,0.4627,1.4574,-1.2888,seasonal,Castlegar,British Columbia
-"Charlottetown, Prince Edward Island",CYYG,Charlottetown Airport,46.2889,-63.1252,1.14,6.9623,0.6662,0.7821,0.3408,0.5695,-0.5181,seasonal,Charlottetown,Prince Edward Island
-"Chibougamau/Chapais, Quebec",CYMT,Chapais Airport,49.7719,-74.5281,1.14,6.5407,0.9533,0.5802,0.2586,0.5433,0.9725,commercial,Chibougamau/Chapais,Quebec
-"Chicoutimi/St-Honoré, Quebec",CYRC,Chicoutimi/Saint-Honoré Aerodrome,48.521,-71.0526,0.815,8.6351,0.3182,0.5825,0.4012,-0.6091,-2.017,training,Chicoutimi/St-Honoré,Quebec
-"Churchill, Manitoba",CYYQ,Churchill Airport,58.7392,-94.065,1.14,6.0253,0.9958,0.4962,0.309,0.9229,1.2806,commercial,Churchill,Manitoba
-"Comox, British Columbia",CYQQ,Comox Valley International Airport / CFB Comox,49.7108,-124.887,0.492,6.9915,1.0,0.4325,0.2172,0.0576,1.2631,commercial,Comox,British Columbia
-"Cranbrook, British Columbia",CYXC,Cranbrook/Canadian Rockies International Airport,49.6108,-115.782,0.564,7.2972,0.5747,0.73,0.2816,0.0111,-0.7459,training,Cranbrook,British Columbia
-"Dauphin, Manitoba",CYDN,Dauphin Barker Airport,51.1008,-100.052,0.723,5.8149,0.5883,1.0283,0.5798,2.2255,-1.1968,seasonal,Dauphin,Manitoba
-"Dawson Creek, British Columbia",CYDQ,Dawson Creek Airport,55.7412,-120.1833,1.14,5.8449,0.85,0.8949,0.3634,1.5201,0.2333,seasonal,Dawson Creek,British Columbia
-"Deer Lake, Newfoundland and Labrador",CYDF,Deer Lake Airport,49.2082,-57.3961,1.14,7.0293,0.9218,0.3585,0.168,-0.3387,1.1759,commercial,Deer Lake,Newfoundland and Labrador
-"Dryden Regional, Ontario",CYHD,Dryden Regional Airport,49.8317,-92.7442,1.14,6.6128,0.8406,1.212,0.5403,2.2453,-0.7514,seasonal,Dryden Regional,Ontario
-"Edmonton International, Alberta",CYEG,Edmonton International Airport,53.3097,-113.58,1.18,9.1165,0.9793,0.1819,0.0806,-1.759,1.149,commercial,Edmonton International,Alberta
-"Edmonton/Villeneuve, Alberta",CZVL,Edmonton / Villeneuve Airport,53.6675,-113.854,1.1,8.5733,0.4269,0.3384,0.1893,-1.5774,-0.9364,training,Edmonton/Villeneuve,Alberta
-"Flin Flon, Manitoba",CYFO,Flin Flon Airport,54.6781,-101.682,1.1,5.9997,0.9764,0.9382,0.5412,2.3591,0.2312,seasonal,Flin Flon,Manitoba
-"Fort McMurray, Alberta",CYMM,Fort McMurray International Airport,56.6533,-111.222,1.14,8.1786,0.8513,0.8249,0.3484,0.3345,-0.3218,seasonal,Fort McMurray,Alberta
-"Fort Nelson, British Columbia",CYYE,Fort Nelson Airport,58.8364,-122.597,1.14,6.6844,0.9166,1.8923,0.8221,4.2383,-1.9077,seasonal,Fort Nelson,British Columbia
-"Fort Smith, Northwest Territories",CYSM,Fort Smith Airport,60.0203,-111.962,1.14,,,,,,,,Fort Smith,Northwest Territories
-"Fort St. John, British Columbia",CYXJ,Fort St John / North Peace Regional Airport,56.2381,-120.74,1.0,7.5935,0.7601,0.5492,0.2239,-0.339,0.125,commercial,Fort St. John,British Columbia
-"Fredericton International, New Brunswick",CYFC,Fredericton International Airport,45.8687,-66.5299,1.14,8.2466,0.5072,0.4061,0.2022,-1.2003,-0.6844,training,Fredericton International,New Brunswick
-"Gander International, Newfoundland and Labrador",CYQX,Gander International Airport,48.9363,-54.5677,1.14,7.7407,0.6316,0.914,0.3409,0.3387,-1.0296,training,Gander International,Newfoundland and Labrador
-"Gaspé, Quebec",CYGP,Michel-Pouliot Gaspé Airport,48.7749,-64.4819,0.507,5.6884,0.9687,0.7287,0.3606,1.5243,0.8941,seasonal,Gaspé,Quebec
-"Goose Bay, Newfoundland and Labrador",CYYR,Goose Bay Airport,53.3192,-60.4258,1.14,7.6763,1.0,0.3664,0.1498,-0.5939,1.2723,commercial,Goose Bay,Newfoundland and Labrador
-"Grande Prairie, Alberta",CYQU,Grande Prairie Airport,55.1797,-118.885,1.14,8.1697,0.6283,0.3215,0.1698,-1.2468,-0.0898,training,Grande Prairie,Alberta
-"Halifax/Robert L. Stanfield International, Nova Scotia",CYHZ,Halifax / Stanfield International Airport,44.8808,-63.5086,0.825,8.4968,0.9443,0.4532,0.1855,-0.7839,0.6717,commercial,Halifax/Robert L. Stanfield International,Nova Scotia
-"Hall Beach, Nunavut",CYUX,Hall Beach Airport,68.7761,-81.2425,1.14,,,,,,,,Hall Beach,Nunavut
-"Hamilton, Ontario",CYHM,John C. Munro Hamilton International Airport,43.1713,-79.9294,0.581,7.9073,0.7775,0.3158,0.1335,-1.0962,0.5575,commercial,Hamilton,Ontario
-"Havre St-Pierre, Quebec",CYGV,Havre-Saint-Pierre Airport,50.2819,-63.6114,0.845,5.8747,0.9839,0.7227,0.4205,1.6884,0.7897,seasonal,Havre St-Pierre,Quebec
-"Hay River, Northwest Territories",CYHY,Hay River / Merlyn Carter Airport,60.8397,-115.783,0.671,6.0104,1.0,0.6962,0.3264,1.2449,1.0093,seasonal,Hay River,Northwest Territories
-"High Level, Alberta",CYOJ,High Level Airport,58.6214,-117.165,1.14,6.7592,0.9702,1.7919,0.739,3.822,-1.4701,seasonal,High Level,Alberta
-"Inuvik/Mike Zubko, Northwest Territories",CYEV,Inuvik Mike Zubko Airport,68.3042,-133.483,1.14,6.7338,0.983,0.7462,0.3144,0.9136,0.6999,seasonal,Inuvik/Mike Zubko,Northwest Territories
-"Iqaluit, Nunavut",CYFB,Iqaluit Airport,63.7564,-68.5558,1.14,7.3048,0.987,0.3868,0.1683,-0.3465,1.2768,commercial,Iqaluit,Nunavut
-"Island Lake, Manitoba",CYIV,Island Lake Airport,53.8572,-94.6536,1.14,7.7779,0.9931,-0.3389,0.497,-0.1317,1.4984,northern,Island Lake,Manitoba
-"Kamloops, British Columbia",CYKA,Kamloops John Moose Fulton Field Regional Airport,50.703,-120.4486,1.0,8.0757,0.6153,0.3939,0.1743,-1.1154,-0.2078,training,Kamloops,British Columbia
-"Kelowna, British Columbia",CYLW,Kelowna International Airport,49.9561,-119.378,1.18,8.8258,0.7665,0.1628,0.1195,-1.7601,0.4769,commercial,Kelowna,British Columbia
-"Kenora, Ontario",CYQK,Kenora Airport,49.7883,-94.3631,1.14,6.8173,0.7424,0.6635,0.4143,0.8741,-0.202,seasonal,Kenora,Ontario
-"Kingston, Ontario",CYGK,Kingston Norman Rogers Airport,44.2253,-76.5969,0.573,8.0739,0.4694,0.632,0.2556,-0.6862,-1.1488,training,Kingston,Ontario
-"Kitchener/Waterloo, Ontario",CYKF,Region of Waterloo International Airport,43.4608,-80.3786,0.571,9.3695,0.4907,0.825,0.3165,-0.7662,-1.8133,training,Kitchener/Waterloo,Ontario
-"Kuujjuaq, Quebec",CYVP,Kuujjuaq Airport,58.0961,-68.4269,1.14,7.2868,0.8919,0.4623,0.189,-0.2825,0.8295,commercial,Kuujjuaq,Quebec
-"Kuujjuarapik, Quebec",CYGW,Kuujjuarapik Airport,55.2819,-77.7653,1.14,6.4163,0.9712,0.4055,0.2152,0.2388,1.3723,commercial,Kuujjuarapik,Quebec
-"La Grande Rivière, Quebec",CYGL,La Grande Rivière Airport,53.6253,-77.7042,1.14,6.6668,0.9931,0.5162,0.1984,0.2211,1.2608,commercial,La Grande Rivière,Quebec
-"La Ronge, Saskatchewan",CYVC,La Ronge Airport,55.1514,-105.262,1.14,7.0499,0.8835,0.7359,0.323,0.6716,0.2739,seasonal,La Ronge,Saskatchewan
-"Langley, British Columbia",CYNJ,Langley Airport,49.1008,-122.631,1.14,8.5215,0.4824,0.824,0.3149,-0.4047,-1.5908,training,Langley,British Columbia
-"Lethbridge, Alberta",CYQL,Lethbridge County Airport,49.6303,-112.8,0.76,7.8683,0.4523,0.4389,0.1787,-1.1514,-0.7575,training,Lethbridge,Alberta
-"Lloydminster, Alberta",CYLL,Lloydminster Airport,53.3092,-110.073,1.14,6.5437,0.6674,0.8403,0.4029,1.0731,-0.5804,seasonal,Lloydminster,Alberta
-"London, Ontario",CYXU,London International Airport,43.0328,-81.149,1.14,9.1127,0.5091,0.766,0.2847,-0.8253,-1.5433,training,London,Ontario
-"Lourdes-de-Blanc-Sablon, Quebec",CYBX,Lourdes-de-Blanc-Sablon Airport,51.4436,-57.1853,1.14,6.0322,0.9804,0.1512,0.0808,-0.4146,2.0864,commercial,Lourdes-de-Blanc-Sablon,Quebec
-"Medicine Hat, Alberta",CYXH,Medicine Hat Regional Airport,50.0189,-110.721,0.837,7.9229,0.4775,0.2412,0.1567,-1.4705,-0.3943,training,Medicine Hat,Alberta
-"Moncton/Greater Moncton International, New Brunswick",CYQM,Greater Moncton Roméo LeBlanc International Airport,46.1132,-64.6772,0.773,9.087,0.5406,0.1116,0.1014,-2.2878,-0.2537,training,Moncton/Greater Moncton International,New Brunswick
-"Mont-Joli, Quebec",CYYY,Mont Joli Airport,48.6086,-68.2081,1.14,5.9879,0.9536,0.4855,0.2545,0.6601,1.2634,commercial,Mont-Joli,Quebec
-"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",CYHU,Montréal / Saint-Hubert Metropolitan Airport,45.5175,-73.4169,0.859,9.2452,0.6433,0.7407,0.2992,-0.6933,-1.1276,training,Montréal (St-Hubert)/Montréal Metropolitan,Quebec
-"Montréal/Mirabel International, Quebec",CYMX,Montreal Mirabel International Airport,45.6795,-74.0387,1.14,8.0241,0.4827,0.2689,0.1544,-1.4849,-0.4377,training,Montréal/Mirabel International,Quebec
-"Montréal/Pierre Elliott Trudeau International, Quebec",CYUL,Montreal / Pierre Elliott Trudeau International Airport,45.4678,-73.7423,1.18,9.7621,0.9965,0.2068,0.0929,-1.9479,0.9647,commercial,Montréal/Pierre Elliott Trudeau International,Quebec
-"Moosonee, Ontario",CYMO,Moosonee Airport,51.2911,-80.6078,1.14,7.5063,0.9906,-0.519,0.6987,0.564,1.4344,northern,Moosonee,Ontario
-"Muskoka, Ontario",CYQA,Muskoka Airport,44.9754,-79.3065,1.14,6.8144,0.6482,1.7145,0.5934,2.7346,-2.1965,seasonal,Muskoka,Ontario
-"Nanaimo, British Columbia",CYCD,Nanaimo Airport,49.055,-123.8699,1.14,7.8282,0.7048,0.7113,0.2955,-0.0344,-0.4664,training,Nanaimo,British Columbia
-"Natashquan, Quebec",CYNA,Natashquan Airport,50.1901,-61.789,1.14,5.4401,0.9697,0.0984,0.1838,0.1788,2.1037,commercial,Natashquan,Quebec
-"Norman Wells, Northwest Territories",CYVQ,Norman Wells Airport,65.2816,-126.798,1.14,6.7393,0.6133,0.6454,0.5807,1.3842,-0.8895,seasonal,Norman Wells,Northwest Territories
-"North Bay, Ontario",CYYB,North Bay Jack Garland Airport,46.3636,-79.4228,0.68,7.4335,0.5237,0.2663,0.2632,-0.7449,-0.3242,training,North Bay,Ontario
-"Norway House, Manitoba",CYNE,Norway House Airport,53.9583,-97.8442,1.1,5.6527,0.9607,0.228,0.139,0.053,1.926,commercial,Norway House,Manitoba
-"Oshawa, Ontario",CYOO,Oshawa Executive Airport,43.9228,-78.895,0.663,8.8378,0.8091,0.8557,0.3057,-0.1429,-0.6162,training,Oshawa,Ontario
-"Ottawa/Gatineau, Quebec",CYND,Ottawa / Gatineau Airport,45.5217,-75.5636,1.14,8.6909,0.4306,0.8415,0.3248,-0.4841,-1.8535,training,Ottawa/Gatineau,Quebec
-"Ottawa/Macdonald-Cartier International, Ontario",CYOW,Ottawa Macdonald-Cartier International Airport,45.3225,-75.6692,1.18,9.0541,0.8163,0.2118,0.0972,-1.8296,0.5545,commercial,Ottawa/Macdonald-Cartier International,Ontario
-"Peace River, Alberta",CYPE,Peace River Airport,56.2269,-117.447,1.14,4.6911,0.93,-0.152,0.5172,1.4763,1.9053,northern,Peace River,Alberta
-"Penticton, British Columbia",CYYF,Penticton Regional Airport,49.4631,-119.602,0.723,8.0394,0.4557,0.6035,0.2496,-0.7455,-1.1372,training,Penticton,British Columbia
-"Pickle Lake, Ontario",CYPL,Pickle Lake Airport,51.4464,-90.2142,1.14,7.1848,0.9903,0.4587,0.2413,0.0855,1.0972,commercial,Pickle Lake,Ontario
-"Pitt Meadows, British Columbia",CYPK,Pitt Meadows Regional Airport,49.2149,-122.7093,0.837,9.6845,0.4013,0.8959,0.3388,-0.8435,-2.3349,training,Pitt Meadows,British Columbia
-"Port Hardy, British Columbia",CYZT,Port Hardy Airport,50.6806,-127.367,1.14,6.4732,0.9114,1.0448,0.4275,1.7481,-0.0538,seasonal,Port Hardy,British Columbia
-"Prince Albert, Saskatchewan",CYPA,Prince Albert Glass Field,53.2142,-105.673,0.732,6.913,0.926,0.271,0.1448,-0.4786,1.379,commercial,Prince Albert,Saskatchewan
-"Prince George, British Columbia",CYXS,Prince George (International) Airport,53.8843,-122.6666,1.14,8.1899,0.698,0.267,0.1941,-1.1403,0.1628,commercial,Prince George,British Columbia
-"Quesnel, British Columbia",CYQZ,Quesnel Airport,53.0261,-122.51,1.14,5.6011,0.8367,0.9254,0.3364,1.5431,0.2692,seasonal,Quesnel,British Columbia
-"Québec/Jean Lesage International, Quebec",CYQB,Quebec Jean Lesage International Airport,46.7911,-71.3933,1.18,9.3116,0.5761,0.5207,0.2084,-1.4289,-0.9222,training,Québec/Jean Lesage International,Quebec
-"Rankin Inlet, Nunavut",CYRT,Rankin Inlet Airport,62.8114,-92.1158,1.14,7.0608,0.9154,0.7489,0.3345,0.7665,0.3396,seasonal,Rankin Inlet,Nunavut
-"Red Deer Regional, Alberta",CYQF,Red Deer Regional Airport,52.1822,-113.894,1.14,8.1267,0.451,0.7571,0.3312,-0.2834,-1.5243,training,Red Deer Regional,Alberta
-"Red Lake, Ontario",CYRL,Red Lake Airport,51.0669,-93.7931,1.14,7.5482,0.9433,0.2336,0.1357,-0.8224,1.3173,commercial,Red Lake,Ontario
-"Regina International, Saskatchewan",CYQR,Regina International Airport,50.4319,-104.6609,1.14,8.4252,0.5875,0.4177,0.2151,-1.1163,-0.5067,training,Regina International,Saskatchewan
-"Resolute Bay, Nunavut",CYRB,Resolute Bay Airport,74.7169,-94.9694,1.14,,,,,,,,Resolute Bay,Nunavut
-"Rimouski, Quebec",CYXK,Rimouski Airport,48.4776,-68.4963,1.14,5.588,0.8115,1.6445,0.6204,3.5054,-1.2543,seasonal,Rimouski,Quebec
-"Roberval, Quebec",CYRJ,Roberval Airport,48.5197,-72.2657,1.14,5.7522,0.6338,0.7062,0.3566,1.0414,-0.2059,seasonal,Roberval,Quebec
-"Rouyn-Noranda, Quebec",CYUY,Rouyn Noranda Airport,48.2061,-78.8356,1.14,7.2107,0.8208,0.4157,0.1862,-0.403,0.6795,commercial,Rouyn-Noranda,Quebec
-"Saint John, New Brunswick",CYSJ,Saint John Airport,45.3161,-65.8903,1.14,6.9084,0.6775,0.3638,0.1873,-0.5024,0.3536,commercial,Saint John,New Brunswick
-"Sandspit, British Columbia",CYZP,Sandspit Airport,53.2543,-131.814,1.14,5.3085,0.9602,0.8634,0.3468,1.7918,0.8275,seasonal,Sandspit,British Columbia
-"Saskatoon/John G. Diefenbaker International, Saskatchewan",CYXE,Saskatoon John G. Diefenbaker International Airport,52.1707,-106.7008,1.18,9.1484,0.5495,0.2956,0.1605,-1.849,-0.5865,training,Saskatoon/John G. Diefenbaker International,Saskatchewan
-"Sault Ste. Marie, Ontario",CYAM,Sault Ste Marie Airport,46.4832,-84.5085,1.14,8.4758,0.4084,0.791,0.3675,-0.3082,-1.8773,training,Sault Ste. Marie,Ontario
-"Sept-Îles, Quebec",CYZV,Sept-Îles Airport,50.2233,-66.2656,1.14,7.6444,0.9092,0.5199,0.2205,-0.2274,0.652,commercial,Sept-Îles,Quebec
-"Sioux Lookout, Ontario",CYXL,Sioux Lookout Airport,50.1139,-91.9053,1.14,8.0005,0.9751,0.1297,0.0642,-1.3928,1.5562,commercial,Sioux Lookout,Ontario
-"Smithers, British Columbia",CYYD,Smithers Airport,54.8247,-127.183,1.14,7.0447,0.5972,0.9824,0.542,1.4826,-1.3963,seasonal,Smithers,British Columbia
-"St-Jean, Quebec",CYJN,St Jean Airport,45.2944,-73.2811,1.14,8.5489,0.4758,1.1903,0.4589,0.5841,-2.3545,training,St-Jean,Quebec
-"St. Anthony, Newfoundland and Labrador",CYAY,St. Anthony Airport,51.3919,-56.0832,1.14,5.1772,0.9839,0.3596,0.1766,0.6009,1.9036,commercial,St. Anthony,Newfoundland and Labrador
-"St. Catharines, Ontario",CYSN,Niagara District Airport,43.1916,-79.1717,1.0,7.9218,0.4321,0.664,0.2954,-0.4684,-1.3428,training,St. Catharines,Ontario
-"St. John's International, Newfoundland and Labrador",CYYT,St. John's International Airport,47.6186,-52.7519,1.18,7.8938,0.9724,0.4145,0.1789,-0.5525,1.0021,commercial,St. John's International,Newfoundland and Labrador
-"St. Theresa Point, Manitoba",CYST,St. Theresa Point Airport,53.8453,-94.852,1.1,7.4644,0.9854,-0.8133,0.8045,0.6375,1.6165,northern,St. Theresa Point,Manitoba
-"Stephenville, Newfoundland and Labrador",CYJT,Stephenville Dymond International Airport,48.5434,-58.5529,1.0,3.7109,1.0,0.2774,0.4693,2.3302,1.9567,seasonal,Stephenville,Newfoundland and Labrador
-"Stony Rapids, Saskatchewan",CYSF,Stony Rapids Airport,59.2503,-105.841,1.14,6.257,0.9808,0.4758,0.2263,0.4504,1.3398,commercial,Stony Rapids,Saskatchewan
-"Sudbury, Ontario",CYSB,Sudbury Airport,46.625,-80.7989,1.14,7.8496,0.7567,0.6901,0.2786,-0.0724,-0.2415,commercial,Sudbury,Ontario
-"Sydney, Nova Scotia",CYQY,Sydney / J.A. Douglas McCurdy Airport,46.1611,-60.0498,0.427,6.0201,0.9177,0.3796,0.2002,0.2601,1.3694,commercial,Sydney,Nova Scotia
-"Terrace, British Columbia",CYXT,Northwest Regional Airport Terrace-Kitimat,54.4685,-128.576,0.436,7.1652,0.9287,0.3596,0.1939,-0.2877,1.1114,commercial,Terrace,British Columbia
-"The Pas, Manitoba",CYQD,The Pas Airport,53.9714,-101.091,1.14,5.6267,0.9159,0.6742,0.3769,1.4852,0.7765,seasonal,The Pas,Manitoba
-"Thompson, Manitoba",CYTH,Thompson Airport,55.8011,-97.8642,1.14,7.9313,0.9234,0.6243,0.2703,-0.0162,0.3912,commercial,Thompson,Manitoba
-"Thunder Bay, Ontario",CYQT,Thunder Bay International Airport,48.3719,-89.3239,1.14,9.0552,0.666,0.3849,0.1645,-1.5407,-0.2933,training,Thunder Bay,Ontario
-"Timmins, Ontario",CYTS,Timmins/Victor M. Power,48.5697,-81.3767,0.506,7.3852,0.9198,0.4547,0.195,-0.2778,0.8932,commercial,Timmins,Ontario
-"Tofino, British Columbia",CYAZ,Tofino / Long Beach Airport,49.0798,-125.7756,0.568,6.2687,0.8093,1.2151,0.4587,2.0427,-0.6115,seasonal,Tofino,British Columbia
-"Toronto/Billy Bishop Toronto City, Ontario",CYTZ,Billy Bishop Toronto City Airport,43.6279,-79.3955,1.14,9.1527,0.6992,0.6129,0.2311,-1.0058,-0.6254,training,Toronto/Billy Bishop Toronto City,Ontario
-"Toronto/Lester B. Pearson International, Ontario",CYYZ,Toronto Pearson International Airport,43.6759,-79.6294,0.815,10.3996,0.9958,0.1216,0.0577,-2.4753,0.9516,commercial,Toronto/Lester B. Pearson International,Ontario
-"Val-d'Or, Quebec",CYVO,Val-d'Or Airport,48.0533,-77.7828,1.14,7.3133,0.8285,0.6644,0.3123,0.3576,0.1257,commercial,Val-d'Or,Quebec
-"Vancouver Harbour, British Columbia",CYHC,Vancouver Harbour Water Aerodrome,49.2907,-123.1185,1.0,8.4728,0.9988,0.9879,0.3959,0.7681,-0.2112,seasonal,Vancouver Harbour,British Columbia
-"Vancouver International, British Columbia",CYVR,Vancouver International Airport,49.1939,-123.184,1.18,10.1049,0.9977,0.2845,0.1251,-1.8789,0.7105,commercial,Vancouver International,British Columbia
-"Victoria Harbour, British Columbia",CYWH,Victoria Harbour Seaplane Base,48.4238,-123.372,1.0,7.8363,0.9916,0.6443,0.2608,0.0968,0.6378,commercial,Victoria Harbour,British Columbia
-"Victoria International, British Columbia",CYYJ,Victoria International Airport,48.6472,-123.4278,1.18,9.0754,0.6438,0.5556,0.223,-1.1403,-0.6996,training,Victoria International,British Columbia
-"Wabush, Newfoundland and Labrador",CYWK,Wabush Airport,52.9219,-66.8644,1.14,6.592,0.9925,0.598,0.2727,0.6455,1.0398,commercial,Wabush,Newfoundland and Labrador
-"Whitecourt, Alberta",CYZU,Whitecourt Airport,54.1439,-115.787,1.14,7.5378,0.3721,-0.1869,0.3017,-1.3733,-0.346,training,Whitecourt,Alberta
-"Whitehorse/Erik Nielsen International, Yukon",CYXY,Whitehorse / Erik Nielsen International Airport,60.7085,-135.0657,1.14,8.0392,0.6795,0.9264,0.4035,0.5257,-1.0859,seasonal,Whitehorse/Erik Nielsen International,Yukon
-"Williams Lake, British Columbia",CYWL,Williams Lake Airport,52.1831,-122.054,1.14,6.4326,0.9232,1.0434,0.4939,2.0409,-0.1216,seasonal,Williams Lake,British Columbia
-"Windsor, Ontario",CYQG,Windsor International Airport,42.2756,-82.9556,1.18,8.3515,0.4697,0.4322,0.1924,-1.3001,-0.856,training,Windsor,Ontario
-"Winnipeg/James Armstrong Richardson International, Manitoba",CYWG,Winnipeg / James Armstrong Richardson International Airport,49.91,-97.2399,1.18,9.1206,0.9156,0.2262,0.0908,-1.7453,0.8597,commercial,Winnipeg/James Armstrong Richardson International,Manitoba
-"Winnipeg/St. Andrews, Manitoba",CYAV,Winnipeg / St. Andrews Airport,50.0564,-97.0325,1.14,9.3488,0.4061,0.4688,0.182,-1.8212,-1.386,training,Winnipeg/St. Andrews,Manitoba
-"Yellowknife, Northwest Territories",CYZF,Yellowknife International Airport,62.4628,-114.44,1.14,8.3327,0.8821,0.3605,0.1463,-1.0532,0.7024,commercial,Yellowknife,Northwest Territories
-"Yorkton Municipal, Saskatchewan",CYQV,Yorkton Municipal Airport,51.2647,-102.462,1.14,6.8725,0.5202,0.6289,0.3156,0.146,-0.7359,training,Yorkton Municipal,Saskatchewan
-"Îles-de-la-Madeleine, Quebec",CYGR,Îles-de-la-Madeleine Airport,47.4252,-61.7786,1.14,5.8726,0.971,0.7003,0.3452,1.3499,0.9129,seasonal,Îles-de-la-Madeleine,Quebec
+"Abbotsford, British Columbia",CYXX,Abbotsford International Airport,49.0253,-122.361,1.14,9.7099,0.4038,0.4145,0.1938,-1.9188,-1.6047,training,Abbotsford,British Columbia
+"Baie-Comeau, Quebec",CYBC,Baie-Comeau Airport,49.1325,-68.2044,1.14,6.3133,0.9077,0.9887,0.4003,1.7042,0.2982,seasonal,Baie-Comeau,Quebec
+"Boundary Bay, British Columbia",CZBB,Boundary Bay Airport,49.0743,-123.0069,1.14,9.9234,0.3353,0.9845,0.3644,-0.631,-2.8396,training,Boundary Bay,British Columbia
+"Brandon Municipal, Manitoba",CYBR,Brandon Municipal Airport,49.91,-99.9519,1.14,8.0954,0.2953,0.3478,0.167,-1.4986,-1.3288,training,Brandon Municipal,Manitoba
+"Buffalo Narrows, Saskatchewan",CYVT,Buffalo Narrows Airport,55.8419,-108.418,1.1,5.6158,0.9748,0.5969,0.3037,1.1674,1.3638,seasonal,Buffalo Narrows,Saskatchewan
+"Calgary International, Alberta",CYYC,Calgary International Airport,51.1188,-114.0099,1.18,9.7357,0.9961,0.2766,0.122,-1.814,0.7409,commercial,Calgary International,Alberta
+"Calgary/Springbank, Alberta",CYBW,Calgary / Springbank Airport,51.104,-114.3694,1.14,9.3928,0.4535,0.2497,0.1247,-2.2244,-1.023,training,Calgary/Springbank,Alberta
+"Campbell River, British Columbia",CYBL,Campbell River Airport,49.9508,-125.271,1.14,8.2852,0.3778,0.9011,0.4726,0.4581,-2.2468,training,Campbell River,British Columbia
+"Castlegar, British Columbia",CYCG,Castlegar/West Kootenay Regional Airport,49.2964,-117.632,0.485,6.2002,0.5159,0.9905,0.4627,1.6139,-1.1502,seasonal,Castlegar,British Columbia
+"Charlottetown, Prince Edward Island",CYYG,Charlottetown Airport,46.2889,-63.1252,1.14,6.9623,0.6662,0.7821,0.3408,0.6562,-0.4335,seasonal,Charlottetown,Prince Edward Island
+"Chibougamau/Chapais, Quebec",CYMT,Chapais Airport,49.7719,-74.5281,1.14,6.5407,0.9533,0.5802,0.2586,0.5307,1.0791,commercial,Chibougamau/Chapais,Quebec
+"Chicoutimi/St-Honoré, Quebec",CYRC,Chicoutimi/Saint-Honoré Aerodrome,48.521,-71.0526,0.815,8.6351,0.3182,0.5825,0.4012,-0.4753,-2.0979,training,Chicoutimi/St-Honoré,Quebec
+"Churchill, Manitoba",CYYQ,Churchill Airport,58.7392,-94.065,1.14,6.0253,0.9958,0.4962,0.309,0.8873,1.4019,commercial,Churchill,Manitoba
+"Comox, British Columbia",CYQQ,Comox Valley International Airport / CFB Comox,49.7108,-124.887,0.492,6.9915,1.0,0.4325,0.2172,0.0096,1.3274,commercial,Comox,British Columbia
+"Cranbrook, British Columbia",CYXC,Cranbrook/Canadian Rockies International Airport,49.6108,-115.782,0.564,7.2972,0.5747,0.73,0.2816,0.1109,-0.704,training,Cranbrook,British Columbia
+"Dauphin, Manitoba",CYDN,Dauphin Barker Airport,51.1008,-100.052,0.723,5.8149,0.5883,1.0283,0.5798,2.3711,-1.0166,seasonal,Dauphin,Manitoba
+"Dawson Creek, British Columbia",CYDQ,Dawson Creek Airport,55.7412,-120.1833,1.14,5.8449,0.85,0.8949,0.3634,1.5833,0.4193,seasonal,Dawson Creek,British Columbia
+"Deer Lake, Newfoundland and Labrador",CYDF,Deer Lake Airport,49.2082,-57.3961,1.14,7.0293,0.9218,0.3585,0.168,-0.38,1.2084,commercial,Deer Lake,Newfoundland and Labrador
+"Dryden Regional, Ontario",CYHD,Dryden Regional Airport,49.8317,-92.7442,1.14,6.6128,0.8406,1.212,0.5403,2.3598,-0.528,seasonal,Dryden Regional,Ontario
+"Edmonton International, Alberta",CYEG,Edmonton International Airport,53.3097,-113.58,1.18,9.1165,0.9793,0.1819,0.0806,-1.8454,1.064,commercial,Edmonton International,Alberta
+"Edmonton/Villeneuve, Alberta",CZVL,Edmonton / Villeneuve Airport,53.6675,-113.854,1.1,8.5733,0.4269,0.3384,0.1893,-1.5076,-1.0551,training,Edmonton/Villeneuve,Alberta
+"Flin Flon, Manitoba",CYFO,Flin Flon Airport,54.6781,-101.682,1.1,5.9997,0.9764,0.9382,0.5412,2.3983,0.4491,seasonal,Flin Flon,Manitoba
+"Fort McMurray, Alberta",CYMM,Fort McMurray International Airport,56.6533,-111.222,1.14,8.1786,0.8513,0.8249,0.3484,0.3824,-0.2485,seasonal,Fort McMurray,Alberta
+"Fort Nelson, British Columbia",CYYE,Fort Nelson Airport,58.8364,-122.597,1.14,6.6844,0.9166,1.8923,0.8221,4.4431,-1.5261,seasonal,Fort Nelson,British Columbia
+"Fort St. John, British Columbia",CYXJ,Fort St John / North Peace Regional Airport,56.2381,-120.74,1.0,7.5935,0.7601,0.5492,0.2239,-0.3125,0.147,commercial,Fort St. John,British Columbia
+"Fredericton International, New Brunswick",CYFC,Fredericton International Airport,45.8687,-66.5299,1.14,8.2466,0.5072,0.4061,0.2022,-1.138,-0.7618,training,Fredericton International,New Brunswick
+"Gander International, Newfoundland and Labrador",CYQX,Gander International Airport,48.9363,-54.5677,1.14,7.7407,0.6316,0.914,0.3409,0.4536,-0.9575,training,Gander International,Newfoundland and Labrador
+"Gaspé, Quebec",CYGP,Michel-Pouliot Gaspé Airport,48.7749,-64.4819,0.507,5.6884,0.9687,0.7287,0.3606,1.5329,1.0736,seasonal,Gaspé,Quebec
+"Goose Bay, Newfoundland and Labrador",CYYR,Goose Bay Airport,53.3192,-60.4258,1.14,7.6763,1.0,0.3664,0.1498,-0.6533,1.2913,commercial,Goose Bay,Newfoundland and Labrador
+"Grande Prairie, Alberta",CYQU,Grande Prairie Airport,55.1797,-118.885,1.14,8.1697,0.6283,0.3215,0.1698,-1.2266,-0.1619,training,Grande Prairie,Alberta
+"Halifax/Robert L. Stanfield International, Nova Scotia",CYHZ,Halifax / Stanfield International Airport,44.8808,-63.5086,0.825,8.4968,0.9443,0.4532,0.1855,-0.8177,0.6658,commercial,Halifax/Robert L. Stanfield International,Nova Scotia
+"Hamilton, Ontario",CYHM,John C. Munro Hamilton International Airport,43.1713,-79.9294,0.581,7.9073,0.7775,0.3158,0.1335,-1.1115,0.5186,commercial,Hamilton,Ontario
+"Havre St-Pierre, Quebec",CYGV,Havre-Saint-Pierre Airport,50.2819,-63.6114,0.845,5.8747,0.9839,0.7227,0.4205,1.6918,0.9656,seasonal,Havre St-Pierre,Quebec
+"Hay River, Northwest Territories",CYHY,Hay River / Merlyn Carter Airport,60.8397,-115.783,0.671,6.0104,1.0,0.6962,0.3264,1.2405,1.1724,seasonal,Hay River,Northwest Territories
+"High Level, Alberta",CYOJ,High Level Airport,58.6214,-117.165,1.14,6.7592,0.9702,1.7919,0.739,3.9983,-1.1066,seasonal,High Level,Alberta
+"Inuvik/Mike Zubko, Northwest Territories",CYEV,Inuvik Mike Zubko Airport,68.3042,-133.483,1.14,6.7338,0.983,0.7462,0.3144,0.9202,0.8389,seasonal,Inuvik/Mike Zubko,Northwest Territories
+"Iqaluit, Nunavut",CYFB,Iqaluit Airport,63.7564,-68.5558,1.14,7.3048,0.987,0.3868,0.1683,-0.3991,1.3142,commercial,Iqaluit,Nunavut
+"Island Lake, Manitoba",CYIV,Island Lake Airport,53.8572,-94.6536,1.14,7.7779,0.9931,-0.3389,0.497,-0.3053,1.3892,northern,Island Lake,Manitoba
+"Kamloops, British Columbia",CYKA,Kamloops John Moose Fulton Field Regional Airport,50.703,-120.4486,1.0,8.0757,0.6153,0.3939,0.1743,-1.0802,-0.2636,training,Kamloops,British Columbia
+"Kelowna, British Columbia",CYLW,Kelowna International Airport,49.9561,-119.378,1.18,8.8258,0.7665,0.1628,0.1195,-1.7989,0.3665,commercial,Kelowna,British Columbia
+"Kenora, Ontario",CYQK,Kenora Airport,49.7883,-94.3631,1.14,6.8173,0.7424,0.6635,0.4143,0.9236,-0.1184,seasonal,Kenora,Ontario
+"Kingston, Ontario",CYGK,Kingston Norman Rogers Airport,44.2253,-76.5969,0.573,8.0739,0.4694,0.632,0.2556,-0.5786,-1.178,training,Kingston,Ontario
+"Kitchener/Waterloo, Ontario",CYKF,Region of Waterloo International Airport,43.4608,-80.3786,0.571,9.3695,0.4907,0.825,0.3165,-0.6348,-1.8523,training,Kitchener/Waterloo,Ontario
+"Kuujjuaq, Quebec",CYVP,Kuujjuaq Airport,58.0961,-68.4269,1.14,7.2868,0.8919,0.4623,0.189,-0.3005,0.8677,commercial,Kuujjuaq,Quebec
+"Kuujjuarapik, Quebec",CYGW,Kuujjuarapik Airport,55.2819,-77.7653,1.14,6.4163,0.9712,0.4055,0.2152,0.1942,1.4505,commercial,Kuujjuarapik,Quebec
+"La Grande Rivière, Quebec",CYGL,La Grande Rivière Airport,53.6253,-77.7042,1.14,6.6668,0.9931,0.5162,0.1984,0.1888,1.3532,commercial,La Grande Rivière,Quebec
+"La Ronge, Saskatchewan",CYVC,La Ronge Airport,55.1514,-105.262,1.14,7.0499,0.8835,0.7359,0.323,0.6994,0.3813,seasonal,La Ronge,Saskatchewan
+"Langley, British Columbia",CYNJ,Langley Airport,49.1008,-122.631,1.14,8.5215,0.4824,0.824,0.3149,-0.2702,-1.5957,training,Langley,British Columbia
+"Lethbridge, Alberta",CYQL,Lethbridge County Airport,49.6303,-112.8,0.76,7.8683,0.4523,0.4389,0.1787,-1.0702,-0.8229,training,Lethbridge,Alberta
+"Lloydminster, Alberta",CYLL,Lloydminster Airport,53.3092,-110.073,1.14,6.5437,0.6674,0.8403,0.4029,1.1693,-0.4635,seasonal,Lloydminster,Alberta
+"London, Ontario",CYXU,London International Airport,43.0328,-81.149,1.14,9.1127,0.5091,0.766,0.2847,-0.7073,-1.5815,training,London,Ontario
+"Lourdes-de-Blanc-Sablon, Quebec",CYBX,Lourdes-de-Blanc-Sablon Airport,51.4436,-57.1853,1.14,6.0322,0.9804,0.1512,0.0808,-0.5011,2.1254,commercial,Lourdes-de-Blanc-Sablon,Quebec
+"Medicine Hat, Alberta",CYXH,Medicine Hat Regional Airport,50.0189,-110.721,0.837,7.9229,0.4775,0.2412,0.1567,-1.4271,-0.4979,training,Medicine Hat,Alberta
+"Moncton/Greater Moncton International, New Brunswick",CYQM,Greater Moncton Roméo LeBlanc International Airport,46.1132,-64.6772,0.773,9.087,0.5406,0.1116,0.1014,-2.2819,-0.4241,training,Moncton/Greater Moncton International,New Brunswick
+"Mont-Joli, Quebec",CYYY,Mont Joli Airport,48.6086,-68.2081,1.14,5.9879,0.9536,0.4855,0.2545,0.6331,1.3744,commercial,Mont-Joli,Quebec
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",CYHU,Montréal / Saint-Hubert Metropolitan Airport,45.5175,-73.4169,0.859,9.2452,0.6433,0.7407,0.2992,-0.6114,-1.1532,training,Montréal (St-Hubert)/Montréal Metropolitan,Quebec
+"Montréal/Mirabel International, Quebec",CYMX,Montreal Mirabel International Airport,45.6795,-74.0387,1.14,8.0241,0.4827,0.2689,0.1544,-1.4384,-0.5394,training,Montréal/Mirabel International,Quebec
+"Montréal/Pierre Elliott Trudeau International, Quebec",CYUL,Montreal / Pierre Elliott Trudeau International Airport,45.4678,-73.7423,1.18,9.7621,0.9965,0.2068,0.0929,-2.0354,0.861,commercial,Montréal/Pierre Elliott Trudeau International,Quebec
+"Moosonee, Ontario",CYMO,Moosonee Airport,51.2911,-80.6078,1.14,7.5063,0.9906,-0.519,0.6987,0.3614,1.3105,northern,Moosonee,Ontario
+"Muskoka, Ontario",CYQA,Muskoka Airport,44.9754,-79.3065,1.14,6.8144,0.6482,1.7145,0.5934,2.9751,-1.9119,seasonal,Muskoka,Ontario
+"Nanaimo, British Columbia",CYCD,Nanaimo Airport,49.055,-123.8699,1.14,7.8282,0.7048,0.7113,0.2955,0.0306,-0.4281,training,Nanaimo,British Columbia
+"Natashquan, Quebec",CYNA,Natashquan Airport,50.1901,-61.789,1.14,5.4401,0.9697,0.0984,0.1838,0.0868,2.1605,commercial,Natashquan,Quebec
+"Norman Wells, Northwest Territories",CYVQ,Norman Wells Airport,65.2816,-126.798,1.14,6.7393,0.6133,0.6454,0.5807,1.4606,-0.8198,seasonal,Norman Wells,Northwest Territories
+"North Bay, Ontario",CYYB,North Bay Jack Garland Airport,46.3636,-79.4228,0.68,7.4335,0.5237,0.2663,0.2632,-0.7081,-0.3893,training,North Bay,Ontario
+"Norway House, Manitoba",CYNE,Norway House Airport,53.9583,-97.8442,1.1,5.6527,0.9607,0.228,0.139,-0.0162,1.9958,commercial,Norway House,Manitoba
+"Oshawa, Ontario",CYOO,Oshawa Executive Airport,43.9228,-78.895,0.663,8.8378,0.8091,0.8557,0.3057,-0.081,-0.5737,training,Oshawa,Ontario
+"Ottawa/Gatineau, Quebec",CYND,Ottawa / Gatineau Airport,45.5217,-75.5636,1.14,8.6909,0.4306,0.8415,0.3248,-0.3348,-1.8703,training,Ottawa/Gatineau,Quebec
+"Ottawa/Macdonald-Cartier International, Ontario",CYOW,Ottawa Macdonald-Cartier International Airport,45.3225,-75.6692,1.18,9.0541,0.8163,0.2118,0.0972,-1.8726,0.4515,commercial,Ottawa/Macdonald-Cartier International,Ontario
+"Penticton, British Columbia",CYYF,Penticton Regional Airport,49.4631,-119.602,0.723,8.0394,0.4557,0.6035,0.2496,-0.6391,-1.1732,training,Penticton,British Columbia
+"Pickle Lake, Ontario",CYPL,Pickle Lake Airport,51.4464,-90.2142,1.14,7.1848,0.9903,0.4587,0.2413,0.0436,1.158,commercial,Pickle Lake,Ontario
+"Pitt Meadows, British Columbia",CYPK,Pitt Meadows Regional Airport,49.2149,-122.7093,0.837,9.6845,0.4013,0.8959,0.3388,-0.6802,-2.3871,training,Pitt Meadows,British Columbia
+"Port Hardy, British Columbia",CYZT,Port Hardy Airport,50.6806,-127.367,1.14,6.4732,0.9114,1.0448,0.4275,1.8197,0.1488,seasonal,Port Hardy,British Columbia
+"Prince Albert, Saskatchewan",CYPA,Prince Albert Glass Field,53.2142,-105.673,0.732,6.913,0.926,0.271,0.1448,-0.5347,1.3986,commercial,Prince Albert,Saskatchewan
+"Prince George, British Columbia",CYXS,Prince George (International) Airport,53.8843,-122.6666,1.14,8.1899,0.698,0.267,0.1941,-1.1455,0.092,commercial,Prince George,British Columbia
+"Quesnel, British Columbia",CYQZ,Quesnel Airport,53.0261,-122.51,1.14,5.6011,0.8367,0.9254,0.3364,1.615,0.4679,seasonal,Quesnel,British Columbia
+"Québec/Jean Lesage International, Quebec",CYQB,Quebec Jean Lesage International Airport,46.7911,-71.3933,1.18,9.3116,0.5761,0.5207,0.2084,-1.3662,-1.0099,training,Québec/Jean Lesage International,Quebec
+"Rankin Inlet, Nunavut",CYRT,Rankin Inlet Airport,62.8114,-92.1158,1.14,7.0608,0.9154,0.7489,0.3345,0.7889,0.455,seasonal,Rankin Inlet,Nunavut
+"Red Deer Regional, Alberta",CYQF,Red Deer Regional Airport,52.1822,-113.894,1.14,8.1267,0.451,0.7571,0.3312,-0.1517,-1.5303,training,Red Deer Regional,Alberta
+"Red Lake, Ontario",CYRL,Red Lake Airport,51.0669,-93.7931,1.14,7.5482,0.9433,0.2336,0.1357,-0.8896,1.3052,commercial,Red Lake,Ontario
+"Regina International, Saskatchewan",CYQR,Regina International Airport,50.4319,-104.6609,1.14,8.4252,0.5875,0.4177,0.2151,-1.0716,-0.5752,training,Regina International,Saskatchewan
+"Rimouski, Quebec",CYXK,Rimouski Airport,48.4776,-68.4963,1.14,5.588,0.8115,1.6445,0.6204,3.6979,-0.903,seasonal,Rimouski,Quebec
+"Roberval, Quebec",CYRJ,Roberval Airport,48.5197,-72.2657,1.14,5.7522,0.6338,0.7062,0.3566,1.1255,-0.0901,seasonal,Roberval,Quebec
+"Rouyn-Noranda, Quebec",CYUY,Rouyn Noranda Airport,48.2061,-78.8356,1.14,7.2107,0.8208,0.4157,0.1862,-0.4116,0.6996,commercial,Rouyn-Noranda,Quebec
+"Saint John, New Brunswick",CYSJ,Saint John Airport,45.3161,-65.8903,1.14,6.9084,0.6775,0.3638,0.1873,-0.485,0.3521,commercial,Saint John,New Brunswick
+"Sandspit, British Columbia",CYZP,Sandspit Airport,53.2543,-131.814,1.14,5.3085,0.9602,0.8634,0.3468,1.8249,1.0475,seasonal,Sandspit,British Columbia
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",CYXE,Saskatoon John G. Diefenbaker International Airport,52.1707,-106.7008,1.18,9.1484,0.5495,0.2956,0.1605,-1.8159,-0.7187,training,Saskatoon/John G. Diefenbaker International,Saskatchewan
+"Sault Ste. Marie, Ontario",CYAM,Sault Ste Marie Airport,46.4832,-84.5085,1.14,8.4758,0.4084,0.791,0.3675,-0.1617,-1.8968,training,Sault Ste. Marie,Ontario
+"Sept-Îles, Quebec",CYZV,Sept-Îles Airport,50.2233,-66.2656,1.14,7.6444,0.9092,0.5199,0.2205,-0.241,0.6909,commercial,Sept-Îles,Quebec
+"Sioux Lookout, Ontario",CYXL,Sioux Lookout Airport,50.1139,-91.9053,1.14,8.0005,0.9751,0.1297,0.0642,-1.4847,1.5063,commercial,Sioux Lookout,Ontario
+"Smithers, British Columbia",CYYD,Smithers Airport,54.8247,-127.183,1.14,7.0447,0.5972,0.9824,0.542,1.6169,-1.2774,seasonal,Smithers,British Columbia
+"St-Jean, Quebec",CYJN,St Jean Airport,45.2944,-73.2811,1.14,8.5489,0.4758,1.1903,0.4589,0.7785,-2.2822,training,St-Jean,Quebec
+"St. Anthony, Newfoundland and Labrador",CYAY,St. Anthony Airport,51.3919,-56.0832,1.14,5.1772,0.9839,0.3596,0.1766,0.5481,2.0252,commercial,St. Anthony,Newfoundland and Labrador
+"St. Catharines, Ontario",CYSN,Niagara District Airport,43.1916,-79.1717,1.0,7.9218,0.4321,0.664,0.2954,-0.3467,-1.3636,training,St. Catharines,Ontario
+"St. John's International, Newfoundland and Labrador",CYYT,St. John's International Airport,47.6186,-52.7519,1.18,7.8938,0.9724,0.4145,0.1789,-0.5981,1.0183,commercial,St. John's International,Newfoundland and Labrador
+"St. Theresa Point, Manitoba",CYST,St. Theresa Point Airport,53.8453,-94.852,1.1,7.4644,0.9854,-0.8133,0.8045,0.3882,1.4403,northern,St. Theresa Point,Manitoba
+"Stony Rapids, Saskatchewan",CYSF,Stony Rapids Airport,59.2503,-105.841,1.14,6.257,0.9808,0.4758,0.2263,0.4151,1.4408,commercial,Stony Rapids,Saskatchewan
+"Sudbury, Ontario",CYSB,Sudbury Airport,46.625,-80.7989,1.14,7.8496,0.7567,0.6901,0.2786,-0.023,-0.2003,training,Sudbury,Ontario
+"Sydney, Nova Scotia",CYQY,Sydney / J.A. Douglas McCurdy Airport,46.1611,-60.0498,0.427,6.0201,0.9177,0.3796,0.2002,0.2247,1.4494,commercial,Sydney,Nova Scotia
+"Terrace, British Columbia",CYXT,Northwest Regional Airport Terrace-Kitimat,54.4685,-128.576,0.436,7.1652,0.9287,0.3596,0.1939,-0.3308,1.1408,commercial,Terrace,British Columbia
+"The Pas, Manitoba",CYQD,The Pas Airport,53.9714,-101.091,1.14,5.6267,0.9159,0.6742,0.3769,1.4975,0.9397,seasonal,The Pas,Manitoba
+"Thompson, Manitoba",CYTH,Thompson Airport,55.8011,-97.8642,1.14,7.9313,0.9234,0.6243,0.2703,-0.017,0.4435,commercial,Thompson,Manitoba
+"Thunder Bay, Ontario",CYQT,Thunder Bay International Airport,48.3719,-89.3239,1.14,9.0552,0.666,0.3849,0.1645,-1.5206,-0.3841,training,Thunder Bay,Ontario
+"Timmins, Ontario",CYTS,Timmins/Victor M. Power,48.5697,-81.3767,0.506,7.3852,0.9198,0.4547,0.195,-0.3038,0.9307,commercial,Timmins,Ontario
+"Tofino, British Columbia",CYAZ,Tofino / Long Beach Airport,49.0798,-125.7756,0.568,6.2687,0.8093,1.2151,0.4587,2.166,-0.3822,seasonal,Tofino,British Columbia
+"Toronto/Billy Bishop Toronto City, Ontario",CYTZ,Billy Bishop Toronto City Airport,43.6279,-79.3955,1.14,9.1527,0.6992,0.6129,0.2311,-0.9573,-0.6663,training,Toronto/Billy Bishop Toronto City,Ontario
+"Toronto/Lester B. Pearson International, Ontario",CYYZ,Toronto Pearson International Airport,43.6759,-79.6294,0.815,10.3996,0.9958,0.1216,0.0577,-2.5774,0.8023,commercial,Toronto/Lester B. Pearson International,Ontario
+"Val-d'Or, Quebec",CYVO,Val-d'Or Airport,48.0533,-77.7828,1.14,7.3133,0.8285,0.6644,0.3123,0.3865,0.1981,commercial,Val-d'Or,Quebec
+"Vancouver Harbour, British Columbia",CYHC,Vancouver Harbour Water Aerodrome,49.2907,-123.1185,1.0,8.4728,0.9988,0.9879,0.3959,0.8067,-0.0909,seasonal,Vancouver Harbour,British Columbia
+"Vancouver International, British Columbia",CYVR,Vancouver International Airport,49.1939,-123.184,1.18,10.1049,0.9977,0.2845,0.1251,-1.9549,0.6095,commercial,Vancouver International,British Columbia
+"Victoria Harbour, British Columbia",CYWH,Victoria Harbour Seaplane Base,48.4238,-123.372,1.0,7.8363,0.9916,0.6443,0.2608,0.0834,0.7091,commercial,Victoria Harbour,British Columbia
+"Victoria International, British Columbia",CYYJ,Victoria International Airport,48.6472,-123.4278,1.18,9.0754,0.6438,0.5556,0.223,-1.0877,-0.7583,training,Victoria International,British Columbia
+"Wabush, Newfoundland and Labrador",CYWK,Wabush Airport,52.9219,-66.8644,1.14,6.592,0.9925,0.598,0.2727,0.6264,1.1551,commercial,Wabush,Newfoundland and Labrador
+"Whitecourt, Alberta",CYZU,Whitecourt Airport,54.1439,-115.787,1.14,7.5378,0.3721,-0.1869,0.3017,-1.3742,-0.5288,training,Whitecourt,Alberta
+"Whitehorse/Erik Nielsen International, Yukon",CYXY,Whitehorse / Erik Nielsen International Airport,60.7085,-135.0657,1.14,8.0392,0.6795,0.9264,0.4035,0.6306,-1.0128,seasonal,Whitehorse/Erik Nielsen International,Yukon
+"Williams Lake, British Columbia",CYWL,Williams Lake Airport,52.1831,-122.054,1.14,6.4326,0.9232,1.0434,0.4939,2.1092,0.0877,seasonal,Williams Lake,British Columbia
+"Windsor, Ontario",CYQG,Windsor International Airport,42.2756,-82.9556,1.18,8.3515,0.4697,0.4322,0.1924,-1.2249,-0.9394,training,Windsor,Ontario
+"Winnipeg/James Armstrong Richardson International, Manitoba",CYWG,Winnipeg / James Armstrong Richardson International Airport,49.91,-97.2399,1.18,9.1206,0.9156,0.2262,0.0908,-1.8096,0.7731,commercial,Winnipeg/James Armstrong Richardson International,Manitoba
+"Winnipeg/St. Andrews, Manitoba",CYAV,Winnipeg / St. Andrews Airport,50.0564,-97.0325,1.14,9.3488,0.4061,0.4688,0.182,-1.7266,-1.5153,training,Winnipeg/St. Andrews,Manitoba
+"Yellowknife, Northwest Territories",CYZF,Yellowknife International Airport,62.4628,-114.44,1.14,8.3327,0.8821,0.3605,0.1463,-1.0868,0.6726,commercial,Yellowknife,Northwest Territories
+"Yorkton Municipal, Saskatchewan",CYQV,Yorkton Municipal Airport,51.2647,-102.462,1.14,6.8725,0.5202,0.6289,0.3156,0.2428,-0.7036,training,Yorkton Municipal,Saskatchewan
+"Îles-de-la-Madeleine, Quebec",CYGR,Îles-de-la-Madeleine Airport,47.4252,-61.7786,1.14,5.8726,0.971,0.7003,0.3452,1.3532,1.0787,seasonal,Îles-de-la-Madeleine,Quebec

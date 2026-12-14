@@ -14,7 +14,7 @@ scores, by_h, bt, meta = data["scores"], data["scores_h"], data["backtest"], dat
 ui.hero("🏁 " + t("page_models"), t("mod_intro", origins=", ".join(meta["backtest_origins"]), h=meta["horizon"]))
 best = scores.iloc[0]
 c = st.columns(4)
-c[0].metric(t("mod_best"), ui.model_name(best["model"]))
+c[0].metric(t("mod_best"), ui.model_name(best["model"]).split(" (")[0], help=ui.model_name(best["model"]))
 c[1].metric(t("wape"), ui.fmt_pct(best["wape"], sign=False))
 c[2].metric(t("mod_skill"), ui.fmt_pct(100 * best["skill_vs_naive"], sign=False))
 c[3].metric(t("mod_coverage"), ui.fmt_pct(best["coverage"], sign=False))

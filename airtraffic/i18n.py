@@ -122,7 +122,7 @@ TEXT = {
                   "fr": "Backtest à origine glissante : les modèles sont entraînés avant chaque date de coupure ({origins}) et prévoient les {h} mois suivants de chaque aéroport. Ils ne voient jamais les mois qu'ils prédisent."},
     "mod_best": {"en": "Best model", "fr": "Meilleur modèle"},
     "mod_skill": {"en": "Better than seasonal naive by", "fr": "Meilleur que le naïf saisonnier de"},
-    "mod_coverage": {"en": "Real values inside the 80% interval", "fr": "Valeurs réelles dans l'intervalle 80 %"},
+    "mod_coverage": {"en": "Coverage of the 80% interval", "fr": "Couverture de l'intervalle 80 %"},
     "mod_scores": {"en": "Scores of the models", "fr": "Scores des modèles"},
     "mod_metrics_note": {"en": "WAPE: total absolute error divided by total traffic (lower is better). Bias: positive when the model forecasts too much. Skill: share of the error of the seasonal naive model that is removed. Coverage: share of real values inside the 80% interval (target 80%).",
                          "fr": "WAPE : erreur absolue totale divisée par le trafic total (plus bas = mieux). Biais : positif quand le modèle prévoit trop. Gain : part de l'erreur du modèle naïf saisonnier qui est éliminée. Couverture : part des valeurs réelles dans l'intervalle à 80 % (cible 80 %)."},

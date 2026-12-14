@@ -34,7 +34,8 @@ c = st.columns(4)
 c[0].metric(t("fc_next", month=ui.fmt_month(nx["date"])), ui.fmt_int(nx["forecast"]),
             help=t("fc_interval_help", lo=ui.fmt_int(nx["lower"]), hi=ui.fmt_int(nx["upper"])))
 c[1].metric(t("fc_next12"), ui.fmt_int(f["forecast"].sum()), f"{ui.fmt_pct(100 * (f['forecast'].sum() / l12 - 1))} {t('vs_last12')}")
-c[2].metric(t("fc_range"), f"{ui.fmt_int(nx['lower'])} – {ui.fmt_int(nx['upper'])}")
+c[2].metric(t("fc_range"), f"{ui.fmt_short(nx['lower'])} – {ui.fmt_short(nx['upper'])}",
+            help=t("fc_interval_help", lo=ui.fmt_int(nx["lower"]), hi=ui.fmt_int(nx["upper"])))
 c[3].metric(t("fc_error"), ui.fmt_pct(err, sign=False), help=t("fc_error_help"))
 
 ui.section(t("fc_chart"))

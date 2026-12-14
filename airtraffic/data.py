@@ -52,6 +52,10 @@ def build_monthly(raw, min_months=MIN_MONTHS):
         return pd.DataFrame(columns=COLUMNS)
 
     out = pd.concat(parts, ignore_index=True)
+    # drop airports with no traffic at all in the last 12 months (stations that stopped reporting)
+    recent = out[out["date"] > out["date"].max() - pd.DateOffset(months=12)]
+    active = recent.groupby("airport")["total"].sum()
+    out = out[out["airport"].isin(active[active > 0].index)]
     both = out["itinerant"].notna() & out["local"].notna()
     out.loc[both, "total"] = out.loc[both, "itinerant"] + out.loc[both, "local"]
     out = out.dropna(subset=["total"])

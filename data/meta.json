@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14 12:23 UTC",
+  "generated_at": "2026-12-14 12:36 UTC",
   "first_month": "2019-01",
   "last_month": "2026-09",
-  "airports": 126,
+  "airports": 121,
   "best_model": "ensemble",
   "explained_model": "random_forest",
   "backtest_origins": [
@@ -12,6 +12,6 @@
   ],
   "horizon": 12,
   "interval": 0.8,
-  "anomalies": 889,
-  "anomalies_last12": 31
+  "anomalies": 813,
+  "anomalies_last12": 29
 }

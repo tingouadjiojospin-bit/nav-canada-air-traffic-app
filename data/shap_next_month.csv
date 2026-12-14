@@ -1,1261 +1,1211 @@
 airport,feature,shap,value
-"Abbotsford, British Columbia",d1,0.04077,0.10067
-"Abbotsford, British Columbia",d2,0.00454,-0.02753
-"Abbotsford, British Columbia",d3,0.00507,-0.09478
-"Abbotsford, British Columbia",d_avg3,0.01014,-0.00721
-"Abbotsford, British Columbia",d6,-0.00479,0.00365
-"Abbotsford, British Columbia",level,0.00608,9.69884
-"Abbotsford, British Columbia",month,0.00271,10.0
-"Abbotsford, British Columbia",month_sin,0.00237,-0.86603
-"Abbotsford, British Columbia",month_cos,-0.00251,0.5
-"Abbotsford, British Columbia",province,0.00132,
-"Baie-Comeau, Quebec",d1,-0.0583,-0.28643
-"Baie-Comeau, Quebec",d2,0.00252,-0.29343
-"Baie-Comeau, Quebec",d3,0.00667,0.1757
-"Baie-Comeau, Quebec",d_avg3,-0.00779,-0.13472
-"Baie-Comeau, Quebec",d6,-0.01321,-0.17105
-"Baie-Comeau, Quebec",level,-0.00528,6.17164
-"Baie-Comeau, Quebec",month,0.00088,10.0
-"Baie-Comeau, Quebec",month_sin,-0.00228,-0.86603
-"Baie-Comeau, Quebec",month_cos,0.00218,0.5
-"Baie-Comeau, Quebec",province,0.00047,
-"Boundary Bay, British Columbia",d1,0.01136,-0.02957
-"Boundary Bay, British Columbia",d2,-0.00458,-0.20756
-"Boundary Bay, British Columbia",d3,0.00161,-0.10723
-"Boundary Bay, British Columbia",d_avg3,-0.01801,-0.11479
-"Boundary Bay, British Columbia",d6,-0.01972,-0.11911
-"Boundary Bay, British Columbia",level,0.00098,9.79449
-"Boundary Bay, British Columbia",month,0.00124,10.0
-"Boundary Bay, British Columbia",month_sin,0.00143,-0.86603
-"Boundary Bay, British Columbia",month_cos,-0.00048,0.5
-"Boundary Bay, British Columbia",province,5e-05,
-"Brandon Municipal, Manitoba",d1,0.0779,0.46489
-"Brandon Municipal, Manitoba",d2,0.01526,0.57754
-"Brandon Municipal, Manitoba",d3,-0.0017,0.60501
-"Brandon Municipal, Manitoba",d_avg3,0.05799,0.54915
-"Brandon Municipal, Manitoba",d6,0.03244,0.15471
-"Brandon Municipal, Manitoba",level,0.0179,7.94467
-"Brandon Municipal, Manitoba",month,-0.00245,10.0
-"Brandon Municipal, Manitoba",month_sin,-0.00432,-0.86603
-"Brandon Municipal, Manitoba",month_cos,-0.00134,0.5
-"Brandon Municipal, Manitoba",province,-0.00196,
-"Buffalo Narrows, Saskatchewan",d1,0.08463,0.15781
-"Buffalo Narrows, Saskatchewan",d2,-0.0029,-0.44731
-"Buffalo Narrows, Saskatchewan",d3,0.00548,-0.50977
-"Buffalo Narrows, Saskatchewan",d_avg3,-0.01282,-0.26642
-"Buffalo Narrows, Saskatchewan",d6,-0.01687,-0.15874
-"Buffalo Narrows, Saskatchewan",level,0.01563,5.56914
-"Buffalo Narrows, Saskatchewan",month,0.00692,10.0
-"Buffalo Narrows, Saskatchewan",month_sin,0.00444,-0.86603
-"Buffalo Narrows, Saskatchewan",month_cos,-0.00151,0.5
-"Buffalo Narrows, Saskatchewan",province,0.0075,
-"Calgary International, Alberta",d1,0.02239,0.05912
-"Calgary International, Alberta",d2,0.00182,0.01589
-"Calgary International, Alberta",d3,0.00092,0.05437
-"Calgary International, Alberta",d_avg3,0.02386,0.04313
-"Calgary International, Alberta",d6,-0.00185,0.01429
-"Calgary International, Alberta",level,0.00434,9.75288
-"Calgary International, Alberta",month,0.00028,10.0
-"Calgary International, Alberta",month_sin,0.00065,-0.86603
-"Calgary International, Alberta",month_cos,-0.00167,0.5
-"Calgary International, Alberta",province,-0.00328,
-"Calgary/Springbank, Alberta",d1,0.00933,-0.14128
-"Calgary/Springbank, Alberta",d2,-0.0017,-0.19844
-"Calgary/Springbank, Alberta",d3,0.01295,0.11318
-"Calgary/Springbank, Alberta",d_avg3,-0.00702,-0.07552
-"Calgary/Springbank, Alberta",d6,-0.00847,-0.07608
-"Calgary/Springbank, Alberta",level,0.00252,9.35618
-"Calgary/Springbank, Alberta",month,0.00018,10.0
-"Calgary/Springbank, Alberta",month_sin,-0.00134,-0.86603
-"Calgary/Springbank, Alberta",month_cos,0.00017,0.5
-"Calgary/Springbank, Alberta",province,-0.00065,
-"Campbell River, British Columbia",d1,0.06206,0.27022
-"Campbell River, British Columbia",d2,0.00712,0.05967
-"Campbell River, British Columbia",d3,0.00236,-0.16517
-"Campbell River, British Columbia",d_avg3,0.02784,0.0549
-"Campbell River, British Columbia",d6,-0.00072,-0.01083
-"Campbell River, British Columbia",level,0.00148,8.23166
-"Campbell River, British Columbia",month,0.00512,10.0
-"Campbell River, British Columbia",month_sin,0.00281,-0.86603
-"Campbell River, British Columbia",month_cos,-0.00633,0.5
-"Campbell River, British Columbia",province,0.00355,
-"Castlegar, British Columbia",d1,-0.13606,-0.5463
-"Castlegar, British Columbia",d2,0.0313,0.4286
-"Castlegar, British Columbia",d3,-0.00389,0.32704
-"Castlegar, British Columbia",d_avg3,0.02824,0.06978
-"Castlegar, British Columbia",d6,0.00392,0.01329
-"Castlegar, British Columbia",level,-0.01726,6.02424
-"Castlegar, British Columbia",month,-0.00289,10.0
-"Castlegar, British Columbia",month_sin,-0.00837,-0.86603
-"Castlegar, British Columbia",month_cos,0.00306,0.5
-"Castlegar, British Columbia",province,0.0064,
-"Charlottetown, Prince Edward Island",d1,-0.08217,-0.46137
-"Charlottetown, Prince Edward Island",d2,0.00614,-0.13741
-"Charlottetown, Prince Edward Island",d3,-0.00027,-0.19388
-"Charlottetown, Prince Edward Island",d_avg3,-0.02711,-0.26422
-"Charlottetown, Prince Edward Island",d6,-0.01311,-0.14403
-"Charlottetown, Prince Edward Island",level,0.00473,6.81865
-"Charlottetown, Prince Edward Island",month,0.00022,10.0
-"Charlottetown, Prince Edward Island",month_sin,-0.00422,-0.86603
-"Charlottetown, Prince Edward Island",month_cos,0.00325,0.5
-"Charlottetown, Prince Edward Island",province,0.00284,
-"Chibougamau/Chapais, Quebec",d1,0.00075,-0.12143
-"Chibougamau/Chapais, Quebec",d2,0.01049,0.11607
-"Chibougamau/Chapais, Quebec",d3,-0.01816,0.52573
-"Chibougamau/Chapais, Quebec",d_avg3,0.03272,0.17346
-"Chibougamau/Chapais, Quebec",d6,0.00475,0.09686
-"Chibougamau/Chapais, Quebec",level,-0.00874,6.56674
-"Chibougamau/Chapais, Quebec",month,-0.00125,10.0
-"Chibougamau/Chapais, Quebec",month_sin,-0.00334,-0.86603
-"Chibougamau/Chapais, Quebec",month_cos,-0.00137,0.5
-"Chibougamau/Chapais, Quebec",province,-0.00829,
-"Chicoutimi/St-Honoré, Quebec",d1,0.01479,0.03941
-"Chicoutimi/St-Honoré, Quebec",d2,0.01472,0.13461
-"Chicoutimi/St-Honoré, Quebec",d3,0.00517,0.07171
-"Chicoutimi/St-Honoré, Quebec",d_avg3,0.02125,0.08191
-"Chicoutimi/St-Honoré, Quebec",d6,0.00101,0.02897
-"Chicoutimi/St-Honoré, Quebec",level,0.00649,8.44849
-"Chicoutimi/St-Honoré, Quebec",month,0.00095,10.0
-"Chicoutimi/St-Honoré, Quebec",month_sin,0.00084,-0.86603
-"Chicoutimi/St-Honoré, Quebec",month_cos,-0.00072,0.5
-"Chicoutimi/St-Honoré, Quebec",province,-0.00249,
-"Churchill, Manitoba",d1,-0.04802,-0.21054
-"Churchill, Manitoba",d2,0.00308,-0.00172
-"Churchill, Manitoba",d3,-0.00272,-0.0165
-"Churchill, Manitoba",d_avg3,-0.01124,-0.07625
-"Churchill, Manitoba",d6,-0.00017,0.02094
-"Churchill, Manitoba",level,-0.0108,5.92856
-"Churchill, Manitoba",month,-0.00012,10.0
-"Churchill, Manitoba",month_sin,-0.00275,-0.86603
-"Churchill, Manitoba",month_cos,0.00107,0.5
-"Churchill, Manitoba",province,0.00034,
-"Comox, British Columbia",d1,0.01123,-0.0733
-"Comox, British Columbia",d2,0.00259,0.03253
-"Comox, British Columbia",d3,0.00041,-0.14019
-"Comox, British Columbia",d_avg3,-0.00991,-0.06032
-"Comox, British Columbia",d6,0.00151,0.01201
-"Comox, British Columbia",level,0.00187,7.00465
-"Comox, British Columbia",month,-0.00051,10.0
-"Comox, British Columbia",month_sin,-0.00215,-0.86603
-"Comox, British Columbia",month_cos,-0.00301,0.5
-"Comox, British Columbia",province,0.00239,
-"Cranbrook, British Columbia",d1,0.04737,0.22643
-"Cranbrook, British Columbia",d2,0.01596,0.34269
-"Cranbrook, British Columbia",d3,-0.00304,0.58824
-"Cranbrook, British Columbia",d_avg3,0.04658,0.38579
-"Cranbrook, British Columbia",d6,0.03474,0.2145
-"Cranbrook, British Columbia",level,-0.00164,7.26896
-"Cranbrook, British Columbia",month,-0.00245,10.0
-"Cranbrook, British Columbia",month_sin,-0.00465,-0.86603
-"Cranbrook, British Columbia",month_cos,0.00051,0.5
-"Cranbrook, British Columbia",province,0.00364,
-"Dauphin, Manitoba",d1,0.06592,0.2706
-"Dauphin, Manitoba",d2,0.00663,0.02853
-"Dauphin, Manitoba",d3,-0.01135,0.82403
-"Dauphin, Manitoba",d_avg3,0.04382,0.37439
-"Dauphin, Manitoba",d6,0.00908,0.07337
-"Dauphin, Manitoba",level,-0.00928,5.60175
-"Dauphin, Manitoba",month,0.00081,10.0
-"Dauphin, Manitoba",month_sin,-0.00127,-0.86603
-"Dauphin, Manitoba",month_cos,-0.00241,0.5
-"Dauphin, Manitoba",province,-0.00038,
-"Dawson Creek, British Columbia",d1,-0.04323,-0.18522
-"Dawson Creek, British Columbia",d2,-0.00688,-0.3559
-"Dawson Creek, British Columbia",d3,0.00338,-0.14187
-"Dawson Creek, British Columbia",d_avg3,-0.01592,-0.22766
-"Dawson Creek, British Columbia",d6,-0.00746,-0.29864
-"Dawson Creek, British Columbia",level,0.00269,5.6993
-"Dawson Creek, British Columbia",month,0.00383,10.0
-"Dawson Creek, British Columbia",month_sin,-0.00115,-0.86603
-"Dawson Creek, British Columbia",month_cos,-0.00045,0.5
-"Dawson Creek, British Columbia",province,0.00204,
-"Deer Lake, Newfoundland and Labrador",d1,0.00997,-0.04652
-"Deer Lake, Newfoundland and Labrador",d2,0.00524,0.04512
-"Deer Lake, Newfoundland and Labrador",d3,0.00074,-0.085
-"Deer Lake, Newfoundland and Labrador",d_avg3,-0.00042,-0.0288
-"Deer Lake, Newfoundland and Labrador",d6,-0.00586,-0.072
-"Deer Lake, Newfoundland and Labrador",level,0.00117,6.97829
-"Deer Lake, Newfoundland and Labrador",month,0.00049,10.0
-"Deer Lake, Newfoundland and Labrador",month_sin,-0.00135,-0.86603
-"Deer Lake, Newfoundland and Labrador",month_cos,-0.0,0.5
-"Deer Lake, Newfoundland and Labrador",province,-0.00262,
-"Dryden Regional, Ontario",d1,0.02907,0.08729
-"Dryden Regional, Ontario",d2,0.01102,0.47867
-"Dryden Regional, Ontario",d3,-0.01368,0.52243
-"Dryden Regional, Ontario",d_avg3,0.03914,0.3628
-"Dryden Regional, Ontario",d6,0.00514,0.07248
-"Dryden Regional, Ontario",level,-0.01205,6.486
-"Dryden Regional, Ontario",month,-0.00356,10.0
-"Dryden Regional, Ontario",month_sin,-0.00303,-0.86603
-"Dryden Regional, Ontario",month_cos,-0.00271,0.5
-"Dryden Regional, Ontario",province,0.00146,
-"Edmonton International, Alberta",d1,0.00869,0.00661
-"Edmonton International, Alberta",d2,0.00378,0.01527
-"Edmonton International, Alberta",d3,0.00219,0.00411
-"Edmonton International, Alberta",d_avg3,0.01214,0.00866
-"Edmonton International, Alberta",d6,-0.00073,-0.02276
-"Edmonton International, Alberta",level,0.00381,9.11194
-"Edmonton International, Alberta",month,0.00036,10.0
-"Edmonton International, Alberta",month_sin,0.00041,-0.86603
-"Edmonton International, Alberta",month_cos,-0.00156,0.5
-"Edmonton International, Alberta",province,-0.0021,
-"Edmonton/Villeneuve, Alberta",d1,-0.0486,-0.24178
-"Edmonton/Villeneuve, Alberta",d2,0.00662,0.01691
-"Edmonton/Villeneuve, Alberta",d3,-0.00302,-0.03173
-"Edmonton/Villeneuve, Alberta",d_avg3,-0.01374,-0.08553
-"Edmonton/Villeneuve, Alberta",d6,-0.00978,-0.10139
-"Edmonton/Villeneuve, Alberta",level,0.00445,8.59795
-"Edmonton/Villeneuve, Alberta",month,0.00126,10.0
-"Edmonton/Villeneuve, Alberta",month_sin,-0.00292,-0.86603
-"Edmonton/Villeneuve, Alberta",month_cos,0.00371,0.5
-"Edmonton/Villeneuve, Alberta",province,0.00198,
-"Flin Flon, Manitoba",d1,-0.18977,-0.59078
-"Flin Flon, Manitoba",d2,-0.05482,-0.69564
-"Flin Flon, Manitoba",d3,-0.0301,-1.37417
-"Flin Flon, Manitoba",d_avg3,-0.14987,-0.88686
-"Flin Flon, Manitoba",d6,-0.0249,-0.33642
-"Flin Flon, Manitoba",level,0.00183,5.68245
-"Flin Flon, Manitoba",month,0.00021,10.0
-"Flin Flon, Manitoba",month_sin,-0.00234,-0.86603
-"Flin Flon, Manitoba",month_cos,0.00537,0.5
-"Flin Flon, Manitoba",province,0.00715,
-"Fort McMurray, Alberta",d1,0.03832,0.09025
-"Fort McMurray, Alberta",d2,0.00772,0.0666
-"Fort McMurray, Alberta",d3,0.00458,-0.07699
-"Fort McMurray, Alberta",d_avg3,0.01702,0.02662
-"Fort McMurray, Alberta",d6,-0.00409,-0.02484
-"Fort McMurray, Alberta",level,0.00498,8.03811
-"Fort McMurray, Alberta",month,0.00292,10.0
-"Fort McMurray, Alberta",month_sin,0.00273,-0.86603
-"Fort McMurray, Alberta",month_cos,-0.00225,0.5
-"Fort McMurray, Alberta",province,-0.001,
-"Fort Nelson, British Columbia",d1,0.0232,-0.1015
-"Fort Nelson, British Columbia",d2,0.00217,-0.29042
-"Fort Nelson, British Columbia",d3,0.00577,-0.50702
-"Fort Nelson, British Columbia",d_avg3,-0.03462,-0.29965
-"Fort Nelson, British Columbia",d6,-0.03142,-0.45002
-"Fort Nelson, British Columbia",level,0.00037,6.08897
-"Fort Nelson, British Columbia",month,0.00012,10.0
-"Fort Nelson, British Columbia",month_sin,0.00021,-0.86603
-"Fort Nelson, British Columbia",month_cos,-0.00156,0.5
-"Fort Nelson, British Columbia",province,0.00451,
-"Fort Smith, Northwest Territories",d1,0.01663,0.0
-"Fort Smith, Northwest Territories",d2,0.01187,0.0
-"Fort Smith, Northwest Territories",d3,0.004,0.0
-"Fort Smith, Northwest Territories",d_avg3,0.01385,0.0
-"Fort Smith, Northwest Territories",d6,0.00435,0.0
-"Fort Smith, Northwest Territories",level,-0.02193,0.0
-"Fort Smith, Northwest Territories",month,-0.00092,10.0
-"Fort Smith, Northwest Territories",month_sin,-0.00067,-0.86603
-"Fort Smith, Northwest Territories",month_cos,-0.00071,0.5
-"Fort Smith, Northwest Territories",province,-0.00247,
-"Fort St. John, British Columbia",d1,-0.06186,-0.26767
-"Fort St. John, British Columbia",d2,-0.00267,-0.3069
-"Fort St. John, British Columbia",d3,-0.00163,-0.23332
-"Fort St. John, British Columbia",d_avg3,-0.03347,-0.26929
-"Fort St. John, British Columbia",d6,-0.01826,-0.26067
-"Fort St. John, British Columbia",level,-0.00363,7.37623
-"Fort St. John, British Columbia",month,-0.00015,10.0
-"Fort St. John, British Columbia",month_sin,-0.00271,-0.86603
-"Fort St. John, British Columbia",month_cos,0.0015,0.5
-"Fort St. John, British Columbia",province,0.00046,
-"Fredericton International, New Brunswick",d1,0.05536,0.20921
-"Fredericton International, New Brunswick",d2,0.00121,-0.14179
-"Fredericton International, New Brunswick",d3,0.00433,-0.09451
-"Fredericton International, New Brunswick",d_avg3,0.00872,-0.00903
-"Fredericton International, New Brunswick",d6,-0.00245,0.00295
-"Fredericton International, New Brunswick",level,0.00018,7.41058
-"Fredericton International, New Brunswick",month,0.00381,10.0
-"Fredericton International, New Brunswick",month_sin,0.00381,-0.86603
-"Fredericton International, New Brunswick",month_cos,-0.00487,0.5
-"Fredericton International, New Brunswick",province,-0.00126,
-"Gander International, Newfoundland and Labrador",d1,0.05583,0.18345
-"Gander International, Newfoundland and Labrador",d2,0.00574,-0.06665
-"Gander International, Newfoundland and Labrador",d3,0.00127,-0.15681
-"Gander International, Newfoundland and Labrador",d_avg3,0.0096,-0.01334
-"Gander International, Newfoundland and Labrador",d6,0.01842,0.10015
-"Gander International, Newfoundland and Labrador",level,0.00274,7.74774
-"Gander International, Newfoundland and Labrador",month,0.00168,10.0
-"Gander International, Newfoundland and Labrador",month_sin,0.0015,-0.86603
-"Gander International, Newfoundland and Labrador",month_cos,-0.00331,0.5
-"Gander International, Newfoundland and Labrador",province,-0.00316,
-"Gaspé, Quebec",d1,0.00827,-0.13712
-"Gaspé, Quebec",d2,0.00676,-0.16223
-"Gaspé, Quebec",d3,0.00212,-0.07666
-"Gaspé, Quebec",d_avg3,-0.01457,-0.12534
-"Gaspé, Quebec",d6,-0.00156,-0.06834
-"Gaspé, Quebec",level,-0.00188,5.62624
-"Gaspé, Quebec",month,0.0019,10.0
-"Gaspé, Quebec",month_sin,-0.00016,-0.86603
-"Gaspé, Quebec",month_cos,-0.00089,0.5
-"Gaspé, Quebec",province,0.00317,
-"Goose Bay, Newfoundland and Labrador",d1,0.01124,-0.03287
-"Goose Bay, Newfoundland and Labrador",d2,0.00588,-0.06739
-"Goose Bay, Newfoundland and Labrador",d3,0.00192,0.02217
-"Goose Bay, Newfoundland and Labrador",d_avg3,0.00588,-0.02603
-"Goose Bay, Newfoundland and Labrador",d6,-0.00092,-0.02362
-"Goose Bay, Newfoundland and Labrador",level,0.0041,7.63014
-"Goose Bay, Newfoundland and Labrador",month,0.0022,10.0
-"Goose Bay, Newfoundland and Labrador",month_sin,0.00061,-0.86603
-"Goose Bay, Newfoundland and Labrador",month_cos,-0.00062,0.5
-"Goose Bay, Newfoundland and Labrador",province,-0.00374,
-"Grande Prairie, Alberta",d1,0.00474,-0.00782
-"Grande Prairie, Alberta",d2,0.00209,-0.02836
-"Grande Prairie, Alberta",d3,0.00535,0.0814
-"Grande Prairie, Alberta",d_avg3,0.00944,0.01508
-"Grande Prairie, Alberta",d6,0.00087,-0.01298
-"Grande Prairie, Alberta",level,0.00237,8.0633
-"Grande Prairie, Alberta",month,0.00044,10.0
-"Grande Prairie, Alberta",month_sin,-0.00073,-0.86603
-"Grande Prairie, Alberta",month_cos,-0.0014,0.5
-"Grande Prairie, Alberta",province,-0.00222,
-"Halifax/Robert L. Stanfield International, Nova Scotia",d1,0.0041,0.01024
-"Halifax/Robert L. Stanfield International, Nova Scotia",d2,0.00071,0.03072
-"Halifax/Robert L. Stanfield International, Nova Scotia",d3,0.0055,0.11817
-"Halifax/Robert L. Stanfield International, Nova Scotia",d_avg3,0.01949,0.05304
-"Halifax/Robert L. Stanfield International, Nova Scotia",d6,0.00607,0.05776
-"Halifax/Robert L. Stanfield International, Nova Scotia",level,0.00454,8.51408
-"Halifax/Robert L. Stanfield International, Nova Scotia",month,-0.00131,10.0
+"Abbotsford, British Columbia",d1,0.02906,0.10067
+"Abbotsford, British Columbia",d2,-0.00189,-0.02753
+"Abbotsford, British Columbia",d3,0.00306,-0.09478
+"Abbotsford, British Columbia",d_avg3,-0.00014,-0.00721
+"Abbotsford, British Columbia",d6,-0.00676,0.00365
+"Abbotsford, British Columbia",level,0.00502,9.69884
+"Abbotsford, British Columbia",month,0.00214,10.0
+"Abbotsford, British Columbia",month_sin,0.00183,-0.86603
+"Abbotsford, British Columbia",month_cos,-0.00371,0.5
+"Abbotsford, British Columbia",province,-0.00087,
+"Baie-Comeau, Quebec",d1,-0.07242,-0.28643
+"Baie-Comeau, Quebec",d2,-0.00215,-0.29343
+"Baie-Comeau, Quebec",d3,0.00506,0.1757
+"Baie-Comeau, Quebec",d_avg3,-0.01461,-0.13472
+"Baie-Comeau, Quebec",d6,-0.01378,-0.17105
+"Baie-Comeau, Quebec",level,-0.0046,6.17164
+"Baie-Comeau, Quebec",month,-0.0003,10.0
+"Baie-Comeau, Quebec",month_sin,3e-05,-0.86603
+"Baie-Comeau, Quebec",month_cos,0.00068,0.5
+"Baie-Comeau, Quebec",province,-0.00328,
+"Boundary Bay, British Columbia",d1,0.00169,-0.02957
+"Boundary Bay, British Columbia",d2,-0.01009,-0.20756
+"Boundary Bay, British Columbia",d3,-0.00012,-0.10723
+"Boundary Bay, British Columbia",d_avg3,-0.02667,-0.11479
+"Boundary Bay, British Columbia",d6,-0.02124,-0.11911
+"Boundary Bay, British Columbia",level,0.0001,9.79449
+"Boundary Bay, British Columbia",month,0.00128,10.0
+"Boundary Bay, British Columbia",month_sin,0.00149,-0.86603
+"Boundary Bay, British Columbia",month_cos,-0.00123,0.5
+"Boundary Bay, British Columbia",province,-0.00246,
+"Brandon Municipal, Manitoba",d1,0.07074,0.46489
+"Brandon Municipal, Manitoba",d2,0.00857,0.57754
+"Brandon Municipal, Manitoba",d3,-0.00156,0.60501
+"Brandon Municipal, Manitoba",d_avg3,0.05315,0.54915
+"Brandon Municipal, Manitoba",d6,0.03565,0.15471
+"Brandon Municipal, Manitoba",level,0.01543,7.94467
+"Brandon Municipal, Manitoba",month,-0.00415,10.0
+"Brandon Municipal, Manitoba",month_sin,-0.0032,-0.86603
+"Brandon Municipal, Manitoba",month_cos,-0.00069,0.5
+"Brandon Municipal, Manitoba",province,-0.00385,
+"Buffalo Narrows, Saskatchewan",d1,0.07206,0.15781
+"Buffalo Narrows, Saskatchewan",d2,-0.00149,-0.44731
+"Buffalo Narrows, Saskatchewan",d3,0.00264,-0.50977
+"Buffalo Narrows, Saskatchewan",d_avg3,-0.02536,-0.26642
+"Buffalo Narrows, Saskatchewan",d6,-0.02151,-0.15874
+"Buffalo Narrows, Saskatchewan",level,0.01671,5.56914
+"Buffalo Narrows, Saskatchewan",month,0.00845,10.0
+"Buffalo Narrows, Saskatchewan",month_sin,0.00307,-0.86603
+"Buffalo Narrows, Saskatchewan",month_cos,-0.00362,0.5
+"Buffalo Narrows, Saskatchewan",province,0.00256,
+"Calgary International, Alberta",d1,0.01293,0.05912
+"Calgary International, Alberta",d2,-0.00407,0.01589
+"Calgary International, Alberta",d3,-0.00214,0.05437
+"Calgary International, Alberta",d_avg3,0.01366,0.04313
+"Calgary International, Alberta",d6,-0.00446,0.01429
+"Calgary International, Alberta",level,0.0039,9.75288
+"Calgary International, Alberta",month,0.00075,10.0
+"Calgary International, Alberta",month_sin,0.00013,-0.86603
+"Calgary International, Alberta",month_cos,-0.00192,0.5
+"Calgary International, Alberta",province,0.00258,
+"Calgary/Springbank, Alberta",d1,-0.00043,-0.14128
+"Calgary/Springbank, Alberta",d2,-0.00866,-0.19844
+"Calgary/Springbank, Alberta",d3,0.00728,0.11318
+"Calgary/Springbank, Alberta",d_avg3,-0.01916,-0.07552
+"Calgary/Springbank, Alberta",d6,-0.01471,-0.07608
+"Calgary/Springbank, Alberta",level,0.00093,9.35618
+"Calgary/Springbank, Alberta",month,-0.0004,10.0
+"Calgary/Springbank, Alberta",month_sin,-0.00094,-0.86603
+"Calgary/Springbank, Alberta",month_cos,0.00014,0.5
+"Calgary/Springbank, Alberta",province,0.00272,
+"Campbell River, British Columbia",d1,0.04963,0.27022
+"Campbell River, British Columbia",d2,0.00197,0.05967
+"Campbell River, British Columbia",d3,-0.00146,-0.16517
+"Campbell River, British Columbia",d_avg3,0.01473,0.0549
+"Campbell River, British Columbia",d6,-0.00405,-0.01083
+"Campbell River, British Columbia",level,-0.00072,8.23166
+"Campbell River, British Columbia",month,0.00334,10.0
+"Campbell River, British Columbia",month_sin,0.00248,-0.86603
+"Campbell River, British Columbia",month_cos,-0.00596,0.5
+"Campbell River, British Columbia",province,0.00149,
+"Castlegar, British Columbia",d1,-0.11078,-0.5463
+"Castlegar, British Columbia",d2,0.02496,0.4286
+"Castlegar, British Columbia",d3,-0.00375,0.32704
+"Castlegar, British Columbia",d_avg3,0.01447,0.06978
+"Castlegar, British Columbia",d6,0.0005,0.01329
+"Castlegar, British Columbia",level,-0.01626,6.02424
+"Castlegar, British Columbia",month,-0.00398,10.0
+"Castlegar, British Columbia",month_sin,-0.00537,-0.86603
+"Castlegar, British Columbia",month_cos,0.00242,0.5
+"Castlegar, British Columbia",province,0.00251,
+"Charlottetown, Prince Edward Island",d1,-0.08312,-0.46137
+"Charlottetown, Prince Edward Island",d2,-0.00432,-0.13741
+"Charlottetown, Prince Edward Island",d3,-0.00271,-0.19388
+"Charlottetown, Prince Edward Island",d_avg3,-0.03571,-0.26422
+"Charlottetown, Prince Edward Island",d6,-0.01668,-0.14403
+"Charlottetown, Prince Edward Island",level,0.00325,6.81865
+"Charlottetown, Prince Edward Island",month,-0.00091,10.0
+"Charlottetown, Prince Edward Island",month_sin,-0.00275,-0.86603
+"Charlottetown, Prince Edward Island",month_cos,0.00149,0.5
+"Charlottetown, Prince Edward Island",province,0.00059,
+"Chibougamau/Chapais, Quebec",d1,-0.00902,-0.12143
+"Chibougamau/Chapais, Quebec",d2,0.00551,0.11607
+"Chibougamau/Chapais, Quebec",d3,-0.02147,0.52573
+"Chibougamau/Chapais, Quebec",d_avg3,0.02357,0.17346
+"Chibougamau/Chapais, Quebec",d6,-0.00178,0.09686
+"Chibougamau/Chapais, Quebec",level,-0.01179,6.56674
+"Chibougamau/Chapais, Quebec",month,-0.00321,10.0
+"Chibougamau/Chapais, Quebec",month_sin,-0.00362,-0.86603
+"Chibougamau/Chapais, Quebec",month_cos,-0.00153,0.5
+"Chibougamau/Chapais, Quebec",province,-0.00671,
+"Chicoutimi/St-Honoré, Quebec",d1,0.00785,0.03941
+"Chicoutimi/St-Honoré, Quebec",d2,0.0078,0.13461
+"Chicoutimi/St-Honoré, Quebec",d3,0.00298,0.07171
+"Chicoutimi/St-Honoré, Quebec",d_avg3,0.0103,0.08191
+"Chicoutimi/St-Honoré, Quebec",d6,-0.00224,0.02897
+"Chicoutimi/St-Honoré, Quebec",level,0.00479,8.44849
+"Chicoutimi/St-Honoré, Quebec",month,0.00072,10.0
+"Chicoutimi/St-Honoré, Quebec",month_sin,0.00069,-0.86603
+"Chicoutimi/St-Honoré, Quebec",month_cos,-0.00022,0.5
+"Chicoutimi/St-Honoré, Quebec",province,-0.00364,
+"Churchill, Manitoba",d1,-0.05901,-0.21054
+"Churchill, Manitoba",d2,-0.00164,-0.00172
+"Churchill, Manitoba",d3,-0.00578,-0.0165
+"Churchill, Manitoba",d_avg3,-0.02053,-0.07625
+"Churchill, Manitoba",d6,-0.00236,0.02094
+"Churchill, Manitoba",level,-0.01278,5.92856
+"Churchill, Manitoba",month,-0.0002,10.0
+"Churchill, Manitoba",month_sin,-0.00176,-0.86603
+"Churchill, Manitoba",month_cos,0.00058,0.5
+"Churchill, Manitoba",province,-0.00273,
+"Comox, British Columbia",d1,-5e-05,-0.0733
+"Comox, British Columbia",d2,-0.00222,0.03253
+"Comox, British Columbia",d3,-0.00104,-0.14019
+"Comox, British Columbia",d_avg3,-0.02135,-0.06032
+"Comox, British Columbia",d6,-0.00324,0.01201
+"Comox, British Columbia",level,0.0009,7.00465
+"Comox, British Columbia",month,-0.002,10.0
+"Comox, British Columbia",month_sin,-0.00206,-0.86603
+"Comox, British Columbia",month_cos,-0.0027,0.5
+"Comox, British Columbia",province,0.00109,
+"Cranbrook, British Columbia",d1,0.03564,0.22643
+"Cranbrook, British Columbia",d2,0.01272,0.34269
+"Cranbrook, British Columbia",d3,-0.00715,0.58824
+"Cranbrook, British Columbia",d_avg3,0.04062,0.38579
+"Cranbrook, British Columbia",d6,0.03182,0.2145
+"Cranbrook, British Columbia",level,-0.00622,7.26896
+"Cranbrook, British Columbia",month,-0.00266,10.0
+"Cranbrook, British Columbia",month_sin,-0.00496,-0.86603
+"Cranbrook, British Columbia",month_cos,0.00154,0.5
+"Cranbrook, British Columbia",province,0.00244,
+"Dauphin, Manitoba",d1,0.05259,0.2706
+"Dauphin, Manitoba",d2,-0.00172,0.02853
+"Dauphin, Manitoba",d3,-0.00876,0.82403
+"Dauphin, Manitoba",d_avg3,0.02722,0.37439
+"Dauphin, Manitoba",d6,-0.00151,0.07337
+"Dauphin, Manitoba",level,-0.01144,5.60175
+"Dauphin, Manitoba",month,0.00025,10.0
+"Dauphin, Manitoba",month_sin,-0.00092,-0.86603
+"Dauphin, Manitoba",month_cos,-0.00208,0.5
+"Dauphin, Manitoba",province,-0.00428,
+"Dawson Creek, British Columbia",d1,-0.05393,-0.18522
+"Dawson Creek, British Columbia",d2,-0.00093,-0.3559
+"Dawson Creek, British Columbia",d3,0.00087,-0.14187
+"Dawson Creek, British Columbia",d_avg3,-0.02543,-0.22766
+"Dawson Creek, British Columbia",d6,-0.00841,-0.29864
+"Dawson Creek, British Columbia",level,0.00493,5.6993
+"Dawson Creek, British Columbia",month,0.00166,10.0
+"Dawson Creek, British Columbia",month_sin,-0.00039,-0.86603
+"Dawson Creek, British Columbia",month_cos,-0.0008,0.5
+"Dawson Creek, British Columbia",province,-0.00071,
+"Deer Lake, Newfoundland and Labrador",d1,-0.00076,-0.04652
+"Deer Lake, Newfoundland and Labrador",d2,0.00048,0.04512
+"Deer Lake, Newfoundland and Labrador",d3,-0.00026,-0.085
+"Deer Lake, Newfoundland and Labrador",d_avg3,-0.01047,-0.0288
+"Deer Lake, Newfoundland and Labrador",d6,-0.00809,-0.072
+"Deer Lake, Newfoundland and Labrador",level,0.00129,6.97829
+"Deer Lake, Newfoundland and Labrador",month,-0.0001,10.0
+"Deer Lake, Newfoundland and Labrador",month_sin,-0.00078,-0.86603
+"Deer Lake, Newfoundland and Labrador",month_cos,-0.0015,0.5
+"Deer Lake, Newfoundland and Labrador",province,0.00061,
+"Dryden Regional, Ontario",d1,0.01211,0.08729
+"Dryden Regional, Ontario",d2,0.00597,0.47867
+"Dryden Regional, Ontario",d3,-0.01787,0.52243
+"Dryden Regional, Ontario",d_avg3,0.03215,0.3628
+"Dryden Regional, Ontario",d6,-0.00242,0.07248
+"Dryden Regional, Ontario",level,-0.01383,6.486
+"Dryden Regional, Ontario",month,-0.00323,10.0
+"Dryden Regional, Ontario",month_sin,-0.00379,-0.86603
+"Dryden Regional, Ontario",month_cos,-0.00318,0.5
+"Dryden Regional, Ontario",province,0.0025,
+"Edmonton International, Alberta",d1,-0.00179,0.00661
+"Edmonton International, Alberta",d2,-0.00211,0.01527
+"Edmonton International, Alberta",d3,-0.00176,0.00411
+"Edmonton International, Alberta",d_avg3,0.00167,0.00866
+"Edmonton International, Alberta",d6,-0.004,-0.02276
+"Edmonton International, Alberta",level,0.00339,9.11194
+"Edmonton International, Alberta",month,0.001,10.0
+"Edmonton International, Alberta",month_sin,0.00119,-0.86603
+"Edmonton International, Alberta",month_cos,-0.00138,0.5
+"Edmonton International, Alberta",province,0.00159,
+"Edmonton/Villeneuve, Alberta",d1,-0.05952,-0.24178
+"Edmonton/Villeneuve, Alberta",d2,0.00193,0.01691
+"Edmonton/Villeneuve, Alberta",d3,-0.00621,-0.03173
+"Edmonton/Villeneuve, Alberta",d_avg3,-0.02415,-0.08553
+"Edmonton/Villeneuve, Alberta",d6,-0.01433,-0.10139
+"Edmonton/Villeneuve, Alberta",level,0.00035,8.59795
+"Edmonton/Villeneuve, Alberta",month,-0.00018,10.0
+"Edmonton/Villeneuve, Alberta",month_sin,-0.00216,-0.86603
+"Edmonton/Villeneuve, Alberta",month_cos,0.00258,0.5
+"Edmonton/Villeneuve, Alberta",province,0.00333,
+"Flin Flon, Manitoba",d1,-0.14364,-0.59078
+"Flin Flon, Manitoba",d2,-0.04199,-0.69564
+"Flin Flon, Manitoba",d3,-0.01744,-1.37417
+"Flin Flon, Manitoba",d_avg3,-0.09198,-0.88686
+"Flin Flon, Manitoba",d6,-0.02967,-0.33642
+"Flin Flon, Manitoba",level,0.01109,5.68245
+"Flin Flon, Manitoba",month,0.00232,10.0
+"Flin Flon, Manitoba",month_sin,0.00174,-0.86603
+"Flin Flon, Manitoba",month_cos,-0.00106,0.5
+"Flin Flon, Manitoba",province,-0.0003,
+"Fort McMurray, Alberta",d1,0.02693,0.09025
+"Fort McMurray, Alberta",d2,0.0023,0.0666
+"Fort McMurray, Alberta",d3,0.00087,-0.07699
+"Fort McMurray, Alberta",d_avg3,0.00715,0.02662
+"Fort McMurray, Alberta",d6,-0.00745,-0.02484
+"Fort McMurray, Alberta",level,0.00258,8.03811
+"Fort McMurray, Alberta",month,0.00299,10.0
+"Fort McMurray, Alberta",month_sin,0.00267,-0.86603
+"Fort McMurray, Alberta",month_cos,-0.00352,0.5
+"Fort McMurray, Alberta",province,0.00363,
+"Fort Nelson, British Columbia",d1,0.00691,-0.1015
+"Fort Nelson, British Columbia",d2,-0.01022,-0.29042
+"Fort Nelson, British Columbia",d3,-0.00085,-0.50702
+"Fort Nelson, British Columbia",d_avg3,-0.03206,-0.29965
+"Fort Nelson, British Columbia",d6,-0.02281,-0.45002
+"Fort Nelson, British Columbia",level,-0.00273,6.08897
+"Fort Nelson, British Columbia",month,0.00065,10.0
+"Fort Nelson, British Columbia",month_sin,-0.00118,-0.86603
+"Fort Nelson, British Columbia",month_cos,-0.00325,0.5
+"Fort Nelson, British Columbia",province,-0.00067,
+"Fort St. John, British Columbia",d1,-0.07201,-0.26767
+"Fort St. John, British Columbia",d2,-0.00963,-0.3069
+"Fort St. John, British Columbia",d3,-0.00382,-0.23332
+"Fort St. John, British Columbia",d_avg3,-0.04034,-0.26929
+"Fort St. John, British Columbia",d6,-0.02176,-0.26067
+"Fort St. John, British Columbia",level,-0.0039,7.37623
+"Fort St. John, British Columbia",month,5e-05,10.0
+"Fort St. John, British Columbia",month_sin,-0.00268,-0.86603
+"Fort St. John, British Columbia",month_cos,0.00064,0.5
+"Fort St. John, British Columbia",province,0.00067,
+"Fredericton International, New Brunswick",d1,0.04742,0.20921
+"Fredericton International, New Brunswick",d2,-0.00605,-0.14179
+"Fredericton International, New Brunswick",d3,0.00246,-0.09451
+"Fredericton International, New Brunswick",d_avg3,-0.00049,-0.00903
+"Fredericton International, New Brunswick",d6,-0.00411,0.00295
+"Fredericton International, New Brunswick",level,-0.00219,7.41058
+"Fredericton International, New Brunswick",month,0.0039,10.0
+"Fredericton International, New Brunswick",month_sin,0.00286,-0.86603
+"Fredericton International, New Brunswick",month_cos,-0.00479,0.5
+"Fredericton International, New Brunswick",province,-0.00687,
+"Gander International, Newfoundland and Labrador",d1,0.04479,0.18345
+"Gander International, Newfoundland and Labrador",d2,-0.00058,-0.06665
+"Gander International, Newfoundland and Labrador",d3,-0.00258,-0.15681
+"Gander International, Newfoundland and Labrador",d_avg3,0.00048,-0.01334
+"Gander International, Newfoundland and Labrador",d6,0.01113,0.10015
+"Gander International, Newfoundland and Labrador",level,0.00049,7.74774
+"Gander International, Newfoundland and Labrador",month,0.00124,10.0
+"Gander International, Newfoundland and Labrador",month_sin,0.00126,-0.86603
+"Gander International, Newfoundland and Labrador",month_cos,-0.00445,0.5
+"Gander International, Newfoundland and Labrador",province,0.00039,
+"Gaspé, Quebec",d1,-0.00189,-0.13712
+"Gaspé, Quebec",d2,-0.00029,-0.16223
+"Gaspé, Quebec",d3,0.00048,-0.07666
+"Gaspé, Quebec",d_avg3,-0.01753,-0.12534
+"Gaspé, Quebec",d6,-0.00736,-0.06834
+"Gaspé, Quebec",level,0.00024,5.62624
+"Gaspé, Quebec",month,0.00318,10.0
+"Gaspé, Quebec",month_sin,0.001,-0.86603
+"Gaspé, Quebec",month_cos,-0.00201,0.5
+"Gaspé, Quebec",province,0.00344,
+"Goose Bay, Newfoundland and Labrador",d1,-0.00044,-0.03287
+"Goose Bay, Newfoundland and Labrador",d2,-0.00098,-0.06739
+"Goose Bay, Newfoundland and Labrador",d3,-0.00065,0.02217
+"Goose Bay, Newfoundland and Labrador",d_avg3,-0.00554,-0.02603
+"Goose Bay, Newfoundland and Labrador",d6,-0.00481,-0.02362
+"Goose Bay, Newfoundland and Labrador",level,0.00177,7.63014
+"Goose Bay, Newfoundland and Labrador",month,0.00156,10.0
+"Goose Bay, Newfoundland and Labrador",month_sin,8e-05,-0.86603
+"Goose Bay, Newfoundland and Labrador",month_cos,-0.00172,0.5
+"Goose Bay, Newfoundland and Labrador",province,0.00012,
+"Grande Prairie, Alberta",d1,-0.0067,-0.00782
+"Grande Prairie, Alberta",d2,-0.00503,-0.02836
+"Grande Prairie, Alberta",d3,0.00347,0.0814
+"Grande Prairie, Alberta",d_avg3,-0.00067,0.01508
+"Grande Prairie, Alberta",d6,-0.00248,-0.01298
+"Grande Prairie, Alberta",level,0.00059,8.0633
+"Grande Prairie, Alberta",month,-0.0003,10.0
+"Grande Prairie, Alberta",month_sin,5e-05,-0.86603
+"Grande Prairie, Alberta",month_cos,-0.00089,0.5
+"Grande Prairie, Alberta",province,0.00136,
+"Halifax/Robert L. Stanfield International, Nova Scotia",d1,-0.00645,0.01024
+"Halifax/Robert L. Stanfield International, Nova Scotia",d2,-0.00402,0.03072
+"Halifax/Robert L. Stanfield International, Nova Scotia",d3,0.00388,0.11817
+"Halifax/Robert L. Stanfield International, Nova Scotia",d_avg3,0.01024,0.05304
+"Halifax/Robert L. Stanfield International, Nova Scotia",d6,0.00282,0.05776
+"Halifax/Robert L. Stanfield International, Nova Scotia",level,0.00286,8.51408
+"Halifax/Robert L. Stanfield International, Nova Scotia",month,-0.00227,10.0
 "Halifax/Robert L. Stanfield International, Nova Scotia",month_sin,-0.00127,-0.86603
-"Halifax/Robert L. Stanfield International, Nova Scotia",month_cos,-0.00118,0.5
-"Halifax/Robert L. Stanfield International, Nova Scotia",province,0.00104,
-"Hall Beach, Nunavut",d1,0.01614,0.0
-"Hall Beach, Nunavut",d2,0.00928,0.0
-"Hall Beach, Nunavut",d3,0.00243,0.0
-"Hall Beach, Nunavut",d_avg3,0.01407,0.0
-"Hall Beach, Nunavut",d6,0.00288,0.0
-"Hall Beach, Nunavut",level,-0.02037,0.0
-"Hall Beach, Nunavut",month,-0.00113,10.0
-"Hall Beach, Nunavut",month_sin,-0.00042,-0.86603
-"Hall Beach, Nunavut",month_cos,-0.00071,0.5
-"Hall Beach, Nunavut",province,0.00336,
-"Hamilton, Ontario",d1,0.05162,0.15612
-"Hamilton, Ontario",d2,0.01217,0.08944
-"Hamilton, Ontario",d3,-0.00072,0.04603
-"Hamilton, Ontario",d_avg3,0.02265,0.0972
-"Hamilton, Ontario",d6,0.01244,0.1136
-"Hamilton, Ontario",level,0.00642,7.93158
-"Hamilton, Ontario",month,0.00258,10.0
-"Hamilton, Ontario",month_sin,0.00067,-0.86603
-"Hamilton, Ontario",month_cos,-0.00289,0.5
-"Hamilton, Ontario",province,0.00255,
-"Havre St-Pierre, Quebec",d1,0.02424,0.03421
-"Havre St-Pierre, Quebec",d2,0.00394,-0.27205
-"Havre St-Pierre, Quebec",d3,0.00463,-0.09148
-"Havre St-Pierre, Quebec",d_avg3,-0.00931,-0.10977
-"Havre St-Pierre, Quebec",d6,-0.0113,-0.33376
-"Havre St-Pierre, Quebec",level,0.00394,5.64578
-"Havre St-Pierre, Quebec",month,0.00285,10.0
-"Havre St-Pierre, Quebec",month_sin,0.00146,-0.86603
-"Havre St-Pierre, Quebec",month_cos,-0.00232,0.5
-"Havre St-Pierre, Quebec",province,0.00423,
-"Hay River, Northwest Territories",d1,0.0103,-0.03971
-"Hay River, Northwest Territories",d2,0.00724,-0.17418
-"Hay River, Northwest Territories",d3,0.00979,0.1038
-"Hay River, Northwest Territories",d_avg3,0.00392,-0.0367
-"Hay River, Northwest Territories",d6,0.01563,0.05942
-"Hay River, Northwest Territories",level,-0.00753,5.93739
-"Hay River, Northwest Territories",month,0.00057,10.0
-"Hay River, Northwest Territories",month_sin,-0.00017,-0.86603
-"Hay River, Northwest Territories",month_cos,-0.00203,0.5
-"Hay River, Northwest Territories",province,-0.00135,
-"High Level, Alberta",d1,-0.13182,-0.48521
-"High Level, Alberta",d2,-0.07992,-1.05123
-"High Level, Alberta",d3,-0.00319,-0.25562
-"High Level, Alberta",d_avg3,-0.10016,-0.59735
-"High Level, Alberta",d6,-0.04643,-0.46642
-"High Level, Alberta",level,-0.00833,6.08179
-"High Level, Alberta",month,0.00054,10.0
-"High Level, Alberta",month_sin,-0.00483,-0.86603
-"High Level, Alberta",month_cos,0.00396,0.5
-"High Level, Alberta",province,-0.03483,
-"Inuvik/Mike Zubko, Northwest Territories",d1,0.02645,0.06519
-"Inuvik/Mike Zubko, Northwest Territories",d2,0.00728,-0.04479
-"Inuvik/Mike Zubko, Northwest Territories",d3,0.0062,-0.10521
-"Inuvik/Mike Zubko, Northwest Territories",d_avg3,0.0008,-0.02827
-"Inuvik/Mike Zubko, Northwest Territories",d6,-0.00028,0.00422
-"Inuvik/Mike Zubko, Northwest Territories",level,0.00195,6.68461
-"Inuvik/Mike Zubko, Northwest Territories",month,0.00159,10.0
-"Inuvik/Mike Zubko, Northwest Territories",month_sin,0.00038,-0.86603
-"Inuvik/Mike Zubko, Northwest Territories",month_cos,-0.0022,0.5
-"Inuvik/Mike Zubko, Northwest Territories",province,-0.00346,
-"Iqaluit, Nunavut",d1,-0.00011,-0.04733
-"Iqaluit, Nunavut",d2,0.0016,0.05396
-"Iqaluit, Nunavut",d3,0.00238,0.11945
-"Iqaluit, Nunavut",d_avg3,0.01542,0.04203
-"Iqaluit, Nunavut",d6,0.00699,0.06153
-"Iqaluit, Nunavut",level,-0.00035,7.26812
-"Iqaluit, Nunavut",month,-0.00106,10.0
-"Iqaluit, Nunavut",month_sin,-0.00115,-0.86603
-"Iqaluit, Nunavut",month_cos,-0.00121,0.5
-"Iqaluit, Nunavut",province,0.00062,
-"Island Lake, Manitoba",d1,0.00839,-0.09599
-"Island Lake, Manitoba",d2,0.00509,-0.06758
-"Island Lake, Manitoba",d3,0.00841,0.07347
-"Island Lake, Manitoba",d_avg3,0.00572,-0.03003
-"Island Lake, Manitoba",d6,0.01298,0.06979
-"Island Lake, Manitoba",level,0.00157,7.69549
-"Island Lake, Manitoba",month,0.00021,10.0
-"Island Lake, Manitoba",month_sin,-0.00102,-0.86603
-"Island Lake, Manitoba",month_cos,-0.00058,0.5
-"Island Lake, Manitoba",province,-0.002,
-"Kamloops, British Columbia",d1,-0.00244,-0.12815
-"Kamloops, British Columbia",d2,0.0021,-0.1007
-"Kamloops, British Columbia",d3,-0.00514,0.3217
-"Kamloops, British Columbia",d_avg3,0.01459,0.03095
-"Kamloops, British Columbia",d6,-0.00054,-0.03126
-"Kamloops, British Columbia",level,0.00275,8.0561
-"Kamloops, British Columbia",month,-0.00204,10.0
-"Kamloops, British Columbia",month_sin,-0.0025,-0.86603
-"Kamloops, British Columbia",month_cos,4e-05,0.5
-"Kamloops, British Columbia",province,-0.00132,
-"Kelowna, British Columbia",d1,0.01415,-0.06934
-"Kelowna, British Columbia",d2,-0.00061,-0.16721
-"Kelowna, British Columbia",d3,-0.00396,-0.19285
-"Kelowna, British Columbia",d_avg3,-0.01635,-0.14313
-"Kelowna, British Columbia",d6,-0.02132,-0.19263
-"Kelowna, British Columbia",level,0.00016,8.78816
-"Kelowna, British Columbia",month,0.00069,10.0
-"Kelowna, British Columbia",month_sin,0.00055,-0.86603
-"Kelowna, British Columbia",month_cos,-9e-05,0.5
-"Kelowna, British Columbia",province,0.0009,
-"Kenora, Ontario",d1,0.00743,-0.11109
-"Kenora, Ontario",d2,0.01871,0.14446
-"Kenora, Ontario",d3,0.00559,0.11543
-"Kenora, Ontario",d_avg3,0.02485,0.0496
-"Kenora, Ontario",d6,0.00291,-0.0488
-"Kenora, Ontario",level,0.00106,6.86473
-"Kenora, Ontario",month,0.00068,10.0
-"Kenora, Ontario",month_sin,-0.00041,-0.86603
-"Kenora, Ontario",month_cos,-0.00093,0.5
-"Kenora, Ontario",province,0.00623,
-"Kingston, Ontario",d1,0.05684,0.24165
-"Kingston, Ontario",d2,0.00086,-0.11824
-"Kingston, Ontario",d3,0.00441,-0.12177
-"Kingston, Ontario",d_avg3,0.00867,0.00055
-"Kingston, Ontario",d6,0.00935,0.06331
-"Kingston, Ontario",level,0.00037,8.05541
-"Kingston, Ontario",month,0.00208,10.0
-"Kingston, Ontario",month_sin,0.0036,-0.86603
-"Kingston, Ontario",month_cos,-0.00532,0.5
-"Kingston, Ontario",province,-0.00015,
-"Kitchener/Waterloo, Ontario",d1,0.01551,0.02669
-"Kitchener/Waterloo, Ontario",d2,0.0039,-0.04347
-"Kitchener/Waterloo, Ontario",d3,0.00295,-0.11506
-"Kitchener/Waterloo, Ontario",d_avg3,-0.00451,-0.04395
-"Kitchener/Waterloo, Ontario",d6,0.00644,0.04575
-"Kitchener/Waterloo, Ontario",level,0.00177,9.36784
-"Kitchener/Waterloo, Ontario",month,-0.00029,10.0
-"Kitchener/Waterloo, Ontario",month_sin,-0.00062,-0.86603
-"Kitchener/Waterloo, Ontario",month_cos,-0.00251,0.5
-"Kitchener/Waterloo, Ontario",province,-0.00115,
-"Kuujjuaq, Quebec",d1,-0.03149,-0.1801
-"Kuujjuaq, Quebec",d2,0.02485,0.22805
-"Kuujjuaq, Quebec",d3,0.00613,0.11989
-"Kuujjuaq, Quebec",d_avg3,0.02909,0.05594
-"Kuujjuaq, Quebec",d6,0.00323,0.03093
-"Kuujjuaq, Quebec",level,0.00344,7.28576
-"Kuujjuaq, Quebec",month,6e-05,10.0
-"Kuujjuaq, Quebec",month_sin,-0.00133,-0.86603
-"Kuujjuaq, Quebec",month_cos,0.00223,0.5
-"Kuujjuaq, Quebec",province,-0.00514,
-"Kuujjuarapik, Quebec",d1,0.01004,0.0
-"Kuujjuarapik, Quebec",d2,0.00629,0.04737
-"Kuujjuarapik, Quebec",d3,0.00327,-0.00443
-"Kuujjuarapik, Quebec",d_avg3,0.01256,0.01432
-"Kuujjuarapik, Quebec",d6,-0.00231,-0.02585
-"Kuujjuarapik, Quebec",level,-0.00082,6.35209
-"Kuujjuarapik, Quebec",month,0.001,10.0
-"Kuujjuarapik, Quebec",month_sin,0.00097,-0.86603
-"Kuujjuarapik, Quebec",month_cos,-0.0018,0.5
-"Kuujjuarapik, Quebec",province,-0.00097,
-"La Grande Rivière, Quebec",d1,0.01279,0.03127
-"La Grande Rivière, Quebec",d2,0.00791,0.08245
-"La Grande Rivière, Quebec",d3,0.00177,0.11708
-"La Grande Rivière, Quebec",d_avg3,0.01612,0.07693
-"La Grande Rivière, Quebec",d6,0.00497,0.04161
-"La Grande Rivière, Quebec",level,-0.00075,6.64814
-"La Grande Rivière, Quebec",month,0.00081,10.0
-"La Grande Rivière, Quebec",month_sin,0.00049,-0.86603
-"La Grande Rivière, Quebec",month_cos,-0.00106,0.5
-"La Grande Rivière, Quebec",province,-0.00343,
-"La Ronge, Saskatchewan",d1,0.0289,0.06779
-"La Ronge, Saskatchewan",d2,0.003,-0.13571
-"La Ronge, Saskatchewan",d3,0.00392,-0.09841
-"La Ronge, Saskatchewan",d_avg3,-0.00271,-0.05544
-"La Ronge, Saskatchewan",d6,-0.01346,-0.1078
-"La Ronge, Saskatchewan",level,-0.00021,6.93883
-"La Ronge, Saskatchewan",month,0.00178,10.0
-"La Ronge, Saskatchewan",month_sin,0.00262,-0.86603
-"La Ronge, Saskatchewan",month_cos,-0.00206,0.5
-"La Ronge, Saskatchewan",province,0.00125,
-"Langley, British Columbia",d1,-0.04262,-0.1934
-"Langley, British Columbia",d2,-0.00384,-0.23329
-"Langley, British Columbia",d3,0.00157,-0.33414
-"Langley, British Columbia",d_avg3,-0.02964,-0.25361
-"Langley, British Columbia",d6,-0.02551,-0.24042
-"Langley, British Columbia",level,-0.0019,8.4001
-"Langley, British Columbia",month,0.0001,10.0
-"Langley, British Columbia",month_sin,-0.00294,-0.86603
-"Langley, British Columbia",month_cos,0.00183,0.5
-"Langley, British Columbia",province,0.0015,
-"Lethbridge, Alberta",d1,-0.04302,-0.20161
-"Lethbridge, Alberta",d2,-0.01082,-0.3568
-"Lethbridge, Alberta",d3,0.00324,0.07178
-"Lethbridge, Alberta",d_avg3,-0.00836,-0.16221
-"Lethbridge, Alberta",d6,-0.01744,-0.21445
-"Lethbridge, Alberta",level,0.00178,7.71489
-"Lethbridge, Alberta",month,0.00253,10.0
-"Lethbridge, Alberta",month_sin,-0.00259,-0.86603
-"Lethbridge, Alberta",month_cos,0.00081,0.5
-"Lethbridge, Alberta",province,-0.00411,
-"Lloydminster, Alberta",d1,0.04886,0.12407
-"Lloydminster, Alberta",d2,0.00261,-0.21252
-"Lloydminster, Alberta",d3,0.00436,0.23535
-"Lloydminster, Alberta",d_avg3,0.02089,0.04897
-"Lloydminster, Alberta",d6,0.03279,0.20705
-"Lloydminster, Alberta",level,-0.00278,6.77864
-"Lloydminster, Alberta",month,0.00078,10.0
-"Lloydminster, Alberta",month_sin,-0.00014,-0.86603
-"Lloydminster, Alberta",month_cos,-0.00033,0.5
-"Lloydminster, Alberta",province,-0.00125,
-"London, Ontario",d1,0.0626,0.26166
-"London, Ontario",d2,-0.00107,-0.10635
-"London, Ontario",d3,0.00744,0.15445
-"London, Ontario",d_avg3,0.01205,0.10325
-"London, Ontario",d6,0.03379,0.15227
-"London, Ontario",level,0.00909,9.19225
-"London, Ontario",month,-0.001,10.0
-"London, Ontario",month_sin,0.00025,-0.86603
-"London, Ontario",month_cos,-0.00287,0.5
-"London, Ontario",province,0.00185,
-"Lourdes-de-Blanc-Sablon, Quebec",d1,0.05062,0.14115
-"Lourdes-de-Blanc-Sablon, Quebec",d2,0.00727,0.08421
-"Lourdes-de-Blanc-Sablon, Quebec",d3,0.00511,0.13072
-"Lourdes-de-Blanc-Sablon, Quebec",d_avg3,0.0191,0.11869
-"Lourdes-de-Blanc-Sablon, Quebec",d6,0.01041,0.07693
-"Lourdes-de-Blanc-Sablon, Quebec",level,-0.0152,5.99975
-"Lourdes-de-Blanc-Sablon, Quebec",month,0.00084,10.0
-"Lourdes-de-Blanc-Sablon, Quebec",month_sin,0.00028,-0.86603
-"Lourdes-de-Blanc-Sablon, Quebec",month_cos,-0.00294,0.5
-"Lourdes-de-Blanc-Sablon, Quebec",province,-0.00275,
-"Medicine Hat, Alberta",d1,-0.03771,-0.17215
-"Medicine Hat, Alberta",d2,0.00271,-0.02287
-"Medicine Hat, Alberta",d3,-0.00131,0.2365
-"Medicine Hat, Alberta",d_avg3,0.01005,0.01383
-"Medicine Hat, Alberta",d6,-0.00371,-0.06296
-"Medicine Hat, Alberta",level,0.00506,7.95425
-"Medicine Hat, Alberta",month,-0.00103,10.0
-"Medicine Hat, Alberta",month_sin,-0.00308,-0.86603
-"Medicine Hat, Alberta",month_cos,0.00155,0.5
-"Medicine Hat, Alberta",province,0.00178,
-"Moncton/Greater Moncton International, New Brunswick",d1,-0.03885,-0.18485
-"Moncton/Greater Moncton International, New Brunswick",d2,0.00058,-0.31925
-"Moncton/Greater Moncton International, New Brunswick",d3,-0.00443,-0.21497
-"Moncton/Greater Moncton International, New Brunswick",d_avg3,-0.03055,-0.23969
-"Moncton/Greater Moncton International, New Brunswick",d6,-0.02121,-0.16065
-"Moncton/Greater Moncton International, New Brunswick",level,-0.00387,9.07483
-"Moncton/Greater Moncton International, New Brunswick",month,0.001,10.0
-"Moncton/Greater Moncton International, New Brunswick",month_sin,-0.00222,-0.86603
-"Moncton/Greater Moncton International, New Brunswick",month_cos,0.00054,0.5
-"Moncton/Greater Moncton International, New Brunswick",province,-0.00809,
-"Mont-Joli, Quebec",d1,0.0132,-0.10271
-"Mont-Joli, Quebec",d2,0.00657,-0.15565
-"Mont-Joli, Quebec",d3,-0.00102,-0.01596
-"Mont-Joli, Quebec",d_avg3,-0.01761,-0.09144
-"Mont-Joli, Quebec",d6,0.00133,-0.01267
-"Mont-Joli, Quebec",level,-0.00607,5.94689
-"Mont-Joli, Quebec",month,0.00056,10.0
-"Mont-Joli, Quebec",month_sin,-0.00135,-0.86603
-"Mont-Joli, Quebec",month_cos,-0.00179,0.5
-"Mont-Joli, Quebec",province,0.00447,
-"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",d1,0.00777,-0.07533
-"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",d2,0.00215,-0.02117
-"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",d3,0.00833,0.06267
-"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",d_avg3,0.00866,-0.01128
-"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",d6,0.00032,-0.02746
-"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",level,0.00363,9.10723
-"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",month,0.00018,10.0
-"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",month_sin,-0.00057,-0.86603
-"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",month_cos,-0.00023,0.5
-"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",province,-0.00057,
-"Montréal/Mirabel International, Quebec",d1,0.05524,0.22726
-"Montréal/Mirabel International, Quebec",d2,0.00537,0.06039
-"Montréal/Mirabel International, Quebec",d3,0.00228,0.06954
-"Montréal/Mirabel International, Quebec",d_avg3,0.02141,0.11907
-"Montréal/Mirabel International, Quebec",d6,0.01581,0.12764
-"Montréal/Mirabel International, Quebec",level,0.00553,8.01953
-"Montréal/Mirabel International, Quebec",month,0.00132,10.0
-"Montréal/Mirabel International, Quebec",month_sin,-0.00117,-0.86603
-"Montréal/Mirabel International, Quebec",month_cos,-0.00262,0.5
-"Montréal/Mirabel International, Quebec",province,-0.00212,
-"Montréal/Pierre Elliott Trudeau International, Quebec",d1,0.01171,0.00962
-"Montréal/Pierre Elliott Trudeau International, Quebec",d2,0.00408,0.03608
-"Montréal/Pierre Elliott Trudeau International, Quebec",d3,0.00281,0.01017
-"Montréal/Pierre Elliott Trudeau International, Quebec",d_avg3,0.0138,0.01862
-"Montréal/Pierre Elliott Trudeau International, Quebec",d6,0.00186,0.01648
-"Montréal/Pierre Elliott Trudeau International, Quebec",level,0.00381,9.76177
-"Montréal/Pierre Elliott Trudeau International, Quebec",month,0.0005,10.0
-"Montréal/Pierre Elliott Trudeau International, Quebec",month_sin,0.00072,-0.86603
-"Montréal/Pierre Elliott Trudeau International, Quebec",month_cos,-0.00186,0.5
-"Montréal/Pierre Elliott Trudeau International, Quebec",province,-0.00032,
-"Moosonee, Ontario",d1,0.0273,0.04544
-"Moosonee, Ontario",d2,0.00146,-0.12692
-"Moosonee, Ontario",d3,-0.0005,-0.03897
-"Moosonee, Ontario",d_avg3,-0.00114,-0.04015
-"Moosonee, Ontario",d6,0.00159,0.01624
-"Moosonee, Ontario",level,0.00251,7.28532
-"Moosonee, Ontario",month,0.00199,10.0
-"Moosonee, Ontario",month_sin,0.00127,-0.86603
-"Moosonee, Ontario",month_cos,-0.00315,0.5
-"Moosonee, Ontario",province,0.00058,
-"Muskoka, Ontario",d1,0.0205,0.0552
-"Muskoka, Ontario",d2,0.00091,0.01358
-"Muskoka, Ontario",d3,0.00799,0.0666
-"Muskoka, Ontario",d_avg3,0.02353,0.04513
-"Muskoka, Ontario",d6,0.00534,0.04095
-"Muskoka, Ontario",level,-0.00055,6.58824
-"Muskoka, Ontario",month,0.00022,10.0
-"Muskoka, Ontario",month_sin,0.00125,-0.86603
-"Muskoka, Ontario",month_cos,-0.00208,0.5
-"Muskoka, Ontario",province,0.00429,
-"Nanaimo, British Columbia",d1,0.04216,0.18509
-"Nanaimo, British Columbia",d2,0.01927,0.247
-"Nanaimo, British Columbia",d3,0.00244,0.07116
-"Nanaimo, British Columbia",d_avg3,0.03589,0.16775
-"Nanaimo, British Columbia",d6,0.03126,0.17849
-"Nanaimo, British Columbia",level,0.0125,7.95687
-"Nanaimo, British Columbia",month,-0.00027,10.0
-"Nanaimo, British Columbia",month_sin,-0.00121,-0.86603
+"Halifax/Robert L. Stanfield International, Nova Scotia",month_cos,-0.00077,0.5
+"Halifax/Robert L. Stanfield International, Nova Scotia",province,0.00068,
+"Hamilton, Ontario",d1,0.04106,0.15612
+"Hamilton, Ontario",d2,0.00609,0.08944
+"Hamilton, Ontario",d3,-0.00524,0.04603
+"Hamilton, Ontario",d_avg3,0.01106,0.0972
+"Hamilton, Ontario",d6,0.00735,0.1136
+"Hamilton, Ontario",level,0.0045,7.93158
+"Hamilton, Ontario",month,0.0025,10.0
+"Hamilton, Ontario",month_sin,0.00041,-0.86603
+"Hamilton, Ontario",month_cos,-0.00357,0.5
+"Hamilton, Ontario",province,0.00202,
+"Havre St-Pierre, Quebec",d1,0.01249,0.03421
+"Havre St-Pierre, Quebec",d2,0.00089,-0.27205
+"Havre St-Pierre, Quebec",d3,0.00447,-0.09148
+"Havre St-Pierre, Quebec",d_avg3,-0.01655,-0.10977
+"Havre St-Pierre, Quebec",d6,-0.01884,-0.33376
+"Havre St-Pierre, Quebec",level,0.00759,5.64578
+"Havre St-Pierre, Quebec",month,0.00332,10.0
+"Havre St-Pierre, Quebec",month_sin,0.00259,-0.86603
+"Havre St-Pierre, Quebec",month_cos,-0.00221,0.5
+"Havre St-Pierre, Quebec",province,0.00283,
+"Hay River, Northwest Territories",d1,0.00209,-0.03971
+"Hay River, Northwest Territories",d2,-0.00094,-0.17418
+"Hay River, Northwest Territories",d3,0.00853,0.1038
+"Hay River, Northwest Territories",d_avg3,-0.00371,-0.0367
+"Hay River, Northwest Territories",d6,0.0102,0.05942
+"Hay River, Northwest Territories",level,-0.00663,5.93739
+"Hay River, Northwest Territories",month,0.00147,10.0
+"Hay River, Northwest Territories",month_sin,0.00067,-0.86603
+"Hay River, Northwest Territories",month_cos,-0.00273,0.5
+"Hay River, Northwest Territories",province,0.00139,
+"High Level, Alberta",d1,-0.12875,-0.48521
+"High Level, Alberta",d2,-0.04712,-1.05123
+"High Level, Alberta",d3,-0.00528,-0.25562
+"High Level, Alberta",d_avg3,-0.07698,-0.59735
+"High Level, Alberta",d6,-0.04179,-0.46642
+"High Level, Alberta",level,-0.00106,6.08179
+"High Level, Alberta",month,0.00242,10.0
+"High Level, Alberta",month_sin,0.00173,-0.86603
+"High Level, Alberta",month_cos,-0.00154,0.5
+"High Level, Alberta",province,-0.00024,
+"Inuvik/Mike Zubko, Northwest Territories",d1,0.01622,0.06519
+"Inuvik/Mike Zubko, Northwest Territories",d2,-0.00099,-0.04479
+"Inuvik/Mike Zubko, Northwest Territories",d3,0.00357,-0.10521
+"Inuvik/Mike Zubko, Northwest Territories",d_avg3,-0.00798,-0.02827
+"Inuvik/Mike Zubko, Northwest Territories",d6,-0.004,0.00422
+"Inuvik/Mike Zubko, Northwest Territories",level,-0.00128,6.68461
+"Inuvik/Mike Zubko, Northwest Territories",month,0.00019,10.0
+"Inuvik/Mike Zubko, Northwest Territories",month_sin,0.00064,-0.86603
+"Inuvik/Mike Zubko, Northwest Territories",month_cos,-0.003,0.5
+"Inuvik/Mike Zubko, Northwest Territories",province,0.00173,
+"Iqaluit, Nunavut",d1,-0.00866,-0.04733
+"Iqaluit, Nunavut",d2,-0.00256,0.05396
+"Iqaluit, Nunavut",d3,0.00153,0.11945
+"Iqaluit, Nunavut",d_avg3,0.00847,0.04203
+"Iqaluit, Nunavut",d6,0.00251,0.06153
+"Iqaluit, Nunavut",level,-0.00221,7.26812
+"Iqaluit, Nunavut",month,-0.00148,10.0
+"Iqaluit, Nunavut",month_sin,-0.00073,-0.86603
+"Iqaluit, Nunavut",month_cos,-0.00131,0.5
+"Iqaluit, Nunavut",province,0.00044,
+"Island Lake, Manitoba",d1,0.00011,-0.09599
+"Island Lake, Manitoba",d2,-0.00179,-0.06758
+"Island Lake, Manitoba",d3,0.00355,0.07347
+"Island Lake, Manitoba",d_avg3,-0.00588,-0.03003
+"Island Lake, Manitoba",d6,0.00504,0.06979
+"Island Lake, Manitoba",level,-0.00027,7.69549
+"Island Lake, Manitoba",month,-0.00123,10.0
+"Island Lake, Manitoba",month_sin,-0.00202,-0.86603
+"Island Lake, Manitoba",month_cos,-0.00154,0.5
+"Island Lake, Manitoba",province,-0.00375,
+"Kamloops, British Columbia",d1,-0.00973,-0.12815
+"Kamloops, British Columbia",d2,-0.00471,-0.1007
+"Kamloops, British Columbia",d3,-0.00481,0.3217
+"Kamloops, British Columbia",d_avg3,0.00477,0.03095
+"Kamloops, British Columbia",d6,-0.00441,-0.03126
+"Kamloops, British Columbia",level,0.00186,8.0561
+"Kamloops, British Columbia",month,-0.00263,10.0
+"Kamloops, British Columbia",month_sin,-0.00187,-0.86603
+"Kamloops, British Columbia",month_cos,0.00044,0.5
+"Kamloops, British Columbia",province,-0.00172,
+"Kelowna, British Columbia",d1,0.00406,-0.06934
+"Kelowna, British Columbia",d2,-0.00875,-0.16721
+"Kelowna, British Columbia",d3,-0.00683,-0.19285
+"Kelowna, British Columbia",d_avg3,-0.02523,-0.14313
+"Kelowna, British Columbia",d6,-0.02293,-0.19263
+"Kelowna, British Columbia",level,-0.00085,8.78816
+"Kelowna, British Columbia",month,0.00039,10.0
+"Kelowna, British Columbia",month_sin,0.00013,-0.86603
+"Kelowna, British Columbia",month_cos,-0.00144,0.5
+"Kelowna, British Columbia",province,-0.00065,
+"Kenora, Ontario",d1,-0.00288,-0.11109
+"Kenora, Ontario",d2,0.01245,0.14446
+"Kenora, Ontario",d3,0.00553,0.11543
+"Kenora, Ontario",d_avg3,0.01388,0.0496
+"Kenora, Ontario",d6,-0.00395,-0.0488
+"Kenora, Ontario",level,-0.00103,6.86473
+"Kenora, Ontario",month,-0.00012,10.0
+"Kenora, Ontario",month_sin,-0.00147,-0.86603
+"Kenora, Ontario",month_cos,-0.00018,0.5
+"Kenora, Ontario",province,0.00536,
+"Kingston, Ontario",d1,0.0471,0.24165
+"Kingston, Ontario",d2,-0.00755,-0.11824
+"Kingston, Ontario",d3,0.00033,-0.12177
+"Kingston, Ontario",d_avg3,-0.00023,0.00055
+"Kingston, Ontario",d6,0.00467,0.06331
+"Kingston, Ontario",level,-0.00107,8.05541
+"Kingston, Ontario",month,0.00253,10.0
+"Kingston, Ontario",month_sin,0.00231,-0.86603
+"Kingston, Ontario",month_cos,-0.00519,0.5
+"Kingston, Ontario",province,1e-05,
+"Kitchener/Waterloo, Ontario",d1,0.0059,0.02669
+"Kitchener/Waterloo, Ontario",d2,-0.00322,-0.04347
+"Kitchener/Waterloo, Ontario",d3,1e-05,-0.11506
+"Kitchener/Waterloo, Ontario",d_avg3,-0.01272,-0.04395
+"Kitchener/Waterloo, Ontario",d6,0.00165,0.04575
+"Kitchener/Waterloo, Ontario",level,0.00041,9.36784
+"Kitchener/Waterloo, Ontario",month,-0.00093,10.0
+"Kitchener/Waterloo, Ontario",month_sin,-0.00035,-0.86603
+"Kitchener/Waterloo, Ontario",month_cos,-0.00353,0.5
+"Kitchener/Waterloo, Ontario",province,-0.00025,
+"Kuujjuaq, Quebec",d1,-0.0418,-0.1801
+"Kuujjuaq, Quebec",d2,0.02525,0.22805
+"Kuujjuaq, Quebec",d3,0.00507,0.11989
+"Kuujjuaq, Quebec",d_avg3,0.01712,0.05594
+"Kuujjuaq, Quebec",d6,0.00059,0.03093
+"Kuujjuaq, Quebec",level,0.00194,7.28576
+"Kuujjuaq, Quebec",month,0.00064,10.0
+"Kuujjuaq, Quebec",month_sin,-0.00173,-0.86603
+"Kuujjuaq, Quebec",month_cos,0.00252,0.5
+"Kuujjuaq, Quebec",province,-0.00662,
+"Kuujjuarapik, Quebec",d1,-0.00097,0.0
+"Kuujjuarapik, Quebec",d2,0.0004,0.04737
+"Kuujjuarapik, Quebec",d3,0.00025,-0.00443
+"Kuujjuarapik, Quebec",d_avg3,0.00302,0.01432
+"Kuujjuarapik, Quebec",d6,-0.00452,-0.02585
+"Kuujjuarapik, Quebec",level,-0.00341,6.35209
+"Kuujjuarapik, Quebec",month,0.00152,10.0
+"Kuujjuarapik, Quebec",month_sin,0.00121,-0.86603
+"Kuujjuarapik, Quebec",month_cos,-0.00178,0.5
+"Kuujjuarapik, Quebec",province,-0.00148,
+"La Grande Rivière, Quebec",d1,0.00483,0.03127
+"La Grande Rivière, Quebec",d2,0.00155,0.08245
+"La Grande Rivière, Quebec",d3,0.00203,0.11708
+"La Grande Rivière, Quebec",d_avg3,0.00843,0.07693
+"La Grande Rivière, Quebec",d6,0.00066,0.04161
+"La Grande Rivière, Quebec",level,-0.00376,6.64814
+"La Grande Rivière, Quebec",month,0.00015,10.0
+"La Grande Rivière, Quebec",month_sin,0.00054,-0.86603
+"La Grande Rivière, Quebec",month_cos,-0.00094,0.5
+"La Grande Rivière, Quebec",province,-0.00295,
+"La Ronge, Saskatchewan",d1,0.02145,0.06779
+"La Ronge, Saskatchewan",d2,-0.00296,-0.13571
+"La Ronge, Saskatchewan",d3,0.00284,-0.09841
+"La Ronge, Saskatchewan",d_avg3,-0.01248,-0.05544
+"La Ronge, Saskatchewan",d6,-0.01612,-0.1078
+"La Ronge, Saskatchewan",level,-0.00066,6.93883
+"La Ronge, Saskatchewan",month,0.0022,10.0
+"La Ronge, Saskatchewan",month_sin,0.00085,-0.86603
+"La Ronge, Saskatchewan",month_cos,-0.00249,0.5
+"La Ronge, Saskatchewan",province,0.00217,
+"Langley, British Columbia",d1,-0.05299,-0.1934
+"Langley, British Columbia",d2,-0.01097,-0.23329
+"Langley, British Columbia",d3,-0.00085,-0.33414
+"Langley, British Columbia",d_avg3,-0.03888,-0.25361
+"Langley, British Columbia",d6,-0.02737,-0.24042
+"Langley, British Columbia",level,-0.00367,8.4001
+"Langley, British Columbia",month,-0.00071,10.0
+"Langley, British Columbia",month_sin,-0.00286,-0.86603
+"Langley, British Columbia",month_cos,0.00054,0.5
+"Langley, British Columbia",province,0.00069,
+"Lethbridge, Alberta",d1,-0.0591,-0.20161
+"Lethbridge, Alberta",d2,-0.00509,-0.3568
+"Lethbridge, Alberta",d3,0.00071,0.07178
+"Lethbridge, Alberta",d_avg3,-0.01743,-0.16221
+"Lethbridge, Alberta",d6,-0.01611,-0.21445
+"Lethbridge, Alberta",level,-0.00227,7.71489
+"Lethbridge, Alberta",month,0.00064,10.0
+"Lethbridge, Alberta",month_sin,-0.00238,-0.86603
+"Lethbridge, Alberta",month_cos,0.00054,0.5
+"Lethbridge, Alberta",province,0.00165,
+"Lloydminster, Alberta",d1,0.03783,0.12407
+"Lloydminster, Alberta",d2,-0.00782,-0.21252
+"Lloydminster, Alberta",d3,0.00061,0.23535
+"Lloydminster, Alberta",d_avg3,0.01304,0.04897
+"Lloydminster, Alberta",d6,0.0244,0.20705
+"Lloydminster, Alberta",level,-0.00621,6.77864
+"Lloydminster, Alberta",month,-1e-05,10.0
+"Lloydminster, Alberta",month_sin,-0.00029,-0.86603
+"Lloydminster, Alberta",month_cos,-0.00045,0.5
+"Lloydminster, Alberta",province,0.00429,
+"London, Ontario",d1,0.04943,0.26166
+"London, Ontario",d2,-0.00875,-0.10635
+"London, Ontario",d3,0.00508,0.15445
+"London, Ontario",d_avg3,0.00452,0.10325
+"London, Ontario",d6,0.02677,0.15227
+"London, Ontario",level,0.00716,9.19225
+"London, Ontario",month,2e-05,10.0
+"London, Ontario",month_sin,-0.00055,-0.86603
+"London, Ontario",month_cos,-0.00264,0.5
+"London, Ontario",province,0.00145,
+"Lourdes-de-Blanc-Sablon, Quebec",d1,0.04009,0.14115
+"Lourdes-de-Blanc-Sablon, Quebec",d2,-0.00018,0.08421
+"Lourdes-de-Blanc-Sablon, Quebec",d3,0.00379,0.13072
+"Lourdes-de-Blanc-Sablon, Quebec",d_avg3,0.01049,0.11869
+"Lourdes-de-Blanc-Sablon, Quebec",d6,0.00363,0.07693
+"Lourdes-de-Blanc-Sablon, Quebec",level,-0.01634,5.99975
+"Lourdes-de-Blanc-Sablon, Quebec",month,0.00124,10.0
+"Lourdes-de-Blanc-Sablon, Quebec",month_sin,-0.00034,-0.86603
+"Lourdes-de-Blanc-Sablon, Quebec",month_cos,-0.00292,0.5
+"Lourdes-de-Blanc-Sablon, Quebec",province,-0.0053,
+"Medicine Hat, Alberta",d1,-0.04772,-0.17215
+"Medicine Hat, Alberta",d2,-0.00294,-0.02287
+"Medicine Hat, Alberta",d3,-0.00081,0.2365
+"Medicine Hat, Alberta",d_avg3,0.00168,0.01383
+"Medicine Hat, Alberta",d6,-0.00533,-0.06296
+"Medicine Hat, Alberta",level,0.00337,7.95425
+"Medicine Hat, Alberta",month,-0.00116,10.0
+"Medicine Hat, Alberta",month_sin,-0.00205,-0.86603
+"Medicine Hat, Alberta",month_cos,0.00186,0.5
+"Medicine Hat, Alberta",province,0.00314,
+"Moncton/Greater Moncton International, New Brunswick",d1,-0.05204,-0.18485
+"Moncton/Greater Moncton International, New Brunswick",d2,-0.00799,-0.31925
+"Moncton/Greater Moncton International, New Brunswick",d3,-0.00846,-0.21497
+"Moncton/Greater Moncton International, New Brunswick",d_avg3,-0.04401,-0.23969
+"Moncton/Greater Moncton International, New Brunswick",d6,-0.022,-0.16065
+"Moncton/Greater Moncton International, New Brunswick",level,-0.00265,9.07483
+"Moncton/Greater Moncton International, New Brunswick",month,-0.00016,10.0
+"Moncton/Greater Moncton International, New Brunswick",month_sin,-0.00239,-0.86603
+"Moncton/Greater Moncton International, New Brunswick",month_cos,4e-05,0.5
+"Moncton/Greater Moncton International, New Brunswick",province,-0.02013,
+"Mont-Joli, Quebec",d1,0.00257,-0.10271
+"Mont-Joli, Quebec",d2,-0.00045,-0.15565
+"Mont-Joli, Quebec",d3,-0.00373,-0.01596
+"Mont-Joli, Quebec",d_avg3,-0.02313,-0.09144
+"Mont-Joli, Quebec",d6,-0.00216,-0.01267
+"Mont-Joli, Quebec",level,-0.00757,5.94689
+"Mont-Joli, Quebec",month,0.00027,10.0
+"Mont-Joli, Quebec",month_sin,-0.00064,-0.86603
+"Mont-Joli, Quebec",month_cos,-0.00274,0.5
+"Mont-Joli, Quebec",province,0.00387,
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",d1,-0.00178,-0.07533
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",d2,-0.0045,-0.02117
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",d3,0.00341,0.06267
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",d_avg3,-0.00136,-0.01128
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",d6,-0.00343,-0.02746
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",level,0.00263,9.10723
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",month,-0.00064,10.0
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",month_sin,-0.00058,-0.86603
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",month_cos,-0.00103,0.5
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",province,-0.00219,
+"Montréal/Mirabel International, Quebec",d1,0.04712,0.22726
+"Montréal/Mirabel International, Quebec",d2,0.00079,0.06039
+"Montréal/Mirabel International, Quebec",d3,-0.00178,0.06954
+"Montréal/Mirabel International, Quebec",d_avg3,0.0133,0.11907
+"Montréal/Mirabel International, Quebec",d6,0.00844,0.12764
+"Montréal/Mirabel International, Quebec",level,0.00514,8.01953
+"Montréal/Mirabel International, Quebec",month,0.00159,10.0
+"Montréal/Mirabel International, Quebec",month_sin,0.00015,-0.86603
+"Montréal/Mirabel International, Quebec",month_cos,-0.00344,0.5
+"Montréal/Mirabel International, Quebec",province,-0.00327,
+"Montréal/Pierre Elliott Trudeau International, Quebec",d1,0.0007,0.00962
+"Montréal/Pierre Elliott Trudeau International, Quebec",d2,-0.00049,0.03608
+"Montréal/Pierre Elliott Trudeau International, Quebec",d3,-0.0008,0.01017
+"Montréal/Pierre Elliott Trudeau International, Quebec",d_avg3,0.00397,0.01862
+"Montréal/Pierre Elliott Trudeau International, Quebec",d6,-0.00155,0.01648
+"Montréal/Pierre Elliott Trudeau International, Quebec",level,0.00301,9.76177
+"Montréal/Pierre Elliott Trudeau International, Quebec",month,0.00025,10.0
+"Montréal/Pierre Elliott Trudeau International, Quebec",month_sin,0.00086,-0.86603
+"Montréal/Pierre Elliott Trudeau International, Quebec",month_cos,-0.0018,0.5
+"Montréal/Pierre Elliott Trudeau International, Quebec",province,-0.00139,
+"Moosonee, Ontario",d1,0.01827,0.04544
+"Moosonee, Ontario",d2,-0.00527,-0.12692
+"Moosonee, Ontario",d3,-0.00202,-0.03897
+"Moosonee, Ontario",d_avg3,-0.00941,-0.04015
+"Moosonee, Ontario",d6,-0.00221,0.01624
+"Moosonee, Ontario",level,0.00145,7.28532
+"Moosonee, Ontario",month,0.00187,10.0
+"Moosonee, Ontario",month_sin,0.00047,-0.86603
+"Moosonee, Ontario",month_cos,-0.00335,0.5
+"Moosonee, Ontario",province,-0.00034,
+"Muskoka, Ontario",d1,0.0129,0.0552
+"Muskoka, Ontario",d2,-0.00408,0.01358
+"Muskoka, Ontario",d3,0.00426,0.0666
+"Muskoka, Ontario",d_avg3,0.01247,0.04513
+"Muskoka, Ontario",d6,0.00172,0.04095
+"Muskoka, Ontario",level,-0.00362,6.58824
+"Muskoka, Ontario",month,0.00089,10.0
+"Muskoka, Ontario",month_sin,0.00085,-0.86603
+"Muskoka, Ontario",month_cos,-0.00228,0.5
+"Muskoka, Ontario",province,0.00358,
+"Nanaimo, British Columbia",d1,0.02941,0.18509
+"Nanaimo, British Columbia",d2,0.01492,0.247
+"Nanaimo, British Columbia",d3,-0.00327,0.07116
+"Nanaimo, British Columbia",d_avg3,0.03035,0.16775
+"Nanaimo, British Columbia",d6,0.02642,0.17849
+"Nanaimo, British Columbia",level,0.01056,7.95687
+"Nanaimo, British Columbia",month,-0.00042,10.0
+"Nanaimo, British Columbia",month_sin,-0.00096,-0.86603
 "Nanaimo, British Columbia",month_cos,-0.00109,0.5
-"Nanaimo, British Columbia",province,0.00275,
-"Natashquan, Quebec",d1,0.09192,0.35466
-"Natashquan, Quebec",d2,-0.69495,-3.49217
-"Natashquan, Quebec",d3,-0.00153,-0.32696
-"Natashquan, Quebec",d_avg3,-0.16577,-1.15482
-"Natashquan, Quebec",d6,-0.02814,-0.39865
-"Natashquan, Quebec",level,0.0083,5.24657
-"Natashquan, Quebec",month,0.00554,10.0
-"Natashquan, Quebec",month_sin,0.00401,-0.86603
-"Natashquan, Quebec",month_cos,-0.00106,0.5
-"Natashquan, Quebec",province,0.00088,
-"Norman Wells, Northwest Territories",d1,0.00799,-0.01416
-"Norman Wells, Northwest Territories",d2,0.02632,0.28938
-"Norman Wells, Northwest Territories",d3,0.00906,0.14151
-"Norman Wells, Northwest Territories",d_avg3,0.03571,0.13891
-"Norman Wells, Northwest Territories",d6,0.01169,0.0781
-"Norman Wells, Northwest Territories",level,-0.00465,6.6061
-"Norman Wells, Northwest Territories",month,-0.00134,10.0
-"Norman Wells, Northwest Territories",month_sin,-0.00219,-0.86603
-"Norman Wells, Northwest Territories",month_cos,-0.0017,0.5
-"Norman Wells, Northwest Territories",province,-0.00397,
-"North Bay, Ontario",d1,0.06435,0.3184
-"North Bay, Ontario",d2,0.01958,0.38314
-"North Bay, Ontario",d3,0.00852,0.23371
-"North Bay, Ontario",d_avg3,0.04595,0.31175
-"North Bay, Ontario",d6,0.01457,0.13281
-"North Bay, Ontario",level,-0.00046,7.38214
-"North Bay, Ontario",month,0.00107,10.0
-"North Bay, Ontario",month_sin,-0.00073,-0.86603
-"North Bay, Ontario",month_cos,-0.00159,0.5
-"North Bay, Ontario",province,0.00241,
-"Norway House, Manitoba",d1,0.0149,0.04385
-"Norway House, Manitoba",d2,0.01288,0.1442
-"Norway House, Manitoba",d3,0.00307,0.16539
-"Norway House, Manitoba",d_avg3,0.02307,0.11781
-"Norway House, Manitoba",d6,-0.00216,0.01506
-"Norway House, Manitoba",level,-0.018,5.66624
-"Norway House, Manitoba",month,0.00142,10.0
-"Norway House, Manitoba",month_sin,0.00015,-0.86603
-"Norway House, Manitoba",month_cos,-0.00142,0.5
-"Norway House, Manitoba",province,-0.0007,
-"Oshawa, Ontario",d1,-0.04845,-0.23027
-"Oshawa, Ontario",d2,-0.01529,-0.36247
-"Oshawa, Ontario",d3,0.00302,-0.49497
-"Oshawa, Ontario",d_avg3,-0.07504,-0.36257
-"Oshawa, Ontario",d6,-0.03035,-0.33135
-"Oshawa, Ontario",level,-0.00558,8.49379
-"Oshawa, Ontario",month,0.0025,10.0
-"Oshawa, Ontario",month_sin,-0.0017,-0.86603
-"Oshawa, Ontario",month_cos,0.00123,0.5
-"Oshawa, Ontario",province,0.00089,
-"Ottawa/Gatineau, Quebec",d1,0.01269,-0.08275
-"Ottawa/Gatineau, Quebec",d2,0.00749,-0.06404
-"Ottawa/Gatineau, Quebec",d3,-0.00423,-0.13448
-"Ottawa/Gatineau, Quebec",d_avg3,-0.02212,-0.09376
-"Ottawa/Gatineau, Quebec",d6,-0.01143,-0.09675
-"Ottawa/Gatineau, Quebec",level,-0.00071,8.6431
-"Ottawa/Gatineau, Quebec",month,-0.0,10.0
-"Ottawa/Gatineau, Quebec",month_sin,-0.00172,-0.86603
-"Ottawa/Gatineau, Quebec",month_cos,9e-05,0.5
-"Ottawa/Gatineau, Quebec",province,-0.00101,
-"Ottawa/Macdonald-Cartier International, Ontario",d1,0.00619,-0.00071
-"Ottawa/Macdonald-Cartier International, Ontario",d2,0.00108,0.01919
-"Ottawa/Macdonald-Cartier International, Ontario",d3,0.0026,0.05113
-"Ottawa/Macdonald-Cartier International, Ontario",d_avg3,0.0132,0.0232
-"Ottawa/Macdonald-Cartier International, Ontario",d6,0.00425,0.04389
-"Ottawa/Macdonald-Cartier International, Ontario",level,0.002,9.07208
-"Ottawa/Macdonald-Cartier International, Ontario",month,-0.0001,10.0
-"Ottawa/Macdonald-Cartier International, Ontario",month_sin,-0.0005,-0.86603
-"Ottawa/Macdonald-Cartier International, Ontario",month_cos,-0.00202,0.5
-"Ottawa/Macdonald-Cartier International, Ontario",province,0.00292,
-"Peace River, Alberta",d1,0.01542,0.0
-"Peace River, Alberta",d2,0.01139,0.0
-"Peace River, Alberta",d3,0.00221,0.0
-"Peace River, Alberta",d_avg3,0.01435,0.0
-"Peace River, Alberta",d6,0.0028,0.0
-"Peace River, Alberta",level,-0.03114,0.0
-"Peace River, Alberta",month,-0.00045,10.0
-"Peace River, Alberta",month_sin,-0.00062,-0.86603
-"Peace River, Alberta",month_cos,-0.00064,0.5
-"Peace River, Alberta",province,-0.01142,
-"Penticton, British Columbia",d1,-0.00959,-0.15127
-"Penticton, British Columbia",d2,0.00228,-0.27593
-"Penticton, British Columbia",d3,-0.00087,-0.06534
-"Penticton, British Columbia",d_avg3,-0.01406,-0.16418
-"Penticton, British Columbia",d6,0.00983,0.03101
-"Penticton, British Columbia",level,0.00108,8.11638
-"Penticton, British Columbia",month,0.00013,10.0
-"Penticton, British Columbia",month_sin,-0.00173,-0.86603
-"Penticton, British Columbia",month_cos,0.00077,0.5
-"Penticton, British Columbia",province,0.00084,
-"Pickle Lake, Ontario",d1,0.02146,0.04782
-"Pickle Lake, Ontario",d2,0.01511,0.16715
-"Pickle Lake, Ontario",d3,-0.00204,-0.19587
-"Pickle Lake, Ontario",d_avg3,0.01101,0.00637
-"Pickle Lake, Ontario",d6,-0.02048,-0.1086
-"Pickle Lake, Ontario",level,0.00222,7.12397
-"Pickle Lake, Ontario",month,0.00134,10.0
-"Pickle Lake, Ontario",month_sin,0.001,-0.86603
-"Pickle Lake, Ontario",month_cos,-0.0017,0.5
-"Pickle Lake, Ontario",province,0.00137,
-"Pitt Meadows, British Columbia",d1,0.01095,-0.11939
-"Pitt Meadows, British Columbia",d2,-0.00618,-0.19656
-"Pitt Meadows, British Columbia",d3,-0.00449,-0.20881
-"Pitt Meadows, British Columbia",d_avg3,-0.01208,-0.17492
-"Pitt Meadows, British Columbia",d6,-0.02223,-0.18265
-"Pitt Meadows, British Columbia",level,0.00061,9.59178
-"Pitt Meadows, British Columbia",month,0.00129,10.0
-"Pitt Meadows, British Columbia",month_sin,0.00025,-0.86603
-"Pitt Meadows, British Columbia",month_cos,0.00029,0.5
-"Pitt Meadows, British Columbia",province,0.00177,
-"Port Hardy, British Columbia",d1,0.01069,-0.04933
-"Port Hardy, British Columbia",d2,0.01128,0.11343
-"Port Hardy, British Columbia",d3,-0.00093,-0.15121
-"Port Hardy, British Columbia",d_avg3,-0.00143,-0.02904
-"Port Hardy, British Columbia",d6,-0.00015,0.00658
-"Port Hardy, British Columbia",level,0.00076,6.39328
-"Port Hardy, British Columbia",month,0.00159,10.0
-"Port Hardy, British Columbia",month_sin,-0.00084,-0.86603
-"Port Hardy, British Columbia",month_cos,-0.00199,0.5
-"Port Hardy, British Columbia",province,0.0019,
-"Prince Albert, Saskatchewan",d1,0.01052,0.00478
-"Prince Albert, Saskatchewan",d2,0.00568,-0.0536
-"Prince Albert, Saskatchewan",d3,0.00174,-0.05973
-"Prince Albert, Saskatchewan",d_avg3,-0.00073,-0.03618
-"Prince Albert, Saskatchewan",d6,-0.01899,-0.12704
-"Prince Albert, Saskatchewan",level,0.00152,6.88019
-"Prince Albert, Saskatchewan",month,0.00141,10.0
-"Prince Albert, Saskatchewan",month_sin,0.00027,-0.86603
-"Prince Albert, Saskatchewan",month_cos,-0.00078,0.5
-"Prince Albert, Saskatchewan",province,0.00124,
-"Prince George, British Columbia",d1,0.01282,-0.03251
-"Prince George, British Columbia",d2,-0.00629,-0.18309
-"Prince George, British Columbia",d3,-0.00294,-0.21182
-"Prince George, British Columbia",d_avg3,-0.01801,-0.14248
-"Prince George, British Columbia",d6,-0.00119,-0.06751
-"Prince George, British Columbia",level,0.00187,8.14877
-"Prince George, British Columbia",month,0.00022,10.0
-"Prince George, British Columbia",month_sin,0.00044,-0.86603
-"Prince George, British Columbia",month_cos,-0.00125,0.5
-"Prince George, British Columbia",province,0.00176,
-"Quesnel, British Columbia",d1,-0.01774,-0.15094
-"Quesnel, British Columbia",d2,0.00303,-0.28768
-"Quesnel, British Columbia",d3,0.00117,-0.06434
-"Quesnel, British Columbia",d_avg3,-0.01709,-0.16765
-"Quesnel, British Columbia",d6,0.02588,0.11962
-"Quesnel, British Columbia",level,0.00242,5.54175
-"Quesnel, British Columbia",month,0.00194,10.0
-"Quesnel, British Columbia",month_sin,-0.00136,-0.86603
-"Quesnel, British Columbia",month_cos,-5e-05,0.5
-"Quesnel, British Columbia",province,0.00083,
-"Québec/Jean Lesage International, Quebec",d1,-0.03878,-0.19807
-"Québec/Jean Lesage International, Quebec",d2,0.0056,-0.03412
-"Québec/Jean Lesage International, Quebec",d3,0.00283,-0.11351
-"Québec/Jean Lesage International, Quebec",d_avg3,-0.01504,-0.11523
-"Québec/Jean Lesage International, Quebec",d6,-0.01404,-0.15045
-"Québec/Jean Lesage International, Quebec",level,0.00167,9.25906
-"Québec/Jean Lesage International, Quebec",month,0.00117,10.0
-"Québec/Jean Lesage International, Quebec",month_sin,-0.0027,-0.86603
-"Québec/Jean Lesage International, Quebec",month_cos,0.00311,0.5
-"Québec/Jean Lesage International, Quebec",province,3e-05,
-"Rankin Inlet, Nunavut",d1,0.00549,0.02276
-"Rankin Inlet, Nunavut",d2,0.00158,-0.15111
-"Rankin Inlet, Nunavut",d3,-0.01099,0.26049
-"Rankin Inlet, Nunavut",d_avg3,0.01836,0.04405
-"Rankin Inlet, Nunavut",d6,0.00507,0.0673
-"Rankin Inlet, Nunavut",level,-0.00267,7.04379
-"Rankin Inlet, Nunavut",month,-0.00145,10.0
-"Rankin Inlet, Nunavut",month_sin,-0.00118,-0.86603
-"Rankin Inlet, Nunavut",month_cos,-0.00117,0.5
-"Rankin Inlet, Nunavut",province,-0.00044,
-"Red Deer Regional, Alberta",d1,-0.01414,-0.16011
-"Red Deer Regional, Alberta",d2,-0.00054,-0.25588
-"Red Deer Regional, Alberta",d3,-0.00329,-0.18098
-"Red Deer Regional, Alberta",d_avg3,-0.01228,-0.19899
-"Red Deer Regional, Alberta",d6,-0.02179,-0.1968
-"Red Deer Regional, Alberta",level,0.00128,8.0914
-"Red Deer Regional, Alberta",month,0.00191,10.0
-"Red Deer Regional, Alberta",month_sin,-0.00174,-0.86603
-"Red Deer Regional, Alberta",month_cos,0.00059,0.5
-"Red Deer Regional, Alberta",province,-0.00347,
-"Red Lake, Ontario",d1,0.01591,-0.13994
-"Red Lake, Ontario",d2,0.00194,-0.16642
-"Red Lake, Ontario",d3,0.00544,-0.61298
-"Red Lake, Ontario",d_avg3,-0.03911,-0.30645
-"Red Lake, Ontario",d6,-0.02439,-0.22504
-"Red Lake, Ontario",level,-0.00089,7.45444
-"Red Lake, Ontario",month,0.0013,10.0
-"Red Lake, Ontario",month_sin,0.00154,-0.86603
-"Red Lake, Ontario",month_cos,-0.00111,0.5
-"Red Lake, Ontario",province,0.00218,
-"Regina International, Saskatchewan",d1,0.00805,-0.10913
-"Regina International, Saskatchewan",d2,0.00601,0.05267
-"Regina International, Saskatchewan",d3,0.00867,0.06785
-"Regina International, Saskatchewan",d_avg3,0.01047,0.0038
-"Regina International, Saskatchewan",d6,-0.0015,-0.06415
-"Regina International, Saskatchewan",level,0.00525,8.38732
-"Regina International, Saskatchewan",month,0.00041,10.0
-"Regina International, Saskatchewan",month_sin,-0.00166,-0.86603
-"Regina International, Saskatchewan",month_cos,0.00047,0.5
-"Regina International, Saskatchewan",province,0.00139,
-"Resolute Bay, Nunavut",d1,0.01614,0.0
-"Resolute Bay, Nunavut",d2,0.00928,0.0
-"Resolute Bay, Nunavut",d3,0.00243,0.0
-"Resolute Bay, Nunavut",d_avg3,0.01407,0.0
-"Resolute Bay, Nunavut",d6,0.00288,0.0
-"Resolute Bay, Nunavut",level,-0.02037,0.0
-"Resolute Bay, Nunavut",month,-0.00113,10.0
-"Resolute Bay, Nunavut",month_sin,-0.00042,-0.86603
-"Resolute Bay, Nunavut",month_cos,-0.00071,0.5
-"Resolute Bay, Nunavut",province,0.00336,
-"Rimouski, Quebec",d1,0.0531,0.1156
-"Rimouski, Quebec",d2,0.01397,0.19088
-"Rimouski, Quebec",d3,0.00166,0.0025
-"Rimouski, Quebec",d_avg3,0.03194,0.10299
-"Rimouski, Quebec",d6,-0.0142,-0.15317
-"Rimouski, Quebec",level,-0.0,5.36376
-"Rimouski, Quebec",month,0.00216,10.0
-"Rimouski, Quebec",month_sin,0.00066,-0.86603
-"Rimouski, Quebec",month_cos,-0.00277,0.5
-"Rimouski, Quebec",province,-0.0004,
-"Roberval, Quebec",d1,-0.20512,-0.6375
-"Roberval, Quebec",d2,-0.04848,-0.71018
-"Roberval, Quebec",d3,0.00033,0.28495
-"Roberval, Quebec",d_avg3,-0.08343,-0.35424
-"Roberval, Quebec",d6,-0.02444,-0.31249
-"Roberval, Quebec",level,-0.0075,5.29158
-"Roberval, Quebec",month,-0.00023,10.0
-"Roberval, Quebec",month_sin,-0.00421,-0.86603
-"Roberval, Quebec",month_cos,0.00499,0.5
-"Roberval, Quebec",province,0.00133,
-"Rouyn-Noranda, Quebec",d1,0.01841,0.07544
-"Rouyn-Noranda, Quebec",d2,0.01145,0.09905
-"Rouyn-Noranda, Quebec",d3,0.00066,0.25586
-"Rouyn-Noranda, Quebec",d_avg3,0.03827,0.14345
-"Rouyn-Noranda, Quebec",d6,0.03556,0.16611
-"Rouyn-Noranda, Quebec",level,8e-05,7.2367
-"Rouyn-Noranda, Quebec",month,-0.00111,10.0
-"Rouyn-Noranda, Quebec",month_sin,-0.00208,-0.86603
-"Rouyn-Noranda, Quebec",month_cos,-0.00073,0.5
-"Rouyn-Noranda, Quebec",province,-0.00532,
-"Saint John, New Brunswick",d1,0.01589,0.0152
-"Saint John, New Brunswick",d2,0.01625,0.0986
-"Saint John, New Brunswick",d3,0.00498,0.04025
-"Saint John, New Brunswick",d_avg3,0.0278,0.05135
-"Saint John, New Brunswick",d6,0.00521,-0.0147
-"Saint John, New Brunswick",level,0.00304,6.84653
-"Saint John, New Brunswick",month,0.00184,10.0
-"Saint John, New Brunswick",month_sin,0.00127,-0.86603
-"Saint John, New Brunswick",month_cos,-0.00111,0.5
-"Saint John, New Brunswick",province,4e-05,
-"Sandspit, British Columbia",d1,0.01302,-0.00468
-"Sandspit, British Columbia",d2,0.02029,0.66977
-"Sandspit, British Columbia",d3,0.00932,-0.76726
-"Sandspit, British Columbia",d_avg3,-0.00022,-0.03406
-"Sandspit, British Columbia",d6,0.00215,-0.00623
-"Sandspit, British Columbia",level,-0.00308,5.1418
-"Sandspit, British Columbia",month,0.00016,10.0
-"Sandspit, British Columbia",month_sin,-0.00108,-0.86603
-"Sandspit, British Columbia",month_cos,-0.00047,0.5
-"Sandspit, British Columbia",province,0.00501,
-"Saskatoon/John G. Diefenbaker International, Saskatchewan",d1,0.04306,0.1206
-"Saskatoon/John G. Diefenbaker International, Saskatchewan",d2,0.00252,-0.08092
-"Saskatoon/John G. Diefenbaker International, Saskatchewan",d3,-0.00166,0.03718
-"Saskatoon/John G. Diefenbaker International, Saskatchewan",d_avg3,0.0146,0.02562
-"Saskatoon/John G. Diefenbaker International, Saskatchewan",d6,-0.0025,-0.00442
-"Saskatoon/John G. Diefenbaker International, Saskatchewan",level,0.00572,9.16154
-"Saskatoon/John G. Diefenbaker International, Saskatchewan",month,0.00228,10.0
-"Saskatoon/John G. Diefenbaker International, Saskatchewan",month_sin,0.00243,-0.86603
-"Saskatoon/John G. Diefenbaker International, Saskatchewan",month_cos,-0.003,0.5
-"Saskatoon/John G. Diefenbaker International, Saskatchewan",province,0.00037,
-"Sault Ste. Marie, Ontario",d1,0.07558,0.35236
-"Sault Ste. Marie, Ontario",d2,-0.00252,-0.20864
-"Sault Ste. Marie, Ontario",d3,-0.00316,-0.22496
-"Sault Ste. Marie, Ontario",d_avg3,-0.00156,-0.02708
-"Sault Ste. Marie, Ontario",d6,-0.00198,-0.05407
-"Sault Ste. Marie, Ontario",level,0.00106,8.36996
-"Sault Ste. Marie, Ontario",month,0.00583,10.0
-"Sault Ste. Marie, Ontario",month_sin,0.00693,-0.86603
-"Sault Ste. Marie, Ontario",month_cos,-0.00513,0.5
-"Sault Ste. Marie, Ontario",province,-0.00046,
-"Sept-Îles, Quebec",d1,0.01972,0.02296
-"Sept-Îles, Quebec",d2,0.00706,-0.10011
-"Sept-Îles, Quebec",d3,0.00358,-0.11541
-"Sept-Îles, Quebec",d_avg3,-0.01056,-0.06419
-"Sept-Îles, Quebec",d6,-0.00117,-0.05972
-"Sept-Îles, Quebec",level,0.00265,7.59094
-"Sept-Îles, Quebec",month,-0.00023,10.0
-"Sept-Îles, Quebec",month_sin,-0.00033,-0.86603
-"Sept-Îles, Quebec",month_cos,-0.00257,0.5
-"Sept-Îles, Quebec",province,8e-05,
-"Sioux Lookout, Ontario",d1,0.02459,0.06176
-"Sioux Lookout, Ontario",d2,0.00118,-0.02068
-"Sioux Lookout, Ontario",d3,-3e-05,-0.0183
-"Sioux Lookout, Ontario",d_avg3,0.00906,0.00759
-"Sioux Lookout, Ontario",d6,-0.00238,0.00304
-"Sioux Lookout, Ontario",level,0.00346,8.03066
-"Sioux Lookout, Ontario",month,0.00148,10.0
-"Sioux Lookout, Ontario",month_sin,0.00225,-0.86603
-"Sioux Lookout, Ontario",month_cos,-0.00277,0.5
-"Sioux Lookout, Ontario",province,0.00066,
-"Smithers, British Columbia",d1,0.00855,-0.03245
-"Smithers, British Columbia",d2,0.00577,-0.06178
-"Smithers, British Columbia",d3,0.00117,-0.03496
-"Smithers, British Columbia",d_avg3,-0.00075,-0.04306
-"Smithers, British Columbia",d6,0.03633,0.13608
-"Smithers, British Columbia",level,0.00168,6.94246
-"Smithers, British Columbia",month,-0.001,10.0
-"Smithers, British Columbia",month_sin,-0.00276,-0.86603
-"Smithers, British Columbia",month_cos,-0.00163,0.5
-"Smithers, British Columbia",province,0.00039,
-"St-Jean, Quebec",d1,0.01418,-0.10029
-"St-Jean, Quebec",d2,0.00075,-0.25461
-"St-Jean, Quebec",d3,0.00162,-0.12763
-"St-Jean, Quebec",d_avg3,-0.01259,-0.16084
-"St-Jean, Quebec",d6,-0.01074,-0.09566
-"St-Jean, Quebec",level,0.00032,8.41376
-"St-Jean, Quebec",month,0.00082,10.0
-"St-Jean, Quebec",month_sin,0.00015,-0.86603
-"St-Jean, Quebec",month_cos,-0.00033,0.5
-"St-Jean, Quebec",province,0.00158,
-"St. Anthony, Newfoundland and Labrador",d1,0.01303,-0.09793
-"St. Anthony, Newfoundland and Labrador",d2,-0.0003,-0.19744
-"St. Anthony, Newfoundland and Labrador",d3,0.00804,0.14636
-"St. Anthony, Newfoundland and Labrador",d_avg3,0.00526,-0.04967
-"St. Anthony, Newfoundland and Labrador",d6,-0.01919,-0.13672
-"St. Anthony, Newfoundland and Labrador",level,0.00275,5.12316
-"St. Anthony, Newfoundland and Labrador",month,0.00168,10.0
-"St. Anthony, Newfoundland and Labrador",month_sin,0.00088,-0.86603
-"St. Anthony, Newfoundland and Labrador",month_cos,5e-05,0.5
-"St. Anthony, Newfoundland and Labrador",province,-0.00698,
-"St. Catharines, Ontario",d1,-0.07557,-0.40642
-"St. Catharines, Ontario",d2,-0.04256,-0.58546
-"St. Catharines, Ontario",d3,-0.00377,-0.64044
-"St. Catharines, Ontario",d_avg3,-0.08533,-0.54411
-"St. Catharines, Ontario",d6,-0.05135,-0.5198
-"St. Catharines, Ontario",level,-0.00345,7.66279
-"St. Catharines, Ontario",month,0.00281,10.0
-"St. Catharines, Ontario",month_sin,-0.00086,-0.86603
-"St. Catharines, Ontario",month_cos,0.00061,0.5
-"St. Catharines, Ontario",province,0.00574,
-"St. John's International, Newfoundland and Labrador",d1,0.01187,-0.00293
-"St. John's International, Newfoundland and Labrador",d2,0.00232,-0.13766
-"St. John's International, Newfoundland and Labrador",d3,-0.00224,-0.04288
-"St. John's International, Newfoundland and Labrador",d_avg3,-0.01024,-0.06115
-"St. John's International, Newfoundland and Labrador",d6,-0.001,-0.03044
-"St. John's International, Newfoundland and Labrador",level,0.00197,7.85552
-"St. John's International, Newfoundland and Labrador",month,-3e-05,10.0
-"St. John's International, Newfoundland and Labrador",month_sin,0.0,-0.86603
-"St. John's International, Newfoundland and Labrador",month_cos,-0.00186,0.5
-"St. John's International, Newfoundland and Labrador",province,-0.0034,
-"St. Theresa Point, Manitoba",d1,-0.03346,-0.17648
-"St. Theresa Point, Manitoba",d2,0.00458,0.0066
-"St. Theresa Point, Manitoba",d3,0.00887,-0.31546
-"St. Theresa Point, Manitoba",d_avg3,-0.01335,-0.16178
-"St. Theresa Point, Manitoba",d6,0.00501,0.03116
-"St. Theresa Point, Manitoba",level,0.00166,7.18925
-"St. Theresa Point, Manitoba",month,0.00055,10.0
-"St. Theresa Point, Manitoba",month_sin,-0.00127,-0.86603
-"St. Theresa Point, Manitoba",month_cos,0.00115,0.5
-"St. Theresa Point, Manitoba",province,0.00019,
-"Stephenville, Newfoundland and Labrador",d1,0.02053,0.0
-"Stephenville, Newfoundland and Labrador",d2,0.01416,0.0
-"Stephenville, Newfoundland and Labrador",d3,0.00295,0.0
-"Stephenville, Newfoundland and Labrador",d_avg3,0.01603,0.0
-"Stephenville, Newfoundland and Labrador",d6,-0.34977,-1.36362
-"Stephenville, Newfoundland and Labrador",level,-0.02492,0.0
-"Stephenville, Newfoundland and Labrador",month,0.00116,10.0
-"Stephenville, Newfoundland and Labrador",month_sin,0.00044,-0.86603
-"Stephenville, Newfoundland and Labrador",month_cos,-0.0006,0.5
-"Stephenville, Newfoundland and Labrador",province,-0.00454,
-"Stony Rapids, Saskatchewan",d1,-0.04259,-0.21108
-"Stony Rapids, Saskatchewan",d2,-0.02236,-0.45394
-"Stony Rapids, Saskatchewan",d3,0.00068,-0.22767
-"Stony Rapids, Saskatchewan",d_avg3,-0.0403,-0.29757
-"Stony Rapids, Saskatchewan",d6,-0.01702,-0.1555
-"Stony Rapids, Saskatchewan",level,-0.00083,6.20821
-"Stony Rapids, Saskatchewan",month,0.00373,10.0
-"Stony Rapids, Saskatchewan",month_sin,-0.00089,-0.86603
-"Stony Rapids, Saskatchewan",month_cos,0.00103,0.5
-"Stony Rapids, Saskatchewan",province,0.00327,
-"Sudbury, Ontario",d1,0.0335,0.08752
-"Sudbury, Ontario",d2,0.01961,0.24338
-"Sudbury, Ontario",d3,0.01139,0.32635
-"Sudbury, Ontario",d_avg3,0.04722,0.21908
-"Sudbury, Ontario",d6,0.04615,0.21762
-"Sudbury, Ontario",level,0.01899,7.95599
-"Sudbury, Ontario",month,-0.00143,10.0
-"Sudbury, Ontario",month_sin,-0.00174,-0.86603
-"Sudbury, Ontario",month_cos,0.00072,0.5
-"Sudbury, Ontario",province,0.00322,
-"Sydney, Nova Scotia",d1,0.02468,0.04281
-"Sydney, Nova Scotia",d2,0.00176,-0.1243
-"Sydney, Nova Scotia",d3,0.00052,-0.00415
-"Sydney, Nova Scotia",d_avg3,0.00489,-0.02855
-"Sydney, Nova Scotia",d6,-0.01355,-0.11507
-"Sydney, Nova Scotia",level,-0.01164,5.91804
-"Sydney, Nova Scotia",month,0.00314,10.0
-"Sydney, Nova Scotia",month_sin,0.00185,-0.86603
-"Sydney, Nova Scotia",month_cos,-0.00074,0.5
-"Sydney, Nova Scotia",province,0.00319,
-"Terrace, British Columbia",d1,0.02678,0.06858
-"Terrace, British Columbia",d2,0.00783,-0.06797
-"Terrace, British Columbia",d3,0.00195,-0.00718
-"Terrace, British Columbia",d_avg3,0.00963,-0.00219
-"Terrace, British Columbia",d6,0.00156,-0.0533
-"Terrace, British Columbia",level,0.00101,7.04133
-"Terrace, British Columbia",month,0.00338,10.0
-"Terrace, British Columbia",month_sin,0.00273,-0.86603
-"Terrace, British Columbia",month_cos,-0.0021,0.5
-"Terrace, British Columbia",province,0.0001,
-"The Pas, Manitoba",d1,0.01552,-0.11558
-"The Pas, Manitoba",d2,0.0017,-0.20992
-"The Pas, Manitoba",d3,0.0022,-0.31422
-"The Pas, Manitoba",d_avg3,-0.01203,-0.21324
-"The Pas, Manitoba",d6,-0.01363,-0.37095
-"The Pas, Manitoba",level,0.00756,5.44791
-"The Pas, Manitoba",month,0.00253,10.0
-"The Pas, Manitoba",month_sin,0.00134,-0.86603
-"The Pas, Manitoba",month_cos,-0.00103,0.5
-"The Pas, Manitoba",province,0.00578,
-"Thompson, Manitoba",d1,-0.05737,-0.25917
-"Thompson, Manitoba",d2,0.00059,-0.30165
-"Thompson, Manitoba",d3,-0.00165,0.00169
-"Thompson, Manitoba",d_avg3,-0.01369,-0.18638
-"Thompson, Manitoba",d6,-0.00598,-0.10612
-"Thompson, Manitoba",level,0.00343,7.87643
-"Thompson, Manitoba",month,0.00065,10.0
-"Thompson, Manitoba",month_sin,-0.00313,-0.86603
-"Thompson, Manitoba",month_cos,0.00195,0.5
-"Thompson, Manitoba",province,0.00486,
-"Thunder Bay, Ontario",d1,0.06874,0.45852
-"Thunder Bay, Ontario",d2,0.01657,0.18117
-"Thunder Bay, Ontario",d3,-0.0045,-0.0248
-"Thunder Bay, Ontario",d_avg3,0.04103,0.20496
-"Thunder Bay, Ontario",d6,-0.00335,0.03306
-"Thunder Bay, Ontario",level,0.0069,9.05399
-"Thunder Bay, Ontario",month,0.00609,10.0
-"Thunder Bay, Ontario",month_sin,0.00495,-0.86603
-"Thunder Bay, Ontario",month_cos,-0.00646,0.5
-"Thunder Bay, Ontario",province,0.0029,
-"Timmins, Ontario",d1,0.04266,0.20007
-"Timmins, Ontario",d2,0.01673,0.18298
-"Timmins, Ontario",d3,0.0046,0.06262
-"Timmins, Ontario",d_avg3,0.03796,0.14856
-"Timmins, Ontario",d6,0.00398,0.06552
-"Timmins, Ontario",level,0.00079,7.38378
-"Timmins, Ontario",month,0.00086,10.0
-"Timmins, Ontario",month_sin,0.00137,-0.86603
-"Timmins, Ontario",month_cos,-0.00458,0.5
-"Timmins, Ontario",province,0.00161,
-"Tofino, British Columbia",d1,0.08223,0.49562
-"Tofino, British Columbia",d2,0.00554,-0.14567
-"Tofino, British Columbia",d3,0.00658,-0.19555
-"Tofino, British Columbia",d_avg3,0.02834,0.05147
-"Tofino, British Columbia",d6,0.01276,0.08632
-"Tofino, British Columbia",level,-0.00225,6.23747
-"Tofino, British Columbia",month,0.00467,10.0
-"Tofino, British Columbia",month_sin,0.00297,-0.86603
-"Tofino, British Columbia",month_cos,-0.00571,0.5
-"Tofino, British Columbia",province,0.003,
-"Toronto/Billy Bishop Toronto City, Ontario",d1,-0.01617,-0.15191
-"Toronto/Billy Bishop Toronto City, Ontario",d2,0.00263,0.02746
-"Toronto/Billy Bishop Toronto City, Ontario",d3,0.00079,-0.09156
-"Toronto/Billy Bishop Toronto City, Ontario",d_avg3,-0.01564,-0.072
-"Toronto/Billy Bishop Toronto City, Ontario",d6,0.0003,-0.02124
-"Toronto/Billy Bishop Toronto City, Ontario",level,0.00194,9.08737
-"Toronto/Billy Bishop Toronto City, Ontario",month,-0.00037,10.0
-"Toronto/Billy Bishop Toronto City, Ontario",month_sin,-0.00243,-0.86603
-"Toronto/Billy Bishop Toronto City, Ontario",month_cos,-4e-05,0.5
-"Toronto/Billy Bishop Toronto City, Ontario",province,-0.00014,
-"Toronto/Lester B. Pearson International, Ontario",d1,0.01244,0.01622
-"Toronto/Lester B. Pearson International, Ontario",d2,0.00599,0.04987
-"Toronto/Lester B. Pearson International, Ontario",d3,0.00236,0.02249
-"Toronto/Lester B. Pearson International, Ontario",d_avg3,0.01851,0.02953
-"Toronto/Lester B. Pearson International, Ontario",d6,0.00197,0.02867
-"Toronto/Lester B. Pearson International, Ontario",level,0.00452,10.41165
-"Toronto/Lester B. Pearson International, Ontario",month,0.00042,10.0
-"Toronto/Lester B. Pearson International, Ontario",month_sin,-0.00019,-0.86603
-"Toronto/Lester B. Pearson International, Ontario",month_cos,-0.00168,0.5
-"Toronto/Lester B. Pearson International, Ontario",province,0.00281,
-"Val-d'Or, Quebec",d1,0.00513,-0.10057
-"Val-d'Or, Quebec",d2,0.00212,-0.16646
-"Val-d'Or, Quebec",d3,-0.0057,0.31127
-"Val-d'Or, Quebec",d_avg3,0.00834,0.01475
-"Val-d'Or, Quebec",d6,-0.01056,-0.08005
-"Val-d'Or, Quebec",level,-0.00055,7.30654
-"Val-d'Or, Quebec",month,-0.00072,10.0
-"Val-d'Or, Quebec",month_sin,-0.0,-0.86603
-"Val-d'Or, Quebec",month_cos,0.00017,0.5
-"Val-d'Or, Quebec",province,-0.00083,
-"Vancouver Harbour, British Columbia",d1,0.04424,0.16893
-"Vancouver Harbour, British Columbia",d2,0.01963,0.26023
-"Vancouver Harbour, British Columbia",d3,0.01166,0.18975
-"Vancouver Harbour, British Columbia",d_avg3,0.04364,0.20631
-"Vancouver Harbour, British Columbia",d6,0.03876,0.22514
-"Vancouver Harbour, British Columbia",level,0.0151,8.43683
-"Vancouver Harbour, British Columbia",month,-0.00026,10.0
-"Vancouver Harbour, British Columbia",month_sin,-0.00055,-0.86603
-"Vancouver Harbour, British Columbia",month_cos,0.00061,0.5
-"Vancouver Harbour, British Columbia",province,0.00313,
-"Vancouver International, British Columbia",d1,0.00647,-0.01743
-"Vancouver International, British Columbia",d2,0.00338,0.0144
-"Vancouver International, British Columbia",d3,0.0008,-0.01133
-"Vancouver International, British Columbia",d_avg3,0.01002,-0.00478
-"Vancouver International, British Columbia",d6,0.00131,-0.01082
-"Vancouver International, British Columbia",level,0.0048,10.1088
-"Vancouver International, British Columbia",month,0.00081,10.0
-"Vancouver International, British Columbia",month_sin,-0.00067,-0.86603
-"Vancouver International, British Columbia",month_cos,-0.00076,0.5
-"Vancouver International, British Columbia",province,0.0018,
-"Victoria Harbour, British Columbia",d1,0.04395,0.12209
-"Victoria Harbour, British Columbia",d2,0.0103,0.08944
-"Victoria Harbour, British Columbia",d3,-0.00198,0.0092
-"Victoria Harbour, British Columbia",d_avg3,0.02006,0.07358
-"Victoria Harbour, British Columbia",d6,0.00735,0.07714
-"Victoria Harbour, British Columbia",level,0.00416,7.8269
-"Victoria Harbour, British Columbia",month,0.00227,10.0
-"Victoria Harbour, British Columbia",month_sin,0.00113,-0.86603
-"Victoria Harbour, British Columbia",month_cos,-0.00336,0.5
-"Victoria Harbour, British Columbia",province,0.00024,
-"Victoria International, British Columbia",d1,0.02381,0.06174
-"Victoria International, British Columbia",d2,0.01546,0.12954
-"Victoria International, British Columbia",d3,0.00438,-0.0803
-"Victoria International, British Columbia",d_avg3,0.02598,0.03699
-"Victoria International, British Columbia",d6,0.00075,0.01644
-"Victoria International, British Columbia",level,0.00508,9.06684
-"Victoria International, British Columbia",month,0.00272,10.0
-"Victoria International, British Columbia",month_sin,0.00237,-0.86603
-"Victoria International, British Columbia",month_cos,-0.00093,0.5
-"Victoria International, British Columbia",province,0.00152,
-"Wabush, Newfoundland and Labrador",d1,0.04057,0.15782
-"Wabush, Newfoundland and Labrador",d2,0.01523,0.31161
-"Wabush, Newfoundland and Labrador",d3,-0.00552,0.60514
-"Wabush, Newfoundland and Labrador",d_avg3,0.04338,0.35819
-"Wabush, Newfoundland and Labrador",d6,0.03822,0.23535
-"Wabush, Newfoundland and Labrador",level,-0.01898,6.60077
-"Wabush, Newfoundland and Labrador",month,-0.00398,10.0
-"Wabush, Newfoundland and Labrador",month_sin,-0.00461,-0.86603
-"Wabush, Newfoundland and Labrador",month_cos,0.00017,0.5
-"Wabush, Newfoundland and Labrador",province,-0.00557,
-"Whitecourt, Alberta",d1,-0.0044,-0.03383
-"Whitecourt, Alberta",d2,0.01807,0.14994
-"Whitecourt, Alberta",d3,-0.00202,0.26462
-"Whitecourt, Alberta",d_avg3,0.03051,0.12691
-"Whitecourt, Alberta",d6,0.01181,0.12692
-"Whitecourt, Alberta",level,0.00294,7.55094
-"Whitecourt, Alberta",month,-0.00147,10.0
-"Whitecourt, Alberta",month_sin,-0.00413,-0.86603
-"Whitecourt, Alberta",month_cos,-0.00044,0.5
-"Whitecourt, Alberta",province,0.00334,
-"Whitehorse/Erik Nielsen International, Yukon",d1,0.03841,0.1155
-"Whitehorse/Erik Nielsen International, Yukon",d2,0.01358,0.13058
-"Whitehorse/Erik Nielsen International, Yukon",d3,0.0076,0.24737
-"Whitehorse/Erik Nielsen International, Yukon",d_avg3,0.03832,0.16448
-"Whitehorse/Erik Nielsen International, Yukon",d6,0.03401,0.17044
-"Whitehorse/Erik Nielsen International, Yukon",level,0.01353,7.97735
-"Whitehorse/Erik Nielsen International, Yukon",month,-0.00216,10.0
-"Whitehorse/Erik Nielsen International, Yukon",month_sin,-0.00179,-0.86603
-"Whitehorse/Erik Nielsen International, Yukon",month_cos,-0.00161,0.5
-"Whitehorse/Erik Nielsen International, Yukon",province,0.00129,
-"Williams Lake, British Columbia",d1,-0.14782,-0.78908
-"Williams Lake, British Columbia",d2,0.03088,0.26018
-"Williams Lake, British Columbia",d3,-0.00942,0.59981
-"Williams Lake, British Columbia",d_avg3,0.0177,0.02363
-"Williams Lake, British Columbia",d6,0.0029,-0.00155
-"Williams Lake, British Columbia",level,-0.01039,6.29307
-"Williams Lake, British Columbia",month,-0.00384,10.0
-"Williams Lake, British Columbia",month_sin,-0.00867,-0.86603
-"Williams Lake, British Columbia",month_cos,0.00253,0.5
-"Williams Lake, British Columbia",province,0.00634,
-"Windsor, Ontario",d1,0.00267,-0.11613
-"Windsor, Ontario",d2,0.00113,0.02065
-"Windsor, Ontario",d3,-0.00051,-0.1336
-"Windsor, Ontario",d_avg3,-0.01873,-0.07636
-"Windsor, Ontario",d6,0.01308,0.08296
-"Windsor, Ontario",level,-0.00136,8.50998
-"Windsor, Ontario",month,-0.00148,10.0
-"Windsor, Ontario",month_sin,-0.00346,-0.86603
-"Windsor, Ontario",month_cos,-0.00215,0.5
-"Windsor, Ontario",province,-0.00045,
-"Winnipeg/James Armstrong Richardson International, Manitoba",d1,0.0074,-0.00822
-"Winnipeg/James Armstrong Richardson International, Manitoba",d2,0.00192,-0.00222
-"Winnipeg/James Armstrong Richardson International, Manitoba",d3,0.00225,0.01718
-"Winnipeg/James Armstrong Richardson International, Manitoba",d_avg3,0.00939,0.00225
-"Winnipeg/James Armstrong Richardson International, Manitoba",d6,-1e-05,-0.00283
-"Winnipeg/James Armstrong Richardson International, Manitoba",level,0.00413,9.12058
-"Winnipeg/James Armstrong Richardson International, Manitoba",month,0.00066,10.0
-"Winnipeg/James Armstrong Richardson International, Manitoba",month_sin,-0.00037,-0.86603
-"Winnipeg/James Armstrong Richardson International, Manitoba",month_cos,-0.00105,0.5
-"Winnipeg/James Armstrong Richardson International, Manitoba",province,-0.00229,
-"Winnipeg/St. Andrews, Manitoba",d1,-0.00112,-0.04441
-"Winnipeg/St. Andrews, Manitoba",d2,0.0137,0.11344
-"Winnipeg/St. Andrews, Manitoba",d3,-0.00667,0.23313
-"Winnipeg/St. Andrews, Manitoba",d_avg3,0.01538,0.10072
-"Winnipeg/St. Andrews, Manitoba",d6,0.00185,0.04552
-"Winnipeg/St. Andrews, Manitoba",level,0.00687,9.31742
-"Winnipeg/St. Andrews, Manitoba",month,8e-05,10.0
-"Winnipeg/St. Andrews, Manitoba",month_sin,-0.00142,-0.86603
-"Winnipeg/St. Andrews, Manitoba",month_cos,-0.00044,0.5
-"Winnipeg/St. Andrews, Manitoba",province,-0.00232,
-"Yellowknife, Northwest Territories",d1,0.04067,0.09114
-"Yellowknife, Northwest Territories",d2,0.01022,0.08284
-"Yellowknife, Northwest Territories",d3,0.00595,0.19536
-"Yellowknife, Northwest Territories",d_avg3,0.02444,0.12311
-"Yellowknife, Northwest Territories",d6,0.01467,0.11201
-"Yellowknife, Northwest Territories",level,0.00848,8.31646
-"Yellowknife, Northwest Territories",month,0.00069,10.0
-"Yellowknife, Northwest Territories",month_sin,-0.00118,-0.86603
-"Yellowknife, Northwest Territories",month_cos,-0.00229,0.5
-"Yellowknife, Northwest Territories",province,-0.004,
-"Yorkton Municipal, Saskatchewan",d1,-0.1232,-0.52164
-"Yorkton Municipal, Saskatchewan",d2,0.01736,-0.02222
-"Yorkton Municipal, Saskatchewan",d3,-0.00175,-0.02781
-"Yorkton Municipal, Saskatchewan",d_avg3,-0.01243,-0.19056
-"Yorkton Municipal, Saskatchewan",d6,-0.0058,-0.07654
-"Yorkton Municipal, Saskatchewan",level,0.00736,6.76825
-"Yorkton Municipal, Saskatchewan",month,-0.00081,10.0
-"Yorkton Municipal, Saskatchewan",month_sin,-0.00756,-0.86603
-"Yorkton Municipal, Saskatchewan",month_cos,0.00497,0.5
-"Yorkton Municipal, Saskatchewan",province,0.00277,
-"Îles-de-la-Madeleine, Quebec",d1,0.01595,0.02253
-"Îles-de-la-Madeleine, Quebec",d2,4e-05,-0.19955
-"Îles-de-la-Madeleine, Quebec",d3,0.00401,-0.10385
-"Îles-de-la-Madeleine, Quebec",d_avg3,-0.01518,-0.09362
-"Îles-de-la-Madeleine, Quebec",d6,-0.01815,-0.11178
-"Îles-de-la-Madeleine, Quebec",level,-0.00096,5.78503
-"Îles-de-la-Madeleine, Quebec",month,0.00325,10.0
-"Îles-de-la-Madeleine, Quebec",month_sin,0.00203,-0.86603
-"Îles-de-la-Madeleine, Quebec",month_cos,-0.00139,0.5
-"Îles-de-la-Madeleine, Quebec",province,0.00313,
+"Nanaimo, British Columbia",province,0.0016,
+"Natashquan, Quebec",d1,0.09051,0.35466
+"Natashquan, Quebec",d2,-0.02768,-3.49217
+"Natashquan, Quebec",d3,-0.00203,-0.32696
+"Natashquan, Quebec",d_avg3,-0.08089,-1.15482
+"Natashquan, Quebec",d6,-0.02975,-0.39865
+"Natashquan, Quebec",level,0.0278,5.24657
+"Natashquan, Quebec",month,0.00726,10.0
+"Natashquan, Quebec",month_sin,0.00286,-0.86603
+"Natashquan, Quebec",month_cos,-0.00362,0.5
+"Natashquan, Quebec",province,0.00029,
+"Norman Wells, Northwest Territories",d1,-0.00563,-0.01416
+"Norman Wells, Northwest Territories",d2,0.01904,0.28938
+"Norman Wells, Northwest Territories",d3,0.00487,0.14151
+"Norman Wells, Northwest Territories",d_avg3,0.02528,0.13891
+"Norman Wells, Northwest Territories",d6,0.00233,0.0781
+"Norman Wells, Northwest Territories",level,-0.00811,6.6061
+"Norman Wells, Northwest Territories",month,-0.00103,10.0
+"Norman Wells, Northwest Territories",month_sin,-0.00238,-0.86603
+"Norman Wells, Northwest Territories",month_cos,-0.00125,0.5
+"Norman Wells, Northwest Territories",province,0.00016,
+"North Bay, Ontario",d1,0.04953,0.3184
+"North Bay, Ontario",d2,0.01278,0.38314
+"North Bay, Ontario",d3,0.00578,0.23371
+"North Bay, Ontario",d_avg3,0.03826,0.31175
+"North Bay, Ontario",d6,0.00344,0.13281
+"North Bay, Ontario",level,-0.00223,7.38214
+"North Bay, Ontario",month,0.00113,10.0
+"North Bay, Ontario",month_sin,-0.00108,-0.86603
+"North Bay, Ontario",month_cos,-0.00186,0.5
+"North Bay, Ontario",province,0.00353,
+"Norway House, Manitoba",d1,0.00437,0.04385
+"Norway House, Manitoba",d2,0.00703,0.1442
+"Norway House, Manitoba",d3,0.0021,0.16539
+"Norway House, Manitoba",d_avg3,0.01429,0.11781
+"Norway House, Manitoba",d6,-0.00538,0.01506
+"Norway House, Manitoba",level,-0.01785,5.66624
+"Norway House, Manitoba",month,0.00242,10.0
+"Norway House, Manitoba",month_sin,0.00094,-0.86603
+"Norway House, Manitoba",month_cos,-0.00136,0.5
+"Norway House, Manitoba",province,-0.0029,
+"Oshawa, Ontario",d1,-0.06233,-0.23027
+"Oshawa, Ontario",d2,-0.01038,-0.36247
+"Oshawa, Ontario",d3,-0.00123,-0.49497
+"Oshawa, Ontario",d_avg3,-0.07822,-0.36257
+"Oshawa, Ontario",d6,-0.03367,-0.33135
+"Oshawa, Ontario",level,-0.00969,8.49379
+"Oshawa, Ontario",month,0.00133,10.0
+"Oshawa, Ontario",month_sin,-0.00084,-0.86603
+"Oshawa, Ontario",month_cos,0.0,0.5
+"Oshawa, Ontario",province,-0.00207,
+"Ottawa/Gatineau, Quebec",d1,0.00338,-0.08275
+"Ottawa/Gatineau, Quebec",d2,-0.00125,-0.06404
+"Ottawa/Gatineau, Quebec",d3,-0.00494,-0.13448
+"Ottawa/Gatineau, Quebec",d_avg3,-0.02993,-0.09376
+"Ottawa/Gatineau, Quebec",d6,-0.01579,-0.09675
+"Ottawa/Gatineau, Quebec",level,-0.00166,8.6431
+"Ottawa/Gatineau, Quebec",month,-0.00029,10.0
+"Ottawa/Gatineau, Quebec",month_sin,-0.00042,-0.86603
+"Ottawa/Gatineau, Quebec",month_cos,-0.00062,0.5
+"Ottawa/Gatineau, Quebec",province,-0.0012,
+"Ottawa/Macdonald-Cartier International, Ontario",d1,-0.00381,-0.00071
+"Ottawa/Macdonald-Cartier International, Ontario",d2,-0.00312,0.01919
+"Ottawa/Macdonald-Cartier International, Ontario",d3,0.00045,0.05113
+"Ottawa/Macdonald-Cartier International, Ontario",d_avg3,0.00418,0.0232
+"Ottawa/Macdonald-Cartier International, Ontario",d6,0.001,0.04389
+"Ottawa/Macdonald-Cartier International, Ontario",level,0.00172,9.07208
+"Ottawa/Macdonald-Cartier International, Ontario",month,-0.00057,10.0
+"Ottawa/Macdonald-Cartier International, Ontario",month_sin,6e-05,-0.86603
+"Ottawa/Macdonald-Cartier International, Ontario",month_cos,-0.00218,0.5
+"Ottawa/Macdonald-Cartier International, Ontario",province,0.00364,
+"Penticton, British Columbia",d1,-0.02203,-0.15127
+"Penticton, British Columbia",d2,-0.00581,-0.27593
+"Penticton, British Columbia",d3,-0.0042,-0.06534
+"Penticton, British Columbia",d_avg3,-0.02387,-0.16418
+"Penticton, British Columbia",d6,0.00507,0.03101
+"Penticton, British Columbia",level,-0.00097,8.11638
+"Penticton, British Columbia",month,-0.00049,10.0
+"Penticton, British Columbia",month_sin,-0.00164,-0.86603
+"Penticton, British Columbia",month_cos,-0.0011,0.5
+"Penticton, British Columbia",province,-0.00138,
+"Pickle Lake, Ontario",d1,0.01086,0.04782
+"Pickle Lake, Ontario",d2,0.01043,0.16715
+"Pickle Lake, Ontario",d3,-0.0014,-0.19587
+"Pickle Lake, Ontario",d_avg3,0.00275,0.00637
+"Pickle Lake, Ontario",d6,-0.02651,-0.1086
+"Pickle Lake, Ontario",level,8e-05,7.12397
+"Pickle Lake, Ontario",month,0.00172,10.0
+"Pickle Lake, Ontario",month_sin,0.00108,-0.86603
+"Pickle Lake, Ontario",month_cos,-0.00193,0.5
+"Pickle Lake, Ontario",province,0.00054,
+"Pitt Meadows, British Columbia",d1,0.00458,-0.11939
+"Pitt Meadows, British Columbia",d2,-0.01222,-0.19656
+"Pitt Meadows, British Columbia",d3,-0.00763,-0.20881
+"Pitt Meadows, British Columbia",d_avg3,-0.01961,-0.17492
+"Pitt Meadows, British Columbia",d6,-0.02291,-0.18265
+"Pitt Meadows, British Columbia",level,0.00152,9.59178
+"Pitt Meadows, British Columbia",month,0.00102,10.0
+"Pitt Meadows, British Columbia",month_sin,0.00082,-0.86603
+"Pitt Meadows, British Columbia",month_cos,-0.00089,0.5
+"Pitt Meadows, British Columbia",province,0.00018,
+"Port Hardy, British Columbia",d1,0.00077,-0.04933
+"Port Hardy, British Columbia",d2,0.00392,0.11343
+"Port Hardy, British Columbia",d3,-0.00315,-0.15121
+"Port Hardy, British Columbia",d_avg3,-0.01148,-0.02904
+"Port Hardy, British Columbia",d6,-0.00363,0.00658
+"Port Hardy, British Columbia",level,-0.00246,6.39328
+"Port Hardy, British Columbia",month,0.00035,10.0
+"Port Hardy, British Columbia",month_sin,-1e-05,-0.86603
+"Port Hardy, British Columbia",month_cos,-0.00175,0.5
+"Port Hardy, British Columbia",province,0.00108,
+"Prince Albert, Saskatchewan",d1,0.00186,0.00478
+"Prince Albert, Saskatchewan",d2,-0.00106,-0.0536
+"Prince Albert, Saskatchewan",d3,-0.00029,-0.05973
+"Prince Albert, Saskatchewan",d_avg3,-0.00878,-0.03618
+"Prince Albert, Saskatchewan",d6,-0.02159,-0.12704
+"Prince Albert, Saskatchewan",level,0.00156,6.88019
+"Prince Albert, Saskatchewan",month,0.00165,10.0
+"Prince Albert, Saskatchewan",month_sin,-0.00084,-0.86603
+"Prince Albert, Saskatchewan",month_cos,-0.00142,0.5
+"Prince Albert, Saskatchewan",province,0.00209,
+"Prince George, British Columbia",d1,0.00053,-0.03251
+"Prince George, British Columbia",d2,-0.01321,-0.18309
+"Prince George, British Columbia",d3,-0.006,-0.21182
+"Prince George, British Columbia",d_avg3,-0.02791,-0.14248
+"Prince George, British Columbia",d6,-0.0055,-0.06751
+"Prince George, British Columbia",level,-0.00056,8.14877
+"Prince George, British Columbia",month,0.00045,10.0
+"Prince George, British Columbia",month_sin,0.00054,-0.86603
+"Prince George, British Columbia",month_cos,-0.00197,0.5
+"Prince George, British Columbia",province,-0.00042,
+"Quesnel, British Columbia",d1,-0.02778,-0.15094
+"Quesnel, British Columbia",d2,-0.00247,-0.28768
+"Quesnel, British Columbia",d3,-0.00083,-0.06434
+"Quesnel, British Columbia",d_avg3,-0.02373,-0.16765
+"Quesnel, British Columbia",d6,0.0145,0.11962
+"Quesnel, British Columbia",level,0.00769,5.54175
+"Quesnel, British Columbia",month,0.00157,10.0
+"Quesnel, British Columbia",month_sin,0.00015,-0.86603
+"Quesnel, British Columbia",month_cos,-0.00179,0.5
+"Quesnel, British Columbia",province,-0.00295,
+"Québec/Jean Lesage International, Quebec",d1,-0.05146,-0.19807
+"Québec/Jean Lesage International, Quebec",d2,0.00196,-0.03412
+"Québec/Jean Lesage International, Quebec",d3,0.00207,-0.11351
+"Québec/Jean Lesage International, Quebec",d_avg3,-0.02254,-0.11523
+"Québec/Jean Lesage International, Quebec",d6,-0.01721,-0.15045
+"Québec/Jean Lesage International, Quebec",level,0.00062,9.25906
+"Québec/Jean Lesage International, Quebec",month,0.00026,10.0
+"Québec/Jean Lesage International, Quebec",month_sin,-0.00127,-0.86603
+"Québec/Jean Lesage International, Quebec",month_cos,0.00196,0.5
+"Québec/Jean Lesage International, Quebec",province,-0.0007,
+"Rankin Inlet, Nunavut",d1,-0.00461,0.02276
+"Rankin Inlet, Nunavut",d2,-0.0074,-0.15111
+"Rankin Inlet, Nunavut",d3,-0.0139,0.26049
+"Rankin Inlet, Nunavut",d_avg3,0.00911,0.04405
+"Rankin Inlet, Nunavut",d6,0.00109,0.0673
+"Rankin Inlet, Nunavut",level,-0.00351,7.04379
+"Rankin Inlet, Nunavut",month,-0.00141,10.0
+"Rankin Inlet, Nunavut",month_sin,-0.00146,-0.86603
+"Rankin Inlet, Nunavut",month_cos,-0.00128,0.5
+"Rankin Inlet, Nunavut",province,-0.0004,
+"Red Deer Regional, Alberta",d1,-0.02275,-0.16011
+"Red Deer Regional, Alberta",d2,-0.00618,-0.25588
+"Red Deer Regional, Alberta",d3,-0.00605,-0.18098
+"Red Deer Regional, Alberta",d_avg3,-0.02037,-0.19899
+"Red Deer Regional, Alberta",d6,-0.02047,-0.1968
+"Red Deer Regional, Alberta",level,-0.0012,8.0914
+"Red Deer Regional, Alberta",month,0.00026,10.0
+"Red Deer Regional, Alberta",month_sin,-0.00051,-0.86603
+"Red Deer Regional, Alberta",month_cos,-5e-05,0.5
+"Red Deer Regional, Alberta",province,0.00204,
+"Red Lake, Ontario",d1,0.00293,-0.13994
+"Red Lake, Ontario",d2,-0.01019,-0.16642
+"Red Lake, Ontario",d3,-0.00169,-0.61298
+"Red Lake, Ontario",d_avg3,-0.03796,-0.30645
+"Red Lake, Ontario",d6,-0.02722,-0.22504
+"Red Lake, Ontario",level,-0.00264,7.45444
+"Red Lake, Ontario",month,0.00173,10.0
+"Red Lake, Ontario",month_sin,7e-05,-0.86603
+"Red Lake, Ontario",month_cos,-0.00223,0.5
+"Red Lake, Ontario",province,-0.00124,
+"Regina International, Saskatchewan",d1,-0.00204,-0.10913
+"Regina International, Saskatchewan",d2,0.00065,0.05267
+"Regina International, Saskatchewan",d3,0.0026,0.06785
+"Regina International, Saskatchewan",d_avg3,0.00148,0.0038
+"Regina International, Saskatchewan",d6,-0.00582,-0.06415
+"Regina International, Saskatchewan",level,0.0026,8.38732
+"Regina International, Saskatchewan",month,-0.00077,10.0
+"Regina International, Saskatchewan",month_sin,-0.00082,-0.86603
+"Regina International, Saskatchewan",month_cos,-0.00013,0.5
+"Regina International, Saskatchewan",province,0.00156,
+"Rimouski, Quebec",d1,0.03751,0.1156
+"Rimouski, Quebec",d2,0.00879,0.19088
+"Rimouski, Quebec",d3,-0.00376,0.0025
+"Rimouski, Quebec",d_avg3,0.01781,0.10299
+"Rimouski, Quebec",d6,-0.02178,-0.15317
+"Rimouski, Quebec",level,0.00407,5.36376
+"Rimouski, Quebec",month,0.00087,10.0
+"Rimouski, Quebec",month_sin,0.00061,-0.86603
+"Rimouski, Quebec",month_cos,-0.00292,0.5
+"Rimouski, Quebec",province,-0.00289,
+"Roberval, Quebec",d1,-0.14791,-0.6375
+"Roberval, Quebec",d2,-0.03258,-0.71018
+"Roberval, Quebec",d3,0.00179,0.28495
+"Roberval, Quebec",d_avg3,-0.06585,-0.35424
+"Roberval, Quebec",d6,-0.02746,-0.31249
+"Roberval, Quebec",level,0.01311,5.29158
+"Roberval, Quebec",month,0.00252,10.0
+"Roberval, Quebec",month_sin,0.00053,-0.86603
+"Roberval, Quebec",month_cos,-0.00176,0.5
+"Roberval, Quebec",province,-0.00459,
+"Rouyn-Noranda, Quebec",d1,0.00705,0.07544
+"Rouyn-Noranda, Quebec",d2,0.00537,0.09905
+"Rouyn-Noranda, Quebec",d3,-0.00312,0.25586
+"Rouyn-Noranda, Quebec",d_avg3,0.03019,0.14345
+"Rouyn-Noranda, Quebec",d6,0.03207,0.16611
+"Rouyn-Noranda, Quebec",level,-0.00145,7.2367
+"Rouyn-Noranda, Quebec",month,-0.00221,10.0
+"Rouyn-Noranda, Quebec",month_sin,-0.00194,-0.86603
+"Rouyn-Noranda, Quebec",month_cos,2e-05,0.5
+"Rouyn-Noranda, Quebec",province,-0.00616,
+"Saint John, New Brunswick",d1,0.00362,0.0152
+"Saint John, New Brunswick",d2,0.00866,0.0986
+"Saint John, New Brunswick",d3,1e-05,0.04025
+"Saint John, New Brunswick",d_avg3,0.01546,0.05135
+"Saint John, New Brunswick",d6,-0.0014,-0.0147
+"Saint John, New Brunswick",level,-0.0018,6.84653
+"Saint John, New Brunswick",month,0.0011,10.0
+"Saint John, New Brunswick",month_sin,-8e-05,-0.86603
+"Saint John, New Brunswick",month_cos,-0.00069,0.5
+"Saint John, New Brunswick",province,-0.00521,
+"Sandspit, British Columbia",d1,-0.00177,-0.00468
+"Sandspit, British Columbia",d2,0.00882,0.66977
+"Sandspit, British Columbia",d3,0.00474,-0.76726
+"Sandspit, British Columbia",d_avg3,-0.01363,-0.03406
+"Sandspit, British Columbia",d6,-0.00207,-0.00623
+"Sandspit, British Columbia",level,-0.00139,5.1418
+"Sandspit, British Columbia",month,0.00053,10.0
+"Sandspit, British Columbia",month_sin,-0.00061,-0.86603
+"Sandspit, British Columbia",month_cos,-0.0019,0.5
+"Sandspit, British Columbia",province,-0.00018,
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",d1,0.03598,0.1206
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",d2,-0.0024,-0.08092
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",d3,-0.00348,0.03718
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",d_avg3,0.0069,0.02562
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",d6,-0.00445,-0.00442
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",level,0.00545,9.16154
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",month,0.00262,10.0
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",month_sin,0.0024,-0.86603
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",month_cos,-0.00317,0.5
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",province,-9e-05,
+"Sault Ste. Marie, Ontario",d1,0.06434,0.35236
+"Sault Ste. Marie, Ontario",d2,-0.01193,-0.20864
+"Sault Ste. Marie, Ontario",d3,-0.00421,-0.22496
+"Sault Ste. Marie, Ontario",d_avg3,-0.00801,-0.02708
+"Sault Ste. Marie, Ontario",d6,-0.00636,-0.05407
+"Sault Ste. Marie, Ontario",level,-0.0026,8.36996
+"Sault Ste. Marie, Ontario",month,0.00592,10.0
+"Sault Ste. Marie, Ontario",month_sin,0.00424,-0.86603
+"Sault Ste. Marie, Ontario",month_cos,-0.00473,0.5
+"Sault Ste. Marie, Ontario",province,-0.00136,
+"Sept-Îles, Quebec",d1,0.00865,0.02296
+"Sept-Îles, Quebec",d2,-0.00128,-0.10011
+"Sept-Îles, Quebec",d3,0.00237,-0.11541
+"Sept-Îles, Quebec",d_avg3,-0.01881,-0.06419
+"Sept-Îles, Quebec",d6,-0.00455,-0.05972
+"Sept-Îles, Quebec",level,0.00044,7.59094
+"Sept-Îles, Quebec",month,-0.00117,10.0
+"Sept-Îles, Quebec",month_sin,-0.0005,-0.86603
+"Sept-Îles, Quebec",month_cos,-0.00248,0.5
+"Sept-Îles, Quebec",province,0.00031,
+"Sioux Lookout, Ontario",d1,0.01475,0.06176
+"Sioux Lookout, Ontario",d2,-0.00509,-0.02068
+"Sioux Lookout, Ontario",d3,-0.00335,-0.0183
+"Sioux Lookout, Ontario",d_avg3,0.001,0.00759
+"Sioux Lookout, Ontario",d6,-0.00585,0.00304
+"Sioux Lookout, Ontario",level,0.00303,8.03066
+"Sioux Lookout, Ontario",month,0.00152,10.0
+"Sioux Lookout, Ontario",month_sin,0.00142,-0.86603
+"Sioux Lookout, Ontario",month_cos,-0.0033,0.5
+"Sioux Lookout, Ontario",province,0.00052,
+"Smithers, British Columbia",d1,0.00075,-0.03245
+"Smithers, British Columbia",d2,-0.00087,-0.06178
+"Smithers, British Columbia",d3,0.0002,-0.03496
+"Smithers, British Columbia",d_avg3,-0.00955,-0.04306
+"Smithers, British Columbia",d6,0.02923,0.13608
+"Smithers, British Columbia",level,0.00208,6.94246
+"Smithers, British Columbia",month,-0.00128,10.0
+"Smithers, British Columbia",month_sin,-0.00242,-0.86603
+"Smithers, British Columbia",month_cos,-0.0023,0.5
+"Smithers, British Columbia",province,-0.00028,
+"St-Jean, Quebec",d1,0.00668,-0.10029
+"St-Jean, Quebec",d2,-0.00332,-0.25461
+"St-Jean, Quebec",d3,0.00027,-0.12763
+"St-Jean, Quebec",d_avg3,-0.01855,-0.16084
+"St-Jean, Quebec",d6,-0.01431,-0.09566
+"St-Jean, Quebec",level,-0.00085,8.41376
+"St-Jean, Quebec",month,0.00072,10.0
+"St-Jean, Quebec",month_sin,0.00064,-0.86603
+"St-Jean, Quebec",month_cos,-0.0008,0.5
+"St-Jean, Quebec",province,0.0005,
+"St. Anthony, Newfoundland and Labrador",d1,0.00037,-0.09793
+"St. Anthony, Newfoundland and Labrador",d2,-0.00422,-0.19744
+"St. Anthony, Newfoundland and Labrador",d3,0.00875,0.14636
+"St. Anthony, Newfoundland and Labrador",d_avg3,-0.00476,-0.04967
+"St. Anthony, Newfoundland and Labrador",d6,-0.02292,-0.13672
+"St. Anthony, Newfoundland and Labrador",level,0.01151,5.12316
+"St. Anthony, Newfoundland and Labrador",month,0.00121,10.0
+"St. Anthony, Newfoundland and Labrador",month_sin,0.00061,-0.86603
+"St. Anthony, Newfoundland and Labrador",month_cos,-0.0014,0.5
+"St. Anthony, Newfoundland and Labrador",province,0.00078,
+"St. Catharines, Ontario",d1,-0.09599,-0.40642
+"St. Catharines, Ontario",d2,-0.05236,-0.58546
+"St. Catharines, Ontario",d3,-0.01106,-0.64044
+"St. Catharines, Ontario",d_avg3,-0.08318,-0.54411
+"St. Catharines, Ontario",d6,-0.07028,-0.5198
+"St. Catharines, Ontario",level,-0.01084,7.66279
+"St. Catharines, Ontario",month,0.00228,10.0
+"St. Catharines, Ontario",month_sin,0.00165,-0.86603
+"St. Catharines, Ontario",month_cos,-0.00159,0.5
+"St. Catharines, Ontario",province,-0.00135,
+"St. John's International, Newfoundland and Labrador",d1,-0.00029,-0.00293
+"St. John's International, Newfoundland and Labrador",d2,-0.00514,-0.13766
+"St. John's International, Newfoundland and Labrador",d3,-0.00607,-0.04288
+"St. John's International, Newfoundland and Labrador",d_avg3,-0.02089,-0.06115
+"St. John's International, Newfoundland and Labrador",d6,-0.00405,-0.03044
+"St. John's International, Newfoundland and Labrador",level,0.00047,7.85552
+"St. John's International, Newfoundland and Labrador",month,-0.00118,10.0
+"St. John's International, Newfoundland and Labrador",month_sin,-0.00139,-0.86603
+"St. John's International, Newfoundland and Labrador",month_cos,-0.00341,0.5
+"St. John's International, Newfoundland and Labrador",province,9e-05,
+"St. Theresa Point, Manitoba",d1,-0.04784,-0.17648
+"St. Theresa Point, Manitoba",d2,-0.0001,0.0066
+"St. Theresa Point, Manitoba",d3,0.00547,-0.31546
+"St. Theresa Point, Manitoba",d_avg3,-0.02213,-0.16178
+"St. Theresa Point, Manitoba",d6,0.00119,0.03116
+"St. Theresa Point, Manitoba",level,-0.00047,7.18925
+"St. Theresa Point, Manitoba",month,-0.0,10.0
+"St. Theresa Point, Manitoba",month_sin,-0.00179,-0.86603
+"St. Theresa Point, Manitoba",month_cos,5e-05,0.5
+"St. Theresa Point, Manitoba",province,-0.00341,
+"Stony Rapids, Saskatchewan",d1,-0.05926,-0.21108
+"Stony Rapids, Saskatchewan",d2,-0.01644,-0.45394
+"Stony Rapids, Saskatchewan",d3,-0.00272,-0.22767
+"Stony Rapids, Saskatchewan",d_avg3,-0.03138,-0.29757
+"Stony Rapids, Saskatchewan",d6,-0.01599,-0.1555
+"Stony Rapids, Saskatchewan",level,-0.00215,6.20821
+"Stony Rapids, Saskatchewan",month,0.00364,10.0
+"Stony Rapids, Saskatchewan",month_sin,-0.00059,-0.86603
+"Stony Rapids, Saskatchewan",month_cos,-0.00117,0.5
+"Stony Rapids, Saskatchewan",province,0.00183,
+"Sudbury, Ontario",d1,0.02223,0.08752
+"Sudbury, Ontario",d2,0.01686,0.24338
+"Sudbury, Ontario",d3,0.01147,0.32635
+"Sudbury, Ontario",d_avg3,0.04473,0.21908
+"Sudbury, Ontario",d6,0.03891,0.21762
+"Sudbury, Ontario",level,0.01735,7.95599
+"Sudbury, Ontario",month,-0.0016,10.0
+"Sudbury, Ontario",month_sin,-0.00157,-0.86603
+"Sudbury, Ontario",month_cos,0.00024,0.5
+"Sudbury, Ontario",province,0.00449,
+"Sydney, Nova Scotia",d1,0.01373,0.04281
+"Sydney, Nova Scotia",d2,-0.00358,-0.1243
+"Sydney, Nova Scotia",d3,-0.00278,-0.00415
+"Sydney, Nova Scotia",d_avg3,-0.00552,-0.02855
+"Sydney, Nova Scotia",d6,-0.02163,-0.11507
+"Sydney, Nova Scotia",level,-0.01414,5.91804
+"Sydney, Nova Scotia",month,0.00385,10.0
+"Sydney, Nova Scotia",month_sin,0.00144,-0.86603
+"Sydney, Nova Scotia",month_cos,-0.00176,0.5
+"Sydney, Nova Scotia",province,0.00134,
+"Terrace, British Columbia",d1,0.01481,0.06858
+"Terrace, British Columbia",d2,0.00088,-0.06797
+"Terrace, British Columbia",d3,-0.00186,-0.00718
+"Terrace, British Columbia",d_avg3,0.00213,-0.00219
+"Terrace, British Columbia",d6,-0.00312,-0.0533
+"Terrace, British Columbia",level,-0.00034,7.04133
+"Terrace, British Columbia",month,0.00285,10.0
+"Terrace, British Columbia",month_sin,0.00211,-0.86603
+"Terrace, British Columbia",month_cos,-0.00229,0.5
+"Terrace, British Columbia",province,-0.0018,
+"The Pas, Manitoba",d1,0.00342,-0.11558
+"The Pas, Manitoba",d2,-0.00634,-0.20992
+"The Pas, Manitoba",d3,-0.00138,-0.31422
+"The Pas, Manitoba",d_avg3,-0.02085,-0.21324
+"The Pas, Manitoba",d6,-0.0154,-0.37095
+"The Pas, Manitoba",level,0.00889,5.44791
+"The Pas, Manitoba",month,0.00273,10.0
+"The Pas, Manitoba",month_sin,0.00207,-0.86603
+"The Pas, Manitoba",month_cos,-0.00364,0.5
+"The Pas, Manitoba",province,-0.0001,
+"Thompson, Manitoba",d1,-0.0703,-0.25917
+"Thompson, Manitoba",d2,-0.00522,-0.30165
+"Thompson, Manitoba",d3,-0.00358,0.00169
+"Thompson, Manitoba",d_avg3,-0.02104,-0.18638
+"Thompson, Manitoba",d6,-0.01012,-0.10612
+"Thompson, Manitoba",level,0.00107,7.87643
+"Thompson, Manitoba",month,0.00031,10.0
+"Thompson, Manitoba",month_sin,-0.00274,-0.86603
+"Thompson, Manitoba",month_cos,0.00121,0.5
+"Thompson, Manitoba",province,0.00133,
+"Thunder Bay, Ontario",d1,0.06121,0.45852
+"Thunder Bay, Ontario",d2,0.01064,0.18117
+"Thunder Bay, Ontario",d3,-0.00883,-0.0248
+"Thunder Bay, Ontario",d_avg3,0.0359,0.20496
+"Thunder Bay, Ontario",d6,-0.00746,0.03306
+"Thunder Bay, Ontario",level,0.0048,9.05399
+"Thunder Bay, Ontario",month,0.00479,10.0
+"Thunder Bay, Ontario",month_sin,0.00522,-0.86603
+"Thunder Bay, Ontario",month_cos,-0.0087,0.5
+"Thunder Bay, Ontario",province,0.00266,
+"Timmins, Ontario",d1,0.03148,0.20007
+"Timmins, Ontario",d2,0.01271,0.18298
+"Timmins, Ontario",d3,-0.00096,0.06262
+"Timmins, Ontario",d_avg3,0.02915,0.14856
+"Timmins, Ontario",d6,-0.00296,0.06552
+"Timmins, Ontario",level,-0.00024,7.38378
+"Timmins, Ontario",month,0.00017,10.0
+"Timmins, Ontario",month_sin,0.00027,-0.86603
+"Timmins, Ontario",month_cos,-0.00561,0.5
+"Timmins, Ontario",province,0.00124,
+"Tofino, British Columbia",d1,0.08141,0.49562
+"Tofino, British Columbia",d2,-0.00064,-0.14567
+"Tofino, British Columbia",d3,0.00236,-0.19555
+"Tofino, British Columbia",d_avg3,0.01589,0.05147
+"Tofino, British Columbia",d6,0.00646,0.08632
+"Tofino, British Columbia",level,-0.00349,6.23747
+"Tofino, British Columbia",month,0.00398,10.0
+"Tofino, British Columbia",month_sin,0.00373,-0.86603
+"Tofino, British Columbia",month_cos,-0.00637,0.5
+"Tofino, British Columbia",province,6e-05,
+"Toronto/Billy Bishop Toronto City, Ontario",d1,-0.02565,-0.15191
+"Toronto/Billy Bishop Toronto City, Ontario",d2,-0.00186,0.02746
+"Toronto/Billy Bishop Toronto City, Ontario",d3,-0.00205,-0.09156
+"Toronto/Billy Bishop Toronto City, Ontario",d_avg3,-0.02807,-0.072
+"Toronto/Billy Bishop Toronto City, Ontario",d6,-0.00232,-0.02124
+"Toronto/Billy Bishop Toronto City, Ontario",level,-0.00016,9.08737
+"Toronto/Billy Bishop Toronto City, Ontario",month,-0.00082,10.0
+"Toronto/Billy Bishop Toronto City, Ontario",month_sin,-0.00238,-0.86603
+"Toronto/Billy Bishop Toronto City, Ontario",month_cos,-0.00036,0.5
+"Toronto/Billy Bishop Toronto City, Ontario",province,0.00038,
+"Toronto/Lester B. Pearson International, Ontario",d1,0.00129,0.01622
+"Toronto/Lester B. Pearson International, Ontario",d2,0.00162,0.04987
+"Toronto/Lester B. Pearson International, Ontario",d3,-0.00092,0.02249
+"Toronto/Lester B. Pearson International, Ontario",d_avg3,0.00961,0.02953
+"Toronto/Lester B. Pearson International, Ontario",d6,-0.00112,0.02867
+"Toronto/Lester B. Pearson International, Ontario",level,0.0034,10.41165
+"Toronto/Lester B. Pearson International, Ontario",month,-9e-05,10.0
+"Toronto/Lester B. Pearson International, Ontario",month_sin,0.00018,-0.86603
+"Toronto/Lester B. Pearson International, Ontario",month_cos,-0.00206,0.5
+"Toronto/Lester B. Pearson International, Ontario",province,0.00276,
+"Val-d'Or, Quebec",d1,-0.00368,-0.10057
+"Val-d'Or, Quebec",d2,-0.00621,-0.16646
+"Val-d'Or, Quebec",d3,-0.00844,0.31127
+"Val-d'Or, Quebec",d_avg3,-0.00163,0.01475
+"Val-d'Or, Quebec",d6,-0.018,-0.08005
+"Val-d'Or, Quebec",level,-0.00071,7.30654
+"Val-d'Or, Quebec",month,0.00064,10.0
+"Val-d'Or, Quebec",month_sin,-0.00017,-0.86603
+"Val-d'Or, Quebec",month_cos,-0.00039,0.5
+"Val-d'Or, Quebec",province,-0.00207,
+"Vancouver Harbour, British Columbia",d1,0.03268,0.16893
+"Vancouver Harbour, British Columbia",d2,0.01373,0.26023
+"Vancouver Harbour, British Columbia",d3,0.00522,0.18975
+"Vancouver Harbour, British Columbia",d_avg3,0.03926,0.20631
+"Vancouver Harbour, British Columbia",d6,0.03035,0.22514
+"Vancouver Harbour, British Columbia",level,0.01062,8.43683
+"Vancouver Harbour, British Columbia",month,-0.00041,10.0
+"Vancouver Harbour, British Columbia",month_sin,-0.00027,-0.86603
+"Vancouver Harbour, British Columbia",month_cos,0.00076,0.5
+"Vancouver Harbour, British Columbia",province,0.00113,
+"Vancouver International, British Columbia",d1,-0.00356,-0.01743
+"Vancouver International, British Columbia",d2,-0.0023,0.0144
+"Vancouver International, British Columbia",d3,-0.00234,-0.01133
+"Vancouver International, British Columbia",d_avg3,-0.00017,-0.00478
+"Vancouver International, British Columbia",d6,-0.00328,-0.01082
+"Vancouver International, British Columbia",level,0.0036,10.1088
+"Vancouver International, British Columbia",month,-0.00013,10.0
+"Vancouver International, British Columbia",month_sin,-0.001,-0.86603
+"Vancouver International, British Columbia",month_cos,-0.00147,0.5
+"Vancouver International, British Columbia",province,-0.00063,
+"Victoria Harbour, British Columbia",d1,0.03492,0.12209
+"Victoria Harbour, British Columbia",d2,0.00581,0.08944
+"Victoria Harbour, British Columbia",d3,-0.00607,0.0092
+"Victoria Harbour, British Columbia",d_avg3,0.01228,0.07358
+"Victoria Harbour, British Columbia",d6,0.00354,0.07714
+"Victoria Harbour, British Columbia",level,0.00218,7.8269
+"Victoria Harbour, British Columbia",month,0.00172,10.0
+"Victoria Harbour, British Columbia",month_sin,0.0011,-0.86603
+"Victoria Harbour, British Columbia",month_cos,-0.00408,0.5
+"Victoria Harbour, British Columbia",province,-6e-05,
+"Victoria International, British Columbia",d1,0.01392,0.06174
+"Victoria International, British Columbia",d2,0.0107,0.12954
+"Victoria International, British Columbia",d3,0.00299,-0.0803
+"Victoria International, British Columbia",d_avg3,0.01746,0.03699
+"Victoria International, British Columbia",d6,-0.00212,0.01644
+"Victoria International, British Columbia",level,0.00325,9.06684
+"Victoria International, British Columbia",month,0.00192,10.0
+"Victoria International, British Columbia",month_sin,0.00217,-0.86603
+"Victoria International, British Columbia",month_cos,-0.00135,0.5
+"Victoria International, British Columbia",province,0.00069,
+"Wabush, Newfoundland and Labrador",d1,0.02762,0.15782
+"Wabush, Newfoundland and Labrador",d2,0.01068,0.31161
+"Wabush, Newfoundland and Labrador",d3,-0.01311,0.60514
+"Wabush, Newfoundland and Labrador",d_avg3,0.03887,0.35819
+"Wabush, Newfoundland and Labrador",d6,0.03246,0.23535
+"Wabush, Newfoundland and Labrador",level,-0.0235,6.60077
+"Wabush, Newfoundland and Labrador",month,-0.00368,10.0
+"Wabush, Newfoundland and Labrador",month_sin,-0.00536,-0.86603
+"Wabush, Newfoundland and Labrador",month_cos,0.0008,0.5
+"Wabush, Newfoundland and Labrador",province,-0.00181,
+"Whitecourt, Alberta",d1,-0.01365,-0.03383
+"Whitecourt, Alberta",d2,0.01211,0.14994
+"Whitecourt, Alberta",d3,-0.00443,0.26462
+"Whitecourt, Alberta",d_avg3,0.02406,0.12691
+"Whitecourt, Alberta",d6,0.00618,0.12692
+"Whitecourt, Alberta",level,0.00314,7.55094
+"Whitecourt, Alberta",month,-0.00153,10.0
+"Whitecourt, Alberta",month_sin,-0.00285,-0.86603
+"Whitecourt, Alberta",month_cos,-0.00031,0.5
+"Whitecourt, Alberta",province,0.00644,
+"Whitehorse/Erik Nielsen International, Yukon",d1,0.02775,0.1155
+"Whitehorse/Erik Nielsen International, Yukon",d2,0.00684,0.13058
+"Whitehorse/Erik Nielsen International, Yukon",d3,0.00653,0.24737
+"Whitehorse/Erik Nielsen International, Yukon",d_avg3,0.0362,0.16448
+"Whitehorse/Erik Nielsen International, Yukon",d6,0.03054,0.17044
+"Whitehorse/Erik Nielsen International, Yukon",level,0.01311,7.97735
+"Whitehorse/Erik Nielsen International, Yukon",month,-0.00145,10.0
+"Whitehorse/Erik Nielsen International, Yukon",month_sin,-0.00185,-0.86603
+"Whitehorse/Erik Nielsen International, Yukon",month_cos,-0.00015,0.5
+"Whitehorse/Erik Nielsen International, Yukon",province,0.00055,
+"Williams Lake, British Columbia",d1,-0.13276,-0.78908
+"Williams Lake, British Columbia",d2,0.02131,0.26018
+"Williams Lake, British Columbia",d3,-0.01654,0.59981
+"Williams Lake, British Columbia",d_avg3,0.00396,0.02363
+"Williams Lake, British Columbia",d6,0.00016,-0.00155
+"Williams Lake, British Columbia",level,-0.01614,6.29307
+"Williams Lake, British Columbia",month,-0.00387,10.0
+"Williams Lake, British Columbia",month_sin,-0.00497,-0.86603
+"Williams Lake, British Columbia",month_cos,0.00205,0.5
+"Williams Lake, British Columbia",province,0.00253,
+"Windsor, Ontario",d1,-0.00621,-0.11613
+"Windsor, Ontario",d2,-0.00322,0.02065
+"Windsor, Ontario",d3,-0.00378,-0.1336
+"Windsor, Ontario",d_avg3,-0.02967,-0.07636
+"Windsor, Ontario",d6,0.0061,0.08296
+"Windsor, Ontario",level,-0.00192,8.50998
+"Windsor, Ontario",month,-0.0019,10.0
+"Windsor, Ontario",month_sin,-0.00192,-0.86603
+"Windsor, Ontario",month_cos,-0.00186,0.5
+"Windsor, Ontario",province,0.0008,
+"Winnipeg/James Armstrong Richardson International, Manitoba",d1,-0.00282,-0.00822
+"Winnipeg/James Armstrong Richardson International, Manitoba",d2,-0.00294,-0.00222
+"Winnipeg/James Armstrong Richardson International, Manitoba",d3,-0.0019,0.01718
+"Winnipeg/James Armstrong Richardson International, Manitoba",d_avg3,0.0002,0.00225
+"Winnipeg/James Armstrong Richardson International, Manitoba",d6,-0.00356,-0.00283
+"Winnipeg/James Armstrong Richardson International, Manitoba",level,0.004,9.12058
+"Winnipeg/James Armstrong Richardson International, Manitoba",month,0.00027,10.0
+"Winnipeg/James Armstrong Richardson International, Manitoba",month_sin,-0.00056,-0.86603
+"Winnipeg/James Armstrong Richardson International, Manitoba",month_cos,-0.00124,0.5
+"Winnipeg/James Armstrong Richardson International, Manitoba",province,-0.00238,
+"Winnipeg/St. Andrews, Manitoba",d1,-0.0103,-0.04441
+"Winnipeg/St. Andrews, Manitoba",d2,0.00771,0.11344
+"Winnipeg/St. Andrews, Manitoba",d3,-0.00623,0.23313
+"Winnipeg/St. Andrews, Manitoba",d_avg3,0.0064,0.10072
+"Winnipeg/St. Andrews, Manitoba",d6,-0.0029,0.04552
+"Winnipeg/St. Andrews, Manitoba",level,0.00772,9.31742
+"Winnipeg/St. Andrews, Manitoba",month,-0.00106,10.0
+"Winnipeg/St. Andrews, Manitoba",month_sin,-0.00107,-0.86603
+"Winnipeg/St. Andrews, Manitoba",month_cos,-0.00014,0.5
+"Winnipeg/St. Andrews, Manitoba",province,-0.00292,
+"Yellowknife, Northwest Territories",d1,0.03003,0.09114
+"Yellowknife, Northwest Territories",d2,0.00315,0.08284
+"Yellowknife, Northwest Territories",d3,-8e-05,0.19536
+"Yellowknife, Northwest Territories",d_avg3,0.01689,0.12311
+"Yellowknife, Northwest Territories",d6,0.00956,0.11201
+"Yellowknife, Northwest Territories",level,0.00688,8.31646
+"Yellowknife, Northwest Territories",month,0.00051,10.0
+"Yellowknife, Northwest Territories",month_sin,-0.0007,-0.86603
+"Yellowknife, Northwest Territories",month_cos,-0.00104,0.5
+"Yellowknife, Northwest Territories",province,0.00091,
+"Yorkton Municipal, Saskatchewan",d1,-0.09862,-0.52164
+"Yorkton Municipal, Saskatchewan",d2,0.00704,-0.02222
+"Yorkton Municipal, Saskatchewan",d3,-0.00277,-0.02781
+"Yorkton Municipal, Saskatchewan",d_avg3,-0.01825,-0.19056
+"Yorkton Municipal, Saskatchewan",d6,-0.00661,-0.07654
+"Yorkton Municipal, Saskatchewan",level,0.00365,6.76825
+"Yorkton Municipal, Saskatchewan",month,-0.00162,10.0
+"Yorkton Municipal, Saskatchewan",month_sin,-0.00265,-0.86603
+"Yorkton Municipal, Saskatchewan",month_cos,0.00267,0.5
+"Yorkton Municipal, Saskatchewan",province,0.00302,
+"Îles-de-la-Madeleine, Quebec",d1,0.00472,0.02253
+"Îles-de-la-Madeleine, Quebec",d2,-0.00539,-0.19955
+"Îles-de-la-Madeleine, Quebec",d3,0.00395,-0.10385
+"Îles-de-la-Madeleine, Quebec",d_avg3,-0.02295,-0.09362
+"Îles-de-la-Madeleine, Quebec",d6,-0.02285,-0.11178
+"Îles-de-la-Madeleine, Quebec",level,-0.00069,5.78503
+"Îles-de-la-Madeleine, Quebec",month,0.00296,10.0
+"Îles-de-la-Madeleine, Quebec",month_sin,0.00254,-0.86603
+"Îles-de-la-Madeleine, Quebec",month_cos,-0.00118,0.5
+"Îles-de-la-Madeleine, Quebec",province,0.00245,
