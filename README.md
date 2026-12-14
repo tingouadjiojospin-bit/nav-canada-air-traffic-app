@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" alt="Canadian Air Traffic logo" width="320">
+
 # Canadian Air Traffic Explorer and Forecast
 
 [![Open the app](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://nav-canada-air-traffic.streamlit.app)

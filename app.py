@@ -5,9 +5,12 @@ Run with:  streamlit run app.py
 import streamlit as st
 
 from airtraffic import ui
+from airtraffic.config import ROOT
 from airtraffic.ui import t
 
-st.set_page_config(page_title="Canadian Air Traffic", page_icon="✈️", layout="wide")
+ASSETS = ROOT / "assets"
+st.set_page_config(page_title="Canadian Air Traffic", page_icon=str(ASSETS / "icon.png"), layout="wide")
+st.logo(str(ASSETS / "logo.png"), icon_image=str(ASSETS / "icon.png"), size="large")
 ui.setup_style()
 
 data = ui.load()
@@ -17,7 +20,6 @@ if st.session_state.get("airport") not in airports:
     st.session_state["airport"] = ui.DEFAULT_AIRPORT if ui.DEFAULT_AIRPORT in airports else airports[0]
 
 with st.sidebar:
-    st.markdown("### ✈️ Air Traffic Explorer")
     st.radio("Language / Langue", ["en", "fr"], key="lang", horizontal=True,
              format_func=lambda x: {"en": "English", "fr": "Français"}[x])
     st.selectbox(t("airport"), airports, key="airport", format_func=ui.short)
