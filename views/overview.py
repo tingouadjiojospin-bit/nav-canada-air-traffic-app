@@ -13,7 +13,7 @@ m, meta, fc = data["monthly"], data["meta"], data["forecasts"]
 last = m["date"].max()
 year_ago = last - pd.DateOffset(months=12)
 
-ui.hero("🇨🇦 " + t("page_overview"), t("ov_intro", n=meta["airports"], last=ui.fmt_month(last, long=True)))
+ui.hero("🍁 " + t("page_overview"), t("ov_intro", n=meta["airports"], last=ui.fmt_month(last, long=True)))
 
 canada = m.groupby("date")[["total", "itinerant", "local"]].sum().reset_index()
 s = ui.airport_summary(m)
