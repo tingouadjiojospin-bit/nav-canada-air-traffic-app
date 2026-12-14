@@ -1,4 +1,6 @@
 __pycache__/
-*.zip
+*.pyc
+.pytest_cache/
 .venv/
+*.zip
 .streamlit/secrets.toml

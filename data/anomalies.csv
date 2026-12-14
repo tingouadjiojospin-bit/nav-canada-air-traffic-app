@@ -1,0 +1,890 @@
+airport,date,actual,expected,z,direction,gap_pct,covid_period
+"Kuujjuaq, Quebec",2026-08-01,2299.0,1722.0,6.106,high,33.524,False
+"Lloydminster, Alberta",2026-08-01,1021.0,2094.0,-5.852,low,-51.253,False
+"Natashquan, Quebec",2026-08-01,6.0,312.0,-37.435,low,-98.078,False
+"Sandspit, British Columbia",2026-08-01,464.0,181.0,5.65,high,156.057,False
+"Wabush, Newfoundland and Labrador",2026-08-01,1127.0,796.0,7.349,high,41.518,False
+"Chibougamau/Chapais, Quebec",2026-07-01,1486.0,902.0,7.929,high,64.828,False
+"Natashquan, Quebec",2026-07-01,180.0,374.0,-7.036,low,-51.828,False
+"Fort Nelson, British Columbia",2026-06-01,784.0,1913.0,-15.192,low,-59.022,False
+"Gaspé, Quebec",2026-06-01,612.0,411.0,10.285,high,48.866,False
+"Mont-Joli, Quebec",2026-06-01,791.0,486.0,7.302,high,62.864,False
+"Wabush, Newfoundland and Labrador",2026-06-01,1247.0,755.0,10.643,high,65.072,False
+"Churchill, Manitoba",2026-05-01,348.0,263.0,7.597,high,32.384,False
+"Deer Lake, Newfoundland and Labrador",2026-05-01,962.0,1481.0,-10.23,low,-35.044,False
+"Flin Flon, Manitoba",2026-05-01,209.0,487.0,-8.937,low,-57.049,False
+"Havre St-Pierre, Quebec",2026-05-01,259.0,786.0,-7.141,low,-67.039,False
+"St. Theresa Point, Manitoba",2026-05-01,5482.0,2176.0,8.888,high,151.93,False
+"Val-d'Or, Quebec",2026-05-01,1736.0,2931.0,-7.591,low,-40.77,False
+"Norman Wells, Northwest Territories",2026-04-01,452.0,1106.0,-10.7,low,-59.138,False
+"Cranbrook, British Columbia",2026-03-01,980.0,1796.0,-7.227,low,-45.419,False
+"La Ronge, Saskatchewan",2026-03-01,895.0,619.0,5.782,high,44.537,False
+"North Bay, Ontario",2026-03-01,1237.0,2320.0,-6.026,low,-46.68,False
+"Lloydminster, Alberta",2026-01-01,705.0,325.0,6.208,high,116.671,False
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",2026-01-01,2350.0,5306.0,-10.538,low,-55.709,False
+"Roberval, Quebec",2026-01-01,46.0,224.0,-6.604,low,-79.504,False
+"Sault Ste. Marie, Ontario",2026-01-01,1790.0,3221.0,-5.059,low,-44.435,False
+"Calgary/Springbank, Alberta",2025-12-01,7319.0,12164.0,-10.028,low,-39.83,False
+"Fredericton International, New Brunswick",2025-11-01,985.0,2264.0,-8.083,low,-56.495,False
+"Tofino, British Columbia",2025-11-01,416.0,240.0,5.53,high,73.664,False
+"Gaspé, Quebec",2025-10-01,347.0,254.0,7.999,high,36.433,False
+"Resolute Bay, Nunavut",2025-10-01,0.0,-0.0,41.479,high,31.731,False
+"Stephenville, Newfoundland and Labrador",2025-10-01,0.0,5.0,-7.085,low,-100.0,False
+"Castlegar, British Columbia",2025-09-01,745.0,378.0,5.556,high,97.051,False
+"Stephenville, Newfoundland and Labrador",2025-09-01,0.0,21.0,-11.919,low,-100.0,False
+"Thunder Bay, Ontario",2025-09-01,6251.0,9586.0,-6.884,low,-34.793,False
+"Williams Lake, British Columbia",2025-09-01,1289.0,582.0,6.442,high,121.299,False
+"Brandon Municipal, Manitoba",2025-08-01,2605.0,6220.0,-6.88,low,-58.12,False
+"Cranbrook, British Columbia",2025-08-01,1533.0,2359.0,-5.095,low,-35.007,False
+"High Level, Alberta",2025-08-01,1318.0,738.0,7.492,high,78.594,False
+"Stephenville, Newfoundland and Labrador",2025-08-01,0.0,23.0,-12.195,low,-100.0,False
+"Thompson, Manitoba",2025-08-01,4565.0,3500.0,6.479,high,30.435,False
+"Brandon Municipal, Manitoba",2025-07-01,3057.0,7324.0,-6.908,low,-58.261,False
+"Cranbrook, British Columbia",2025-07-01,1475.0,2616.0,-6.831,low,-43.612,False
+"Dauphin, Manitoba",2025-07-01,471.0,1069.0,-5.465,low,-55.93,False
+"Flin Flon, Manitoba",2025-07-01,1639.0,516.0,12.41,high,217.587,False
+"Fort Nelson, British Columbia",2025-07-01,1485.0,1045.0,5.952,high,42.097,False
+"Kamloops, British Columbia",2025-07-01,2961.0,4476.0,-8.185,low,-33.846,False
+"Red Lake, Ontario",2025-07-01,3126.0,2018.0,7.378,high,54.931,False
+"Stephenville, Newfoundland and Labrador",2025-07-01,0.0,28.0,-12.87,low,-100.0,False
+"Wabush, Newfoundland and Labrador",2025-07-01,824.0,1297.0,-9.793,low,-36.476,False
+"Cranbrook, British Columbia",2025-06-01,1319.0,2099.0,-5.507,low,-37.164,False
+"Dawson Creek, British Columbia",2025-06-01,949.0,490.0,6.581,high,93.537,False
+"Flin Flon, Manitoba",2025-06-01,108.0,551.0,-17.279,low,-80.409,False
+"Kenora, Ontario",2025-06-01,1583.0,1112.0,7.577,high,42.317,False
+"Pickle Lake, Ontario",2025-06-01,2668.0,1487.0,7.872,high,79.455,False
+"Stephenville, Newfoundland and Labrador",2025-06-01,0.0,30.0,-13.098,low,-100.0,False
+"The Pas, Manitoba",2025-06-01,664.0,336.0,7.194,high,97.787,False
+"Fort Nelson, British Columbia",2025-05-01,1738.0,1021.0,9.027,high,70.266,False
+"Kenora, Ontario",2025-05-01,2353.0,1146.0,15.503,high,105.408,False
+"The Pas, Manitoba",2025-05-01,796.0,313.0,9.884,high,154.188,False
+"Kamloops, British Columbia",2025-04-01,4360.0,3307.0,5.466,high,31.822,False
+"High Level, Alberta",2025-03-01,200.0,309.0,-5.602,low,-35.25,False
+"Inuvik/Mike Zubko, Northwest Territories",2025-03-01,831.0,596.0,5.687,high,39.35,False
+"Inuvik/Mike Zubko, Northwest Territories",2025-02-01,735.0,467.0,7.734,high,57.315,False
+"Langley, British Columbia",2025-02-01,2274.0,4010.0,-8.011,low,-43.291,False
+"Lloydminster, Alberta",2025-02-01,223.0,565.0,-7.543,low,-60.528,False
+"Muskoka, Ontario",2025-02-01,251.0,376.0,-6.264,low,-33.326,False
+"Rimouski, Quebec",2025-02-01,28.0,195.0,-11.782,low,-85.67,False
+"Boundary Bay, British Columbia",2025-01-01,18219.0,10981.0,15.729,high,65.913,False
+"Fort Nelson, British Columbia",2025-01-01,166.0,297.0,-9.864,low,-44.063,False
+"Kingston, Ontario",2025-01-01,2983.0,1948.0,5.075,high,53.134,False
+"Medicine Hat, Alberta",2025-01-01,3057.0,1949.0,5.969,high,56.835,False
+"Muskoka, Ontario",2025-01-01,189.0,305.0,-7.411,low,-38.085,False
+"Rimouski, Quebec",2025-01-01,16.0,46.0,-6.254,low,-64.971,False
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",2025-01-01,9307.0,6953.0,5.408,high,33.861,False
+"St-Jean, Quebec",2025-01-01,1773.0,1121.0,6.096,high,58.11,False
+"Tofino, British Columbia",2025-01-01,366.0,218.0,5.184,high,67.785,False
+"Boundary Bay, British Columbia",2024-12-01,11105.0,8308.0,9.014,high,33.661,False
+"Edmonton/Villeneuve, Alberta",2024-12-01,3846.0,2351.0,5.701,high,63.569,False
+"Fredericton International, New Brunswick",2024-12-01,3877.0,1653.0,8.472,high,134.606,False
+"Kenora, Ontario",2024-12-01,349.0,550.0,-9.831,low,-36.489,False
+"London, Ontario",2024-12-01,3205.0,5108.0,-6.158,low,-37.25,False
+"Medicine Hat, Alberta",2024-12-01,2328.0,1556.0,5.347,high,49.64,False
+"Dawson Creek, British Columbia",2024-11-01,168.0,280.0,-5.248,low,-39.913,False
+"Kenora, Ontario",2024-11-01,362.0,592.0,-10.664,low,-38.893,False
+"Moncton/Greater Moncton International, New Brunswick",2024-11-01,5341.0,10235.0,-11.523,low,-47.815,False
+"Moosonee, Ontario",2024-11-01,2154.0,4122.0,-10.162,low,-47.743,False
+"Peace River, Alberta",2024-11-01,0.0,1.0,-8.684,low,-100.0,False
+"Red Deer Regional, Alberta",2024-11-01,1711.0,3329.0,-7.158,low,-48.601,False
+"Peace River, Alberta",2024-10-01,0.0,5.0,-19.979,low,-100.0,False
+"Resolute Bay, Nunavut",2024-10-01,0.0,-0.0,45.182,high,34.013,False
+"Flin Flon, Manitoba",2024-09-01,310.0,499.0,-5.017,low,-37.932,False
+"High Level, Alberta",2024-09-01,1399.0,906.0,5.607,high,54.346,False
+"Peace River, Alberta",2024-09-01,0.0,11.0,-28.303,low,-100.0,False
+"Brandon Municipal, Manitoba",2024-08-01,2184.0,6955.0,-9.201,low,-68.6,False
+"High Level, Alberta",2024-08-01,1993.0,952.0,9.549,high,109.365,False
+"Kenora, Ontario",2024-08-01,1182.0,885.0,6.197,high,33.518,False
+"Peace River, Alberta",2024-08-01,0.0,16.0,-32.565,low,-100.0,False
+"Baie-Comeau, Quebec",2024-07-01,1064.0,667.0,6.312,high,59.59,False
+"Brandon Municipal, Manitoba",2024-07-01,3805.0,7404.0,-5.231,low,-48.609,False
+"Chibougamau/Chapais, Quebec",2024-07-01,250.0,926.0,-20.646,low,-72.996,False
+"Fort Nelson, British Columbia",2024-07-01,3327.0,1167.0,17.794,high,185.04,False
+"Havre St-Pierre, Quebec",2024-07-01,176.0,476.0,-6.397,low,-63.048,False
+"High Level, Alberta",2024-07-01,3131.0,1800.0,7.155,high,73.941,False
+"Peace River, Alberta",2024-07-01,383.0,26.0,30.494,high,1380.337,False
+"Rankin Inlet, Nunavut",2024-07-01,2073.0,1492.0,7.156,high,38.914,False
+"Fort Nelson, British Columbia",2024-06-01,3676.0,1746.0,12.639,high,110.491,False
+"Goose Bay, Newfoundland and Labrador",2024-06-01,3250.0,2432.0,9.177,high,33.633,False
+"Havre St-Pierre, Quebec",2024-06-01,14.0,499.0,-22.634,low,-97.193,False
+"La Ronge, Saskatchewan",2024-06-01,1223.0,1764.0,-5.637,low,-30.662,False
+"Moncton/Greater Moncton International, New Brunswick",2024-06-01,6561.0,9462.0,-6.449,low,-30.66,False
+"Peace River, Alberta",2024-06-01,461.0,29.0,31.231,high,1472.243,False
+"Sept-Îles, Quebec",2024-06-01,3849.0,2588.0,10.661,high,48.726,False
+"Flin Flon, Manitoba",2024-05-01,1485.0,417.0,13.628,high,256.055,False
+"Fort McMurray, Alberta",2024-05-01,6925.0,4661.0,8.51,high,48.559,False
+"Fredericton International, New Brunswick",2024-05-01,8339.0,4705.0,5.718,high,77.233,False
+"Peace River, Alberta",2024-05-01,497.0,48.0,26.659,high,942.301,False
+"Sault Ste. Marie, Ontario",2024-05-01,3715.0,9155.0,-7.778,low,-59.422,False
+"Fredericton International, New Brunswick",2024-04-01,8913.0,5043.0,5.691,high,76.746,False
+"Kenora, Ontario",2024-04-01,1453.0,937.0,9.436,high,55.12,False
+"Peace River, Alberta",2024-04-01,381.0,72.0,18.937,high,427.789,False
+"Saint John, New Brunswick",2024-04-01,1562.0,1093.0,5.378,high,42.96,False
+"Smithers, British Columbia",2024-04-01,3664.0,1825.0,5.059,high,100.795,False
+"Fort Nelson, British Columbia",2024-03-01,266.0,495.0,-10.557,low,-46.246,False
+"Peace River, Alberta",2024-03-01,315.0,158.0,7.833,high,98.939,False
+"St-Jean, Quebec",2024-03-01,5056.0,3158.0,6.265,high,60.115,False
+"Grande Prairie, Alberta",2024-02-01,3853.0,2898.0,7.358,high,32.967,False
+"Kitchener/Waterloo, Ontario",2024-02-01,10510.0,7037.0,5.897,high,49.354,False
+"Lethbridge, Alberta",2024-02-01,2810.0,1609.0,6.995,high,74.695,False
+"Muskoka, Ontario",2024-02-01,649.0,316.0,11.302,high,105.635,False
+"Resolute Bay, Nunavut",2024-02-01,0.0,-0.0,40.361,high,31.027,False
+"Abbotsford, British Columbia",2024-01-01,8871.0,13427.0,-8.895,low,-33.933,False
+"Boundary Bay, British Columbia",2024-01-01,5614.0,11476.0,-22.206,low,-51.08,False
+"Churchill, Manitoba",2024-01-01,335.0,240.0,8.978,high,39.357,False
+"Edmonton/Villeneuve, Alberta",2024-01-01,2444.0,3717.0,-5.085,low,-34.249,False
+"Inuvik/Mike Zubko, Northwest Territories",2024-01-01,620.0,444.0,5.729,high,39.727,False
+"Langley, British Columbia",2024-01-01,1372.0,3037.0,-11.27,low,-54.822,False
+"London, Ontario",2024-01-01,2967.0,4795.0,-6.345,low,-38.117,False
+"Muskoka, Ontario",2024-01-01,138.0,316.0,-12.858,low,-56.385,False
+"Windsor, Ontario",2024-01-01,1376.0,2678.0,-8.495,low,-48.615,False
+"Brandon Municipal, Manitoba",2023-12-01,3518.0,1581.0,6.579,high,122.519,False
+"Dauphin, Manitoba",2023-12-01,360.0,152.0,5.628,high,136.472,False
+"Edmonton/Villeneuve, Alberta",2023-12-01,4380.0,2336.0,7.319,high,87.518,False
+"Fort McMurray, Alberta",2023-12-01,2919.0,2051.0,7.575,high,42.301,False
+"Grande Prairie, Alberta",2023-12-01,3188.0,2370.0,7.644,high,34.502,False
+"Lloydminster, Alberta",2023-12-01,510.0,272.0,5.027,high,87.275,False
+"Medicine Hat, Alberta",2023-12-01,2693.0,1232.0,10.355,high,118.528,False
+"Muskoka, Ontario",2023-12-01,316.0,197.0,7.412,high,60.388,False
+"Rimouski, Quebec",2023-12-01,118.0,50.0,5.063,high,133.798,False
+"Roberval, Quebec",2023-12-01,565.0,120.0,6.49,high,371.413,False
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",2023-12-01,7622.0,5155.0,7.254,high,47.854,False
+"Calgary/Springbank, Alberta",2023-11-01,12046.0,9166.0,5.542,high,31.425,False
+"St-Jean, Quebec",2023-11-01,5257.0,2872.0,8.034,high,83.065,False
+"High Level, Alberta",2023-10-01,3542.0,710.0,20.775,high,398.916,False
+"Island Lake, Manitoba",2023-10-01,1604.0,2715.0,-7.379,low,-40.911,False
+"Resolute Bay, Nunavut",2023-10-01,0.0,-0.0,49.435,high,36.539,False
+"St. Theresa Point, Manitoba",2023-10-01,495.0,868.0,-5.508,low,-42.97,False
+"Yorkton Municipal, Saskatchewan",2023-10-01,1286.0,739.0,5.344,high,73.958,False
+"Red Deer Regional, Alberta",2023-09-01,1795.0,3105.0,-5.892,low,-42.197,False
+"Baie-Comeau, Quebec",2023-08-01,580.0,883.0,-5.511,low,-34.319,False
+"Fredericton International, New Brunswick",2023-08-01,3598.0,9278.0,-9.217,low,-61.219,False
+"Hay River, Northwest Territories",2023-08-01,357.0,588.0,-7.184,low,-39.312,False
+"High Level, Alberta",2023-08-01,850.0,1400.0,-6.454,low,-39.298,False
+"Kamloops, British Columbia",2023-08-01,5486.0,4074.0,5.889,high,34.665,False
+"La Grande Rivière, Quebec",2023-08-01,1433.0,986.0,10.232,high,45.278,False
+"Stony Rapids, Saskatchewan",2023-08-01,917.0,550.0,6.938,high,66.864,False
+"Chibougamau/Chapais, Quebec",2023-07-01,1591.0,992.0,7.492,high,60.333,False
+"Fredericton International, New Brunswick",2023-07-01,2746.0,8446.0,-10.949,low,-67.487,False
+"Kamloops, British Columbia",2023-07-01,6150.0,4380.0,6.718,high,40.421,False
+"Kuujjuarapik, Quebec",2023-07-01,421.0,657.0,-9.526,low,-35.939,False
+"Thompson, Manitoba",2023-07-01,5097.0,3528.0,9.015,high,44.489,False
+"Chibougamau/Chapais, Quebec",2023-06-01,2050.0,1073.0,10.27,high,91.103,False
+"Fredericton International, New Brunswick",2023-06-01,2733.0,7002.0,-9.153,low,-60.969,False
+"Moncton/Greater Moncton International, New Brunswick",2023-06-01,5122.0,8539.0,-9.037,low,-40.017,False
+"Peace River, Alberta",2023-06-01,656.0,423.0,5.003,high,55.103,False
+"Pickle Lake, Ontario",2023-06-01,2148.0,1479.0,5.035,high,45.258,False
+"Sept-Îles, Quebec",2023-06-01,3792.0,2653.0,9.6,high,42.922,False
+"Thompson, Manitoba",2023-06-01,5191.0,3248.0,11.511,high,59.801,False
+"Toronto/Lester B. Pearson International, Ontario",2023-06-01,31472.0,22725.0,8.158,high,38.493,False
+"Halifax/Robert L. Stanfield International, Nova Scotia",2023-05-01,4838.0,3473.0,12.386,high,39.297,False
+"Muskoka, Ontario",2023-05-01,1925.0,1246.0,6.851,high,54.485,False
+"Toronto/Lester B. Pearson International, Ontario",2023-05-01,32974.0,20762.0,11.611,high,58.817,False
+"Vancouver Harbour, British Columbia",2023-05-01,6134.0,4308.0,5.939,high,42.374,False
+"Victoria Harbour, British Columbia",2023-05-01,3077.0,2078.0,7.5,high,48.097,False
+"Montréal/Mirabel International, Quebec",2023-04-01,4059.0,2941.0,5.07,high,38.001,False
+"Norman Wells, Northwest Territories",2023-04-01,319.0,605.0,-7.624,low,-47.272,False
+"Toronto/Lester B. Pearson International, Ontario",2023-04-01,31274.0,19938.0,11.297,high,56.853,False
+"Windsor, Ontario",2023-04-01,3868.0,2429.0,5.979,high,59.216,False
+"Îles-de-la-Madeleine, Quebec",2023-04-01,330.0,244.0,5.734,high,35.04,False
+"Fort McMurray, Alberta",2023-03-01,3312.0,2503.0,6.0,high,32.332,False
+"Fort Nelson, British Columbia",2023-03-01,633.0,448.0,5.846,high,41.267,False
+"Rankin Inlet, Nunavut",2023-03-01,1257.0,936.0,6.418,high,34.223,False
+"Fort Nelson, British Columbia",2023-02-01,410.0,286.0,6.107,high,43.514,False
+"Pitt Meadows, British Columbia",2023-02-01,5634.0,8928.0,-7.228,low,-36.896,False
+"Resolute Bay, Nunavut",2023-02-01,0.0,-0.0,44.065,high,33.333,False
+"St-Jean, Quebec",2023-02-01,606.0,1797.0,-14.3,low,-66.281,False
+"Tofino, British Columbia",2023-02-01,176.0,307.0,-5.506,low,-42.642,False
+"Churchill, Manitoba",2023-01-01,337.0,230.0,10.322,high,46.492,False
+"Cranbrook, British Columbia",2023-01-01,1164.0,702.0,6.347,high,65.807,False
+"Fort McMurray, Alberta",2023-01-01,2598.0,1876.0,6.989,high,38.508,False
+"Fort Smith, Northwest Territories",2023-01-01,0.0,1.0,-16.604,low,-100.0,False
+"Terrace, British Columbia",2023-01-01,2145.0,1079.0,9.651,high,98.851,False
+"The Pas, Manitoba",2023-01-01,370.0,204.0,6.272,high,81.643,False
+"Whitehorse/Erik Nielsen International, Yukon",2023-01-01,2118.0,1573.0,8.747,high,34.639,False
+"Yorkton Municipal, Saskatchewan",2023-01-01,891.0,366.0,8.67,high,143.587,False
+"Abbotsford, British Columbia",2022-12-01,6060.0,8839.0,-8.095,low,-31.441,False
+"Comox, British Columbia",2022-12-01,482.0,723.0,-6.494,low,-33.318,False
+"Fort Smith, Northwest Territories",2022-12-01,254.0,4.0,70.448,high,5834.791,False
+"Langley, British Columbia",2022-12-01,1250.0,2284.0,-8.519,low,-45.274,False
+"Pitt Meadows, British Columbia",2022-12-01,2640.0,5102.0,-10.365,low,-48.255,False
+"Resolute Bay, Nunavut",2022-12-01,0.0,-0.0,69.782,high,47.35,False
+"Winnipeg/St. Andrews, Manitoba",2022-12-01,5602.0,8509.0,-9.178,low,-34.16,False
+"Yorkton Municipal, Saskatchewan",2022-12-01,321.0,748.0,-8.507,low,-57.103,False
+"Castlegar, British Columbia",2022-11-01,103.0,245.0,-6.959,low,-57.883,False
+"Fort Smith, Northwest Territories",2022-11-01,260.0,10.0,57.163,high,2443.838,False
+"Lloydminster, Alberta",2022-11-01,401.0,772.0,-5.332,low,-48.056,False
+"Sudbury, Ontario",2022-11-01,2450.0,1850.0,5.36,high,32.405,False
+"Fort Smith, Northwest Territories",2022-10-01,443.0,14.0,61.78,high,3108.402,False
+"Resolute Bay, Nunavut",2022-10-01,0.0,-0.0,53.218,high,38.705,False
+"Castlegar, British Columbia",2022-09-01,732.0,320.0,6.758,high,128.476,False
+"Chibougamau/Chapais, Quebec",2022-09-01,523.0,764.0,-5.962,low,-31.547,False
+"Cranbrook, British Columbia",2022-09-01,1856.0,1112.0,6.433,high,66.95,False
+"Fort Smith, Northwest Territories",2022-09-01,288.0,22.0,46.067,high,1216.825,False
+"Hall Beach, Nunavut",2022-09-01,0.0,0.0,-14.802,low,-32.757,False
+"Kenora, Ontario",2022-09-01,422.0,699.0,-10.93,low,-39.632,False
+"St-Jean, Quebec",2022-09-01,3239.0,4858.0,-5.305,low,-33.32,False
+"Boundary Bay, British Columbia",2022-08-01,27467.0,20900.0,8.489,high,31.42,False
+"Cranbrook, British Columbia",2022-08-01,2900.0,1718.0,6.569,high,68.797,False
+"Fort Smith, Northwest Territories",2022-08-01,725.0,39.0,52.468,high,1739.768,False
+"Fredericton International, New Brunswick",2022-08-01,4880.0,8370.0,-5.209,low,-41.694,False
+"Hall Beach, Nunavut",2022-08-01,0.0,0.0,-17.407,low,-39.477,False
+"Island Lake, Manitoba",2022-08-01,2023.0,1400.0,5.221,high,44.501,False
+"Muskoka, Ontario",2022-08-01,1237.0,1812.0,-5.912,low,-31.734,False
+"Rimouski, Quebec",2022-08-01,982.0,411.0,5.25,high,138.716,False
+"St. John's International, Newfoundland and Labrador",2022-08-01,3833.0,2937.0,7.746,high,30.507,False
+"Thompson, Manitoba",2022-08-01,5840.0,3171.0,15.031,high,84.19,False
+"Fort Smith, Northwest Territories",2022-07-01,769.0,68.0,43.679,high,1022.804,False
+"Grande Prairie, Alberta",2022-07-01,4529.0,3387.0,7.499,high,33.72,False
+"Halifax/Robert L. Stanfield International, Nova Scotia",2022-07-01,6148.0,4699.0,10.054,high,30.823,False
+"Lourdes-de-Blanc-Sablon, Quebec",2022-07-01,669.0,419.0,7.357,high,59.679,False
+"Medicine Hat, Alberta",2022-07-01,2536.0,1595.0,6.146,high,58.964,False
+"Mont-Joli, Quebec",2022-07-01,272.0,571.0,-10.927,low,-52.396,False
+"Thompson, Manitoba",2022-07-01,4719.0,3133.0,10.043,high,50.611,False
+"Calgary International, Alberta",2022-06-01,17792.0,13513.0,7.289,high,31.668,True
+"Charlottetown, Prince Edward Island",2022-06-01,1540.0,931.0,6.378,high,65.387,True
+"Deer Lake, Newfoundland and Labrador",2022-06-01,1668.0,1184.0,8.248,high,40.884,True
+"Fort Smith, Northwest Territories",2022-06-01,720.0,143.0,29.205,high,402.687,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2022-06-01,5429.0,4150.0,10.05,high,30.812,True
+"Medicine Hat, Alberta",2022-06-01,2352.0,1539.0,5.624,high,52.815,True
+"Montréal/Pierre Elliott Trudeau International, Quebec",2022-06-01,16718.0,12187.0,8.125,high,37.177,True
+"Norman Wells, Northwest Territories",2022-06-01,1952.0,920.0,9.137,high,112.098,True
+"Rimouski, Quebec",2022-06-01,818.0,340.0,5.292,high,140.432,True
+"Stony Rapids, Saskatchewan",2022-06-01,1148.0,614.0,8.47,high,86.874,True
+"Toronto/Billy Bishop Toronto City, Ontario",2022-06-01,10781.0,7436.0,5.48,high,44.981,True
+"Toronto/Lester B. Pearson International, Ontario",2022-06-01,31046.0,20305.0,10.654,high,52.9,True
+"Vancouver International, British Columbia",2022-06-01,24956.0,17421.0,10.274,high,43.254,True
+"Calgary International, Alberta",2022-05-01,17208.0,12033.0,9.534,high,43.009,True
+"Charlottetown, Prince Edward Island",2022-05-01,1331.0,832.0,5.956,high,59.993,True
+"Fort Smith, Northwest Territories",2022-05-01,466.0,323.0,6.591,high,44.278,True
+"Fort St. John, British Columbia",2022-05-01,1820.0,2976.0,-6.587,low,-38.84,True
+"Fredericton International, New Brunswick",2022-05-01,7527.0,4277.0,5.648,high,75.977,True
+"Gaspé, Quebec",2022-05-01,350.0,262.0,7.498,high,33.832,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2022-05-01,5014.0,3084.0,18.135,high,62.597,True
+"Langley, British Columbia",2022-05-01,4802.0,6933.0,-5.143,low,-30.737,True
+"Moncton/Greater Moncton International, New Brunswick",2022-05-01,9709.0,5731.0,9.5,high,69.412,True
+"Montréal/Pierre Elliott Trudeau International, Quebec",2022-05-01,15142.0,10496.0,9.428,high,44.258,True
+"Muskoka, Ontario",2022-05-01,876.0,1324.0,-6.399,low,-33.836,True
+"Rankin Inlet, Nunavut",2022-05-01,1233.0,924.0,6.281,high,33.37,True
+"Toronto/Lester B. Pearson International, Ontario",2022-05-01,30522.0,11909.0,23.679,high,156.292,True
+"Vancouver Harbour, British Columbia",2022-05-01,4654.0,2968.0,7.581,high,56.818,True
+"Vancouver International, British Columbia",2022-05-01,22685.0,15116.0,11.604,high,50.071,True
+"Victoria Harbour, British Columbia",2022-05-01,2406.0,1343.0,11.149,high,79.129,True
+"Wabush, Newfoundland and Labrador",2022-05-01,910.0,622.0,8.067,high,46.363,True
+"Îles-de-la-Madeleine, Quebec",2022-05-01,395.0,302.0,5.123,high,30.75,True
+"Comox, British Columbia",2022-04-01,1131.0,733.0,7.134,high,54.365,True
+"Gaspé, Quebec",2022-04-01,269.0,196.0,8.196,high,37.514,True
+"High Level, Alberta",2022-04-01,906.0,597.0,5.395,high,51.867,True
+"Montréal/Pierre Elliott Trudeau International, Quebec",2022-04-01,13528.0,9717.0,8.508,high,39.224,True
+"Prince George, British Columbia",2022-04-01,4884.0,3505.0,6.414,high,39.357,True
+"Toronto/Lester B. Pearson International, Ontario",2022-04-01,26394.0,11311.0,21.314,high,133.349,True
+"Vancouver International, British Columbia",2022-04-01,19689.0,13953.0,9.842,high,41.107,True
+"Windsor, Ontario",2022-04-01,3525.0,1582.0,10.279,high,122.789,True
+"Îles-de-la-Madeleine, Quebec",2022-04-01,400.0,225.0,10.982,high,77.908,True
+"St. Anthony, Newfoundland and Labrador",2022-03-01,236.0,175.0,5.935,high,35.22,True
+"Chicoutimi/St-Honoré, Quebec",2022-02-01,3201.0,6909.0,-6.302,low,-53.67,True
+"High Level, Alberta",2022-02-01,543.0,293.0,7.975,high,85.572,True
+"Kamloops, British Columbia",2022-02-01,2868.0,1834.0,8.85,high,56.4,True
+"Medicine Hat, Alberta",2022-02-01,1008.0,1505.0,-5.281,low,-33.012,True
+"Montréal/Mirabel International, Quebec",2022-02-01,2475.0,3876.0,-7.137,low,-36.141,True
+"Muskoka, Ontario",2022-02-01,567.0,376.0,6.447,high,50.641,True
+"Norway House, Manitoba",2022-02-01,348.0,188.0,6.537,high,85.24,True
+"Penticton, British Columbia",2022-02-01,2959.0,1951.0,5.042,high,51.661,True
+"Resolute Bay, Nunavut",2022-02-01,0.0,1.0,-63.452,low,-78.863,True
+"Roberval, Quebec",2022-02-01,68.0,259.0,-5.588,low,-73.74,True
+"St-Jean, Quebec",2022-02-01,500.0,1255.0,-12.099,low,-60.173,True
+"Terrace, British Columbia",2022-02-01,1910.0,1140.0,7.22,high,67.552,True
+"Victoria International, British Columbia",2022-02-01,7909.0,5848.0,7.699,high,35.237,True
+"Boundary Bay, British Columbia",2022-01-01,6409.0,11724.0,-18.757,low,-45.334,True
+"Kitchener/Waterloo, Ontario",2022-01-01,10536.0,7075.0,5.855,high,48.915,True
+"Lethbridge, Alberta",2022-01-01,1260.0,1915.0,-5.308,low,-34.197,True
+"Moosonee, Ontario",2022-01-01,651.0,1048.0,-7.417,low,-37.855,True
+"Rankin Inlet, Nunavut",2022-01-01,559.0,831.0,-8.361,low,-32.719,True
+"Resolute Bay, Nunavut",2022-01-01,0.0,2.0,-123.012,low,-100.0,True
+"Vancouver Harbour, British Columbia",2022-01-01,1314.0,1969.0,-6.937,low,-33.26,True
+"Chicoutimi/St-Honoré, Quebec",2021-12-01,1314.0,2908.0,-6.504,low,-54.821,True
+"High Level, Alberta",2021-12-01,541.0,316.0,6.94,high,71.253,True
+"Prince George, British Columbia",2021-12-01,2933.0,2131.0,6.176,high,37.655,True
+"Quesnel, British Columbia",2021-12-01,403.0,140.0,7.043,high,187.747,True
+"Resolute Bay, Nunavut",2021-12-01,0.0,4.0,-180.457,low,-100.0,True
+"Yorkton Municipal, Saskatchewan",2021-12-01,297.0,779.0,-9.677,low,-61.891,True
+"Fort Smith, Northwest Territories",2021-11-01,1.0,313.0,-92.005,low,-99.681,True
+"Hall Beach, Nunavut",2021-11-01,0.0,0.0,-15.194,low,-33.749,True
+"Langley, British Columbia",2021-11-01,2401.0,3792.0,-6.43,low,-36.684,True
+"Pitt Meadows, British Columbia",2021-11-01,6510.0,9550.0,-6.009,low,-31.835,True
+"Resolute Bay, Nunavut",2021-11-01,0.0,11.0,-275.237,low,-100.0,True
+"Rimouski, Quebec",2021-11-01,289.0,112.0,5.676,high,156.929,True
+"Resolute Bay, Nunavut",2021-10-01,92.0,8.0,249.598,high,995.443,True
+"Hall Beach, Nunavut",2021-09-01,0.0,1.0,-39.91,low,-100.0,True
+"Resolute Bay, Nunavut",2021-09-01,161.0,20.0,222.013,high,701.436,True
+"Îles-de-la-Madeleine, Quebec",2021-09-01,622.0,436.0,6.779,high,42.588,True
+"Cranbrook, British Columbia",2021-08-01,1053.0,1664.0,-5.42,low,-36.719,True
+"Hall Beach, Nunavut",2021-08-01,0.0,1.0,-45.446,low,-100.0,True
+"High Level, Alberta",2021-08-01,930.0,1400.0,-5.288,low,-33.563,True
+"Kamloops, British Columbia",2021-08-01,4698.0,3442.0,6.153,high,36.476,True
+"Kenora, Ontario",2021-08-01,1954.0,903.0,16.635,high,116.486,True
+"Moncton/Greater Moncton International, New Brunswick",2021-08-01,4673.0,7045.0,-7.241,low,-33.67,True
+"Quesnel, British Columbia",2021-08-01,773.0,366.0,5.01,high,111.376,True
+"Red Lake, Ontario",2021-08-01,3229.0,2204.0,6.422,high,46.483,True
+"Resolute Bay, Nunavut",2021-08-01,501.0,30.0,304.302,high,1586.601,True
+"Buffalo Narrows, Saskatchewan",2021-07-01,578.0,286.0,7.64,high,101.83,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2021-07-01,2658.0,3882.0,-14.011,low,-31.527,True
+"Hall Beach, Nunavut",2021-07-01,0.0,3.0,-72.874,low,-100.0,True
+"Kenora, Ontario",2021-07-01,2319.0,1009.0,17.92,high,129.739,True
+"La Ronge, Saskatchewan",2021-07-01,2432.0,1473.0,7.852,high,65.069,True
+"Moncton/Greater Moncton International, New Brunswick",2021-07-01,4199.0,8800.0,-13.122,low,-52.287,True
+"Prince Albert, Saskatchewan",2021-07-01,1411.0,1079.0,5.244,high,30.729,True
+"Quesnel, British Columbia",2021-07-01,898.0,331.0,6.662,high,170.981,True
+"Red Lake, Ontario",2021-07-01,2912.0,2025.0,6.102,high,43.767,True
+"Resolute Bay, Nunavut",2021-07-01,351.0,61.0,189.576,high,478.115,True
+"Stony Rapids, Saskatchewan",2021-07-01,1346.0,641.0,10.039,high,109.872,True
+"The Pas, Manitoba",2021-07-01,461.0,282.0,5.159,high,63.634,True
+"Williams Lake, British Columbia",2021-07-01,1693.0,669.0,7.54,high,153.22,True
+"Baie-Comeau, Quebec",2021-06-01,1647.0,1010.0,6.603,high,63.088,True
+"Fort Smith, Northwest Territories",2021-06-01,682.0,456.0,7.231,high,49.413,True
+"Gaspé, Quebec",2021-06-01,791.0,534.0,10.145,high,48.043,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2021-06-01,1918.0,3297.0,-20.071,low,-41.831,True
+"Hall Beach, Nunavut",2021-06-01,133.0,5.0,161.831,high,2427.939,True
+"Kenora, Ontario",2021-06-01,1491.0,1084.0,6.844,high,37.566,True
+"Mont-Joli, Quebec",2021-06-01,1399.0,739.0,9.533,high,89.239,True
+"Norman Wells, Northwest Territories",2021-06-01,1506.0,874.0,6.628,high,72.236,True
+"Resolute Bay, Nunavut",2021-06-01,207.0,127.0,52.654,high,62.794,True
+"Stony Rapids, Saskatchewan",2021-06-01,976.0,544.0,7.909,high,79.294,True
+"Sydney, Nova Scotia",2021-06-01,171.0,305.0,-5.162,low,-44.019,True
+"Windsor, Ontario",2021-06-01,1957.0,3238.0,-6.42,low,-39.562,True
+"Churchill, Manitoba",2021-05-01,214.0,315.0,-10.359,low,-32.04,True
+"Hall Beach, Nunavut",2021-05-01,91.0,7.0,132.256,high,1293.866,True
+"Kenora, Ontario",2021-05-01,1485.0,978.0,8.978,high,51.861,True
+"Moosonee, Ontario",2021-05-01,1771.0,3257.0,-9.535,low,-45.631,True
+"Stony Rapids, Saskatchewan",2021-05-01,363.0,534.0,-5.197,low,-32.076,True
+"Windsor, Ontario",2021-05-01,733.0,3390.0,-19.572,low,-78.379,True
+"Hall Beach, Nunavut",2021-04-01,112.0,7.0,136.868,high,1398.679,True
+"Langley, British Columbia",2021-04-01,7853.0,5315.0,5.725,high,47.749,True
+"Montréal/Mirabel International, Quebec",2021-04-01,6479.0,3242.0,10.934,high,99.82,True
+"Penticton, British Columbia",2021-04-01,1961.0,3082.0,-5.459,low,-36.375,True
+"Pitt Meadows, British Columbia",2021-04-01,12883.0,9006.0,5.711,high,43.044,True
+"Resolute Bay, Nunavut",2021-04-01,234.0,161.0,40.144,high,44.973,True
+"Winnipeg/St. Andrews, Manitoba",2021-04-01,10900.0,7587.0,7.985,high,43.676,True
+"Chibougamau/Chapais, Quebec",2021-03-01,678.0,488.0,5.227,high,38.981,True
+"Fort Smith, Northwest Territories",2021-03-01,442.0,308.0,6.478,high,43.384,True
+"Hall Beach, Nunavut",2021-03-01,155.0,12.0,132.699,high,1229.418,True
+"Kelowna, British Columbia",2021-03-01,8759.0,6437.0,5.278,high,36.075,True
+"Langley, British Columbia",2021-03-01,7699.0,4933.0,6.512,high,56.073,True
+"Montréal/Pierre Elliott Trudeau International, Quebec",2021-03-01,4729.0,7263.0,-11.176,low,-34.89,True
+"Muskoka, Ontario",2021-03-01,946.0,656.0,5.772,high,44.212,True
+"Pitt Meadows, British Columbia",2021-03-01,12559.0,8693.0,5.867,high,44.465,True
+"Resolute Bay, Nunavut",2021-03-01,312.0,229.0,33.483,high,36.272,True
+"St-Jean, Quebec",2021-03-01,2118.0,1420.0,5.328,high,49.161,True
+"Sudbury, Ontario",2021-03-01,2741.0,2076.0,5.307,high,32.037,True
+"Toronto/Lester B. Pearson International, Ontario",2021-03-01,6994.0,18357.0,-24.388,low,-61.9,True
+"Vancouver International, British Columbia",2021-03-01,8945.0,15641.0,-16.0,low,-42.811,True
+"Îles-de-la-Madeleine, Quebec",2021-03-01,254.0,447.0,-10.748,low,-43.189,True
+"Fort St. John, British Columbia",2021-02-01,1007.0,1525.0,-5.551,low,-33.969,True
+"Gander International, Newfoundland and Labrador",2021-02-01,946.0,1809.0,-5.71,low,-47.7,True
+"Hall Beach, Nunavut",2021-02-01,83.0,18.0,78.945,high,364.321,True
+"Muskoka, Ontario",2021-02-01,508.0,359.0,5.481,high,41.601,True
+"Prince George, British Columbia",2021-02-01,1769.0,2798.0,-8.829,low,-36.773,True
+"Saint John, New Brunswick",2021-02-01,551.0,855.0,-6.364,low,-35.558,True
+"St. Catharines, Ontario",2021-02-01,577.0,1422.0,-5.89,low,-59.437,True
+"Toronto/Lester B. Pearson International, Ontario",2021-02-01,6434.0,12706.0,-17.213,low,-49.361,True
+"Vancouver International, British Columbia",2021-02-01,7851.0,11249.0,-10.3,low,-30.206,True
+"Whitehorse/Erik Nielsen International, Yukon",2021-02-01,1559.0,2429.0,-13.001,low,-35.823,True
+"Windsor, Ontario",2021-02-01,1100.0,1842.0,-6.574,low,-40.297,True
+"Abbotsford, British Columbia",2021-01-01,13109.0,9398.0,7.257,high,39.483,True
+"Dawson Creek, British Columbia",2021-01-01,704.0,230.0,11.22,high,206.389,True
+"Hall Beach, Nunavut",2021-01-01,87.0,21.0,74.331,high,322.717,True
+"Langley, British Columbia",2021-01-01,5576.0,2626.0,10.927,high,112.336,True
+"London, Ontario",2021-01-01,2289.0,5375.0,-11.369,low,-57.416,True
+"Muskoka, Ontario",2021-01-01,577.0,314.0,9.524,high,83.495,True
+"Pitt Meadows, British Columbia",2021-01-01,7841.0,4473.0,8.924,high,75.286,True
+"Toronto/Lester B. Pearson International, Ontario",2021-01-01,9382.0,14304.0,-10.689,low,-34.409,True
+"Windsor, Ontario",2021-01-01,761.0,2314.0,-14.203,low,-67.112,True
+"Boundary Bay, British Columbia",2020-12-01,11458.0,7960.0,11.317,high,43.946,True
+"Dawson Creek, British Columbia",2020-12-01,388.0,229.0,5.245,high,69.793,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2020-12-01,2074.0,3511.0,-19.502,low,-40.931,True
+"Hall Beach, Nunavut",2020-12-01,100.0,40.0,47.533,high,149.029,True
+"Kamloops, British Columbia",2020-12-01,1615.0,2414.0,-7.96,low,-33.097,True
+"Lloydminster, Alberta",2020-12-01,1227.0,588.0,5.911,high,108.705,True
+"Moncton/Greater Moncton International, New Brunswick",2020-12-01,4456.0,6873.0,-7.649,low,-35.17,True
+"Muskoka, Ontario",2020-12-01,543.0,260.0,11.566,high,109.211,True
+"Pitt Meadows, British Columbia",2020-12-01,5962.0,3974.0,6.464,high,50.031,True
+"Saint John, New Brunswick",2020-12-01,460.0,1074.0,-12.381,low,-57.167,True
+"The Pas, Manitoba",2020-12-01,95.0,160.0,-5.641,low,-40.464,True
+"Toronto/Billy Bishop Toronto City, Ontario",2020-12-01,3751.0,5781.0,-6.126,low,-35.114,True
+"Toronto/Lester B. Pearson International, Ontario",2020-12-01,10932.0,22031.0,-17.726,low,-50.378,True
+"Vancouver International, British Columbia",2020-12-01,10688.0,17246.0,-13.701,low,-38.026,True
+"Churchill, Manitoba",2020-11-01,242.0,520.0,-20.571,low,-53.458,True
+"Cranbrook, British Columbia",2020-11-01,968.0,1573.0,-5.761,low,-38.461,True
+"Dawson Creek, British Columbia",2020-11-01,622.0,293.0,7.511,high,112.295,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2020-11-01,2366.0,3428.0,-13.715,low,-30.98,True
+"Kamloops, British Columbia",2020-11-01,1754.0,2816.0,-9.374,low,-37.707,True
+"Kitchener/Waterloo, Ontario",2020-11-01,13619.0,9472.0,5.348,high,43.778,True
+"Resolute Bay, Nunavut",2020-11-01,109.0,206.0,-69.159,low,-47.172,True
+"Saint John, New Brunswick",2020-11-01,608.0,1075.0,-8.283,low,-43.424,True
+"Toronto/Lester B. Pearson International, Ontario",2020-11-01,9470.0,20830.0,-19.933,low,-54.538,True
+"Vancouver International, British Columbia",2020-11-01,9979.0,16312.0,-14.072,low,-38.825,True
+"Îles-de-la-Madeleine, Quebec",2020-11-01,383.0,280.0,5.951,high,36.569,True
+"Churchill, Manitoba",2020-10-01,263.0,509.0,-17.757,low,-48.331,True
+"Dawson Creek, British Columbia",2020-10-01,900.0,407.0,7.918,high,120.897,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2020-10-01,2810.0,4381.0,-16.442,low,-35.86,True
+"Hall Beach, Nunavut",2020-10-01,0.0,70.0,-224.617,low,-100.0,True
+"Ottawa/Macdonald-Cartier International, Ontario",2020-10-01,4471.0,6541.0,-12.496,low,-31.651,True
+"Port Hardy, British Columbia",2020-10-01,407.0,599.0,-5.516,low,-32.016,True
+"Saint John, New Brunswick",2020-10-01,825.0,1335.0,-6.984,low,-38.2,True
+"Toronto/Lester B. Pearson International, Ontario",2020-10-01,9868.0,22222.0,-20.526,low,-55.593,True
+"Vancouver International, British Columbia",2020-10-01,11251.0,17677.0,-12.939,low,-36.353,True
+"Churchill, Manitoba",2020-09-01,216.0,415.0,-17.539,low,-47.933,True
+"Comox, British Columbia",2020-09-01,589.0,912.0,-7.008,low,-35.389,True
+"Dawson Creek, British Columbia",2020-09-01,1279.0,440.0,10.697,high,190.571,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2020-09-01,2517.0,4606.0,-22.394,low,-45.351,True
+"High Level, Alberta",2020-09-01,541.0,923.0,-6.899,low,-41.369,True
+"Port Hardy, British Columbia",2020-09-01,531.0,812.0,-6.095,low,-34.632,True
+"Saint John, New Brunswick",2020-09-01,886.0,1333.0,-5.907,low,-33.512,True
+"Toronto/Lester B. Pearson International, Ontario",2020-09-01,9464.0,22005.0,-21.333,low,-56.992,True
+"Vancouver International, British Columbia",2020-09-01,11403.0,18337.0,-13.603,low,-37.814,True
+"Victoria Harbour, British Columbia",2020-09-01,1044.0,1715.0,-9.559,low,-39.133,True
+"Churchill, Manitoba",2020-08-01,220.0,478.0,-20.892,low,-54.018,True
+"Comox, British Columbia",2020-08-01,642.0,1140.0,-9.239,low,-43.678,True
+"Dawson Creek, British Columbia",2020-08-01,1722.0,421.0,14.163,high,309.056,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2020-08-01,2888.0,4724.0,-18.226,low,-38.866,True
+"High Level, Alberta",2020-08-01,587.0,1640.0,-13.276,low,-64.198,True
+"Norman Wells, Northwest Territories",2020-08-01,488.0,915.0,-7.491,low,-46.663,True
+"Ottawa/Gatineau, Quebec",2020-08-01,5281.0,3629.0,6.082,high,45.513,True
+"Ottawa/Macdonald-Cartier International, Ontario",2020-08-01,4082.0,6218.0,-13.819,low,-34.353,True
+"Port Hardy, British Columbia",2020-08-01,573.0,1040.0,-8.608,low,-44.917,True
+"Sandspit, British Columbia",2020-08-01,76.0,449.0,-10.458,low,-83.078,True
+"Sault Ste. Marie, Ontario",2020-08-01,2703.0,5390.0,-5.946,low,-49.848,True
+"Sept-Îles, Quebec",2020-08-01,2767.0,2043.0,8.169,high,35.452,True
+"The Pas, Manitoba",2020-08-01,74.0,299.0,-15.022,low,-75.284,True
+"Toronto/Lester B. Pearson International, Ontario",2020-08-01,10401.0,22549.0,-19.568,low,-53.875,True
+"Vancouver International, British Columbia",2020-08-01,13076.0,20373.0,-12.698,low,-35.817,True
+"Victoria Harbour, British Columbia",2020-08-01,1374.0,2024.0,-7.466,low,-32.113,True
+"Buffalo Narrows, Saskatchewan",2020-07-01,137.0,268.0,-7.283,low,-48.806,True
+"Churchill, Manitoba",2020-07-01,237.0,416.0,-15.139,low,-43.075,True
+"Comox, British Columbia",2020-07-01,630.0,1075.0,-8.596,low,-41.404,True
+"Dawson Creek, British Columbia",2020-07-01,914.0,445.0,7.177,high,105.279,True
+"Fort McMurray, Alberta",2020-07-01,3012.0,4386.0,-8.227,low,-31.325,True
+"Gaspé, Quebec",2020-07-01,116.0,441.0,-34.842,low,-73.705,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2020-07-01,2688.0,4341.0,-17.754,low,-38.085,True
+"Inuvik/Mike Zubko, Northwest Territories",2020-07-01,738.0,1083.0,-6.412,low,-31.882,True
+"Kamloops, British Columbia",2020-07-01,2672.0,4034.0,-8.16,low,-33.763,True
+"Kingston, Ontario",2020-07-01,1192.0,2217.0,-7.204,low,-46.227,True
+"Kitchener/Waterloo, Ontario",2020-07-01,10011.0,14436.0,-5.179,low,-30.651,True
+"Kuujjuaq, Quebec",2020-07-01,1098.0,1762.0,-9.589,low,-37.683,True
+"London, Ontario",2020-07-01,5619.0,10287.0,-8.023,low,-45.376,True
+"Lourdes-de-Blanc-Sablon, Quebec",2020-07-01,273.0,458.0,-8.043,low,-40.395,True
+"Moncton/Greater Moncton International, New Brunswick",2020-07-01,7443.0,10684.0,-6.366,low,-30.335,True
+"Moosonee, Ontario",2020-07-01,707.0,1097.0,-6.84,low,-35.538,True
+"Norman Wells, Northwest Territories",2020-07-01,507.0,1161.0,-9.9,low,-56.327,True
+"Ottawa/Macdonald-Cartier International, Ontario",2020-07-01,3823.0,6937.0,-19.561,low,-44.887,True
+"Port Hardy, British Columbia",2020-07-01,451.0,1020.0,-11.832,low,-55.789,True
+"Resolute Bay, Nunavut",2020-07-01,134.0,223.0,-55.098,low,-39.813,True
+"Sandspit, British Columbia",2020-07-01,117.0,393.0,-7.124,low,-70.247,True
+"Sault Ste. Marie, Ontario",2020-07-01,1245.0,5386.0,-12.639,low,-76.886,True
+"Sioux Lookout, Ontario",2020-07-01,1699.0,2647.0,-15.113,low,-35.81,True
+"Stony Rapids, Saskatchewan",2020-07-01,391.0,615.0,-6.097,low,-36.452,True
+"Thunder Bay, Ontario",2020-07-01,3847.0,7322.0,-10.414,low,-47.457,True
+"Toronto/Lester B. Pearson International, Ontario",2020-07-01,9854.0,22471.0,-20.842,low,-56.147,True
+"Vancouver International, British Columbia",2020-07-01,12102.0,19469.0,-13.614,low,-37.839,True
+"Victoria Harbour, British Columbia",2020-07-01,1227.0,2050.0,-9.882,low,-40.147,True
+"Windsor, Ontario",2020-07-01,2485.0,3904.0,-5.757,low,-36.347,True
+"Yellowknife, Northwest Territories",2020-07-01,2968.0,4622.0,-15.747,low,-35.782,True
+"Charlottetown, Prince Edward Island",2020-06-01,528.0,1159.0,-9.983,low,-54.449,True
+"Comox, British Columbia",2020-06-01,543.0,1088.0,-11.203,low,-50.098,True
+"Edmonton International, Alberta",2020-06-01,4396.0,6558.0,-15.144,low,-32.971,True
+"Fort Nelson, British Columbia",2020-06-01,500.0,785.0,-7.677,low,-36.269,True
+"Gander International, Newfoundland and Labrador",2020-06-01,2233.0,4075.0,-5.304,low,-45.199,True
+"Gaspé, Quebec",2020-06-01,175.0,499.0,-27.404,low,-64.957,True
+"Grande Prairie, Alberta",2020-06-01,2158.0,3418.0,-11.227,low,-36.865,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2020-06-01,1966.0,3836.0,-24.78,low,-48.751,True
+"Hall Beach, Nunavut",2020-06-01,103.0,174.0,-27.244,low,-40.728,True
+"Hamilton, Ontario",2020-06-01,1969.0,2866.0,-16.604,low,-31.288,True
+"Kenora, Ontario",2020-06-01,599.0,1141.0,-13.95,low,-47.498,True
+"Kingston, Ontario",2020-06-01,1078.0,1917.0,-6.676,low,-43.755,True
+"Kitchener/Waterloo, Ontario",2020-06-01,4823.0,14570.0,-15.857,low,-66.898,True
+"Kuujjuaq, Quebec",2020-06-01,889.0,1413.0,-9.384,low,-37.067,True
+"La Ronge, Saskatchewan",2020-06-01,996.0,1450.0,-5.781,low,-31.302,True
+"London, Ontario",2020-06-01,2435.0,8242.0,-16.286,low,-70.457,True
+"Lourdes-de-Blanc-Sablon, Quebec",2020-06-01,0.0,372.0,-92.726,low,-100.0,True
+"Mont-Joli, Quebec",2020-06-01,410.0,774.0,-9.353,low,-47.033,True
+"Oshawa, Ontario",2020-06-01,4148.0,9734.0,-8.112,low,-57.386,True
+"Ottawa/Macdonald-Cartier International, Ontario",2020-06-01,3012.0,5959.0,-22.399,low,-49.454,True
+"Penticton, British Columbia",2020-06-01,1670.0,3010.0,-7.113,low,-44.511,True
+"Port Hardy, British Columbia",2020-06-01,343.0,791.0,-12.115,low,-56.651,True
+"Resolute Bay, Nunavut",2020-06-01,89.0,193.0,-83.626,low,-53.82,True
+"Sandspit, British Columbia",2020-06-01,117.0,313.0,-5.774,low,-62.663,True
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",2020-06-01,4043.0,6425.0,-8.606,low,-37.07,True
+"Sault Ste. Marie, Ontario",2020-06-01,954.0,6059.0,-15.956,low,-84.254,True
+"Sioux Lookout, Ontario",2020-06-01,1466.0,2515.0,-18.423,low,-41.701,True
+"St. Anthony, Newfoundland and Labrador",2020-06-01,151.0,246.0,-9.785,low,-38.56,True
+"St. Catharines, Ontario",2020-06-01,957.0,3645.0,-8.696,low,-73.745,True
+"Stony Rapids, Saskatchewan",2020-06-01,375.0,562.0,-5.437,low,-33.271,True
+"Sudbury, Ontario",2020-06-01,1897.0,3145.0,-9.687,low,-39.687,True
+"Terrace, British Columbia",2020-06-01,920.0,1424.0,-6.306,low,-35.378,True
+"Thunder Bay, Ontario",2020-06-01,3340.0,7233.0,-12.525,low,-53.821,True
+"Timmins, Ontario",2020-06-01,1090.0,1628.0,-9.833,low,-33.058,True
+"Tofino, British Columbia",2020-06-01,315.0,864.0,-10.046,low,-63.56,True
+"Toronto/Billy Bishop Toronto City, Ontario",2020-06-01,2966.0,8394.0,-14.899,low,-64.663,True
+"Vancouver Harbour, British Columbia",2020-06-01,2125.0,3887.0,-10.328,low,-45.324,True
+"Victoria Harbour, British Columbia",2020-06-01,925.0,2059.0,-15.381,low,-55.066,True
+"Wabush, Newfoundland and Labrador",2020-06-01,431.0,763.0,-12.294,low,-43.508,True
+"Windsor, Ontario",2020-06-01,1222.0,3078.0,-11.797,low,-60.299,True
+"Yellowknife, Northwest Territories",2020-06-01,2862.0,4136.0,-13.083,low,-30.799,True
+"Yorkton Municipal, Saskatchewan",2020-06-01,1540.0,798.0,6.366,high,92.866,True
+"Îles-de-la-Madeleine, Quebec",2020-06-01,235.0,410.0,-10.586,low,-42.711,True
+"Abbotsford, British Columbia",2020-05-01,8229.0,13028.0,-9.867,low,-36.838,True
+"Baie-Comeau, Quebec",2020-05-01,438.0,725.0,-6.619,low,-39.576,True
+"Boundary Bay, British Columbia",2020-05-01,13884.0,21943.0,-14.217,low,-36.728,True
+"Buffalo Narrows, Saskatchewan",2020-05-01,109.0,252.0,-9.108,low,-56.758,True
+"Calgary/Springbank, Alberta",2020-05-01,4053.0,12360.0,-22.124,low,-67.208,True
+"Campbell River, British Columbia",2020-05-01,1111.0,3237.0,-7.987,low,-65.679,True
+"Charlottetown, Prince Edward Island",2020-05-01,381.0,990.0,-12.123,low,-61.534,True
+"Chicoutimi/St-Honoré, Quebec",2020-05-01,6138.0,12480.0,-5.816,low,-50.817,True
+"Churchill, Manitoba",2020-05-01,195.0,337.0,-14.656,low,-42.068,True
+"Comox, British Columbia",2020-05-01,445.0,1203.0,-16.069,low,-63.024,True
+"Dauphin, Manitoba",2020-05-01,194.0,424.0,-5.202,low,-54.219,True
+"Dawson Creek, British Columbia",2020-05-01,287.0,533.0,-6.363,low,-46.133,True
+"Deer Lake, Newfoundland and Labrador",2020-05-01,497.0,831.0,-12.204,low,-40.222,True
+"Edmonton/Villeneuve, Alberta",2020-05-01,3602.0,6541.0,-7.184,low,-44.93,True
+"Fort McMurray, Alberta",2020-05-01,2266.0,3856.0,-11.604,low,-41.229,True
+"Fort Smith, Northwest Territories",2020-05-01,230.0,467.0,-12.893,low,-50.742,True
+"Gander International, Newfoundland and Labrador",2020-05-01,912.0,3655.0,-12.171,low,-75.046,True
+"Gaspé, Quebec",2020-05-01,113.0,284.0,-24.052,low,-60.225,True
+"Goose Bay, Newfoundland and Labrador",2020-05-01,1330.0,2343.0,-17.596,low,-43.236,True
+"Grande Prairie, Alberta",2020-05-01,2517.0,4101.0,-11.933,low,-38.624,True
+"Hall Beach, Nunavut",2020-05-01,65.0,133.0,-37.214,low,-51.12,True
+"Hamilton, Ontario",2020-05-01,1334.0,2680.0,-30.937,low,-50.223,True
+"Hay River, Northwest Territories",2020-05-01,275.0,463.0,-7.496,low,-40.626,True
+"High Level, Alberta",2020-05-01,2017.0,898.0,10.455,high,124.567,True
+"Inuvik/Mike Zubko, Northwest Territories",2020-05-01,580.0,872.0,-6.809,low,-33.47,True
+"Kelowna, British Columbia",2020-05-01,3976.0,7195.0,-9.921,low,-44.74,True
+"Kingston, Ontario",2020-05-01,753.0,1868.0,-10.583,low,-59.694,True
+"Kitchener/Waterloo, Ontario",2020-05-01,1814.0,13540.0,-28.914,low,-86.603,True
+"Kuujjuaq, Quebec",2020-05-01,758.0,1259.0,-10.291,low,-39.781,True
+"Langley, British Columbia",2020-05-01,4116.0,8177.0,-9.722,low,-49.664,True
+"Lethbridge, Alberta",2020-05-01,594.0,1701.0,-13.288,low,-65.086,True
+"Lloydminster, Alberta",2020-05-01,536.0,1020.0,-5.24,low,-47.449,True
+"London, Ontario",2020-05-01,1622.0,7804.0,-21.013,low,-79.217,True
+"Lourdes-de-Blanc-Sablon, Quebec",2020-05-01,140.0,406.0,-16.563,low,-65.508,True
+"Medicine Hat, Alberta",2020-05-01,643.0,1833.0,-13.83,low,-64.916,True
+"Mont-Joli, Quebec",2020-05-01,258.0,638.0,-13.353,low,-59.586,True
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",2020-05-01,6058.0,13460.0,-10.33,low,-54.991,True
+"Montréal/Mirabel International, Quebec",2020-05-01,2859.0,7858.0,-16.05,low,-63.616,True
+"Montréal/Pierre Elliott Trudeau International, Quebec",2020-05-01,3146.0,5350.0,-13.813,low,-41.193,True
+"Muskoka, Ontario",2020-05-01,737.0,1063.0,-5.673,low,-30.693,True
+"Natashquan, Quebec",2020-05-01,138.0,292.0,-7.215,low,-52.735,True
+"North Bay, Ontario",2020-05-01,795.0,2217.0,-9.848,low,-64.139,True
+"Oshawa, Ontario",2020-05-01,2300.0,8904.0,-12.854,low,-74.17,True
+"Ottawa/Gatineau, Quebec",2020-05-01,2096.0,3920.0,-9.964,low,-46.534,True
+"Ottawa/Macdonald-Cartier International, Ontario",2020-05-01,1733.0,6251.0,-42.108,low,-72.275,True
+"Penticton, British Columbia",2020-05-01,1637.0,3221.0,-8.176,low,-49.182,True
+"Pitt Meadows, British Columbia",2020-05-01,5946.0,12297.0,-11.439,low,-51.649,True
+"Port Hardy, British Columbia",2020-05-01,300.0,805.0,-14.327,low,-62.726,True
+"Prince George, British Columbia",2020-05-01,2467.0,5001.0,-13.619,low,-50.674,True
+"Québec/Jean Lesage International, Quebec",2020-05-01,8369.0,15267.0,-8.762,low,-45.181,True
+"Red Deer Regional, Alberta",2020-05-01,1199.0,3136.0,-10.347,low,-61.766,True
+"Resolute Bay, Nunavut",2020-05-01,81.0,187.0,-90.573,low,-56.714,True
+"Rouyn-Noranda, Quebec",2020-05-01,1012.0,1663.0,-5.962,low,-39.129,True
+"Saint John, New Brunswick",2020-05-01,746.0,1299.0,-8.062,low,-42.56,True
+"Sandspit, British Columbia",2020-05-01,50.0,172.0,-7.214,low,-70.929,True
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",2020-05-01,2637.0,6680.0,-17.265,low,-60.527,True
+"Sault Ste. Marie, Ontario",2020-05-01,875.0,7286.0,-18.297,low,-87.991,True
+"Sioux Lookout, Ontario",2020-05-01,1353.0,2082.0,-14.694,low,-35.028,True
+"St-Jean, Quebec",2020-05-01,1869.0,4066.0,-10.218,low,-54.035,True
+"St. Anthony, Newfoundland and Labrador",2020-05-01,136.0,247.0,-11.957,low,-44.916,True
+"St. John's International, Newfoundland and Labrador",2020-05-01,1756.0,2825.0,-13.418,low,-37.832,True
+"Stony Rapids, Saskatchewan",2020-05-01,281.0,572.0,-9.577,low,-50.91,True
+"Sudbury, Ontario",2020-05-01,1835.0,3213.0,-10.731,low,-42.89,True
+"Terrace, British Columbia",2020-05-01,704.0,1330.0,-9.134,low,-47.058,True
+"Thunder Bay, Ontario",2020-05-01,3217.0,7144.0,-12.937,low,-54.972,True
+"Timmins, Ontario",2020-05-01,866.0,1521.0,-13.803,low,-43.048,True
+"Toronto/Billy Bishop Toronto City, Ontario",2020-05-01,1019.0,8264.0,-30.092,low,-87.67,True
+"Toronto/Lester B. Pearson International, Ontario",2020-05-01,5545.0,9427.0,-13.437,low,-41.182,True
+"Val-d'Or, Quebec",2020-05-01,1027.0,1841.0,-8.466,low,-44.208,True
+"Vancouver Harbour, British Columbia",2020-05-01,1118.0,2325.0,-12.505,low,-51.906,True
+"Victoria Harbour, British Columbia",2020-05-01,701.0,1265.0,-11.353,low,-44.579,True
+"Victoria International, British Columbia",2020-05-01,4838.0,8842.0,-14.948,low,-45.284,True
+"Wabush, Newfoundland and Labrador",2020-05-01,268.0,567.0,-16.078,low,-52.701,True
+"Windsor, Ontario",2020-05-01,685.0,3400.0,-20.474,low,-79.852,True
+"Winnipeg/James Armstrong Richardson International, Manitoba",2020-05-01,4949.0,7982.0,-24.176,low,-37.996,True
+"Winnipeg/St. Andrews, Manitoba",2020-05-01,6542.0,10387.0,-10.154,low,-37.016,True
+"Yellowknife, Northwest Territories",2020-05-01,1884.0,4671.0,-32.318,low,-59.667,True
+"Îles-de-la-Madeleine, Quebec",2020-05-01,172.0,317.0,-11.605,low,-45.733,True
+"Abbotsford, British Columbia",2020-04-01,3688.0,15385.0,-30.807,low,-76.028,True
+"Baie-Comeau, Quebec",2020-04-01,175.0,425.0,-11.69,low,-58.791,True
+"Boundary Bay, British Columbia",2020-04-01,4558.0,16548.0,-40.048,low,-72.456,True
+"Brandon Municipal, Manitoba",2020-04-01,489.0,1234.0,-7.317,low,-60.369,True
+"Calgary International, Alberta",2020-04-01,5668.0,8153.0,-10.068,low,-30.483,True
+"Calgary/Springbank, Alberta",2020-04-01,3738.0,13062.0,-24.839,low,-71.384,True
+"Campbell River, British Columbia",2020-04-01,896.0,2090.0,-6.324,low,-57.121,True
+"Charlottetown, Prince Edward Island",2020-04-01,336.0,788.0,-10.817,low,-57.372,True
+"Chibougamau/Chapais, Quebec",2020-04-01,178.0,578.0,-18.55,low,-69.202,True
+"Chicoutimi/St-Honoré, Quebec",2020-04-01,851.0,9965.0,-20.053,low,-91.46,True
+"Churchill, Manitoba",2020-04-01,167.0,284.0,-14.287,low,-41.29,True
+"Comox, British Columbia",2020-04-01,145.0,703.0,-25.491,low,-79.371,True
+"Dawson Creek, British Columbia",2020-04-01,168.0,406.0,-9.025,low,-58.645,True
+"Deer Lake, Newfoundland and Labrador",2020-04-01,484.0,886.0,-14.347,low,-45.36,True
+"Edmonton International, Alberta",2020-04-01,3427.0,4937.0,-13.82,low,-30.583,True
+"Edmonton/Villeneuve, Alberta",2020-04-01,2729.0,7091.0,-11.425,low,-61.514,True
+"Fort Nelson, British Columbia",2020-04-01,247.0,418.0,-8.957,low,-40.941,True
+"Fort Smith, Northwest Territories",2020-04-01,103.0,286.0,-18.524,low,-64.003,True
+"Fort St. John, British Columbia",2020-04-01,1081.0,1828.0,-7.04,low,-40.869,True
+"Fredericton International, New Brunswick",2020-04-01,1134.0,7052.0,-17.865,low,-83.919,True
+"Gander International, Newfoundland and Labrador",2020-04-01,826.0,2423.0,-9.447,low,-65.914,True
+"Gaspé, Quebec",2020-04-01,71.0,219.0,-29.332,low,-67.635,True
+"Goose Bay, Newfoundland and Labrador",2020-04-01,1253.0,1822.0,-11.589,low,-31.215,True
+"Grande Prairie, Alberta",2020-04-01,2107.0,3347.0,-11.301,low,-37.052,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2020-04-01,1510.0,3271.0,-28.663,low,-53.838,True
+"Hall Beach, Nunavut",2020-04-01,68.0,110.0,-24.807,low,-38.027,True
+"Hamilton, Ontario",2020-04-01,1291.0,2683.0,-32.438,low,-51.874,True
+"Hay River, Northwest Territories",2020-04-01,145.0,363.0,-13.208,low,-60.038,True
+"Inuvik/Mike Zubko, Northwest Territories",2020-04-01,311.0,529.0,-8.9,low,-41.245,True
+"Island Lake, Manitoba",2020-04-01,994.0,1705.0,-7.566,low,-41.7,True
+"Kelowna, British Columbia",2020-04-01,3115.0,8108.0,-16.051,low,-61.581,True
+"Kingston, Ontario",2020-04-01,565.0,1452.0,-10.989,low,-61.075,True
+"Kitchener/Waterloo, Ontario",2020-04-01,1433.0,10670.0,-28.877,low,-86.57,True
+"Kuujjuaq, Quebec",2020-04-01,492.0,1126.0,-16.897,low,-56.324,True
+"Kuujjuarapik, Quebec",2020-04-01,320.0,462.0,-7.849,low,-30.731,True
+"La Grande Rivière, Quebec",2020-04-01,452.0,730.0,-12.989,low,-38.06,True
+"La Ronge, Saskatchewan",2020-04-01,856.0,1490.0,-8.558,low,-42.54,True
+"Langley, British Columbia",2020-04-01,2142.0,5873.0,-14.342,low,-63.526,True
+"Lethbridge, Alberta",2020-04-01,409.0,2822.0,-24.361,low,-85.509,True
+"Lloydminster, Alberta",2020-04-01,368.0,1010.0,-8.196,low,-63.554,True
+"London, Ontario",2020-04-01,1040.0,6720.0,-24.975,low,-84.525,True
+"Medicine Hat, Alberta",2020-04-01,592.0,1881.0,-15.263,low,-68.523,True
+"Moncton/Greater Moncton International, New Brunswick",2020-04-01,947.0,7074.0,-35.802,low,-86.613,True
+"Mont-Joli, Quebec",2020-04-01,198.0,382.0,-9.637,low,-48.104,True
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",2020-04-01,1438.0,10071.0,-25.286,low,-85.721,True
+"Montréal/Mirabel International, Quebec",2020-04-01,1091.0,2937.0,-15.716,low,-62.853,True
+"Montréal/Pierre Elliott Trudeau International, Quebec",2020-04-01,2863.0,6134.0,-19.797,low,-53.327,True
+"Muskoka, Ontario",2020-04-01,476.0,717.0,-6.349,low,-33.646,True
+"Norman Wells, Northwest Territories",2020-04-01,363.0,837.0,-9.976,low,-56.621,True
+"North Bay, Ontario",2020-04-01,775.0,1860.0,-8.403,low,-58.341,True
+"Norway House, Manitoba",2020-04-01,138.0,281.0,-7.5,low,-50.968,True
+"Oshawa, Ontario",2020-04-01,1287.0,6704.0,-15.663,low,-80.802,True
+"Ottawa/Gatineau, Quebec",2020-04-01,921.0,2986.0,-18.774,low,-69.155,True
+"Ottawa/Macdonald-Cartier International, Ontario",2020-04-01,1573.0,5626.0,-41.83,low,-72.041,True
+"Pitt Meadows, British Columbia",2020-04-01,4768.0,8716.0,-9.486,low,-45.293,True
+"Port Hardy, British Columbia",2020-04-01,212.0,528.0,-13.234,low,-59.876,True
+"Prince Albert, Saskatchewan",2020-04-01,481.0,971.0,-13.904,low,-50.47,True
+"Prince George, British Columbia",2020-04-01,2405.0,3701.0,-8.3,low,-35.012,True
+"Québec/Jean Lesage International, Quebec",2020-04-01,2462.0,12616.0,-23.918,low,-80.485,True
+"Red Deer Regional, Alberta",2020-04-01,1598.0,4914.0,-12.094,low,-67.482,True
+"Red Lake, Ontario",2020-04-01,1155.0,1720.0,-6.885,low,-32.856,True
+"Regina International, Saskatchewan",2020-04-01,904.0,3151.0,-17.896,low,-71.308,True
+"Resolute Bay, Nunavut",2020-04-01,91.0,190.0,-79.435,low,-51.993,True
+"Rouyn-Noranda, Quebec",2020-04-01,605.0,1344.0,-9.628,low,-54.985,True
+"Saint John, New Brunswick",2020-04-01,595.0,1209.0,-10.333,low,-50.771,True
+"Sandspit, British Columbia",2020-04-01,26.0,182.0,-11.355,low,-85.751,True
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",2020-04-01,1610.0,6128.0,-24.821,low,-73.729,True
+"Sault Ste. Marie, Ontario",2020-04-01,575.0,5224.0,-19.046,low,-88.993,True
+"Sept-Îles, Quebec",2020-04-01,1129.0,1770.0,-11.901,low,-36.216,True
+"Sioux Lookout, Ontario",2020-04-01,1219.0,2268.0,-21.218,low,-46.254,True
+"Smithers, British Columbia",2020-04-01,540.0,1170.0,-5.484,low,-53.845,True
+"St-Jean, Quebec",2020-04-01,359.0,2821.0,-27.155,low,-87.273,True
+"St. Anthony, Newfoundland and Labrador",2020-04-01,134.0,219.0,-9.897,low,-38.924,True
+"St. Catharines, Ontario",2020-04-01,307.0,664.0,-5.039,low,-53.744,True
+"St. John's International, Newfoundland and Labrador",2020-04-01,1571.0,2270.0,-10.357,low,-30.794,True
+"St. Theresa Point, Manitoba",2020-04-01,878.0,1780.0,-6.92,low,-50.686,True
+"Stony Rapids, Saskatchewan",2020-04-01,220.0,363.0,-6.741,low,-39.46,True
+"Sudbury, Ontario",2020-04-01,1454.0,3140.0,-14.743,low,-53.694,True
+"Sydney, Nova Scotia",2020-04-01,132.0,279.0,-6.639,low,-52.628,True
+"Thompson, Manitoba",2020-04-01,1603.0,2313.0,-9.195,low,-30.711,True
+"Thunder Bay, Ontario",2020-04-01,2352.0,6977.0,-17.67,low,-66.291,True
+"Timmins, Ontario",2020-04-01,793.0,1428.0,-14.43,low,-44.486,True
+"Tofino, British Columbia",2020-04-01,239.0,511.0,-7.551,low,-53.243,True
+"Toronto/Billy Bishop Toronto City, Ontario",2020-04-01,713.0,7039.0,-32.926,low,-89.871,True
+"Toronto/Lester B. Pearson International, Ontario",2020-04-01,5541.0,9722.0,-14.231,low,-43.004,True
+"Val-d'Or, Quebec",2020-04-01,612.0,1316.0,-11.133,low,-53.497,True
+"Vancouver Harbour, British Columbia",2020-04-01,658.0,2966.0,-25.65,low,-77.817,True
+"Vancouver International, British Columbia",2020-04-01,5646.0,8326.0,-11.125,low,-32.19,True
+"Victoria Harbour, British Columbia",2020-04-01,451.0,1538.0,-23.551,low,-70.669,True
+"Victoria International, British Columbia",2020-04-01,3373.0,7420.0,-19.586,low,-54.541,True
+"Wabush, Newfoundland and Labrador",2020-04-01,358.0,658.0,-13.09,low,-45.584,True
+"Whitehorse/Erik Nielsen International, Yukon",2020-04-01,1943.0,3088.0,-13.587,low,-37.088,True
+"Winnipeg/James Armstrong Richardson International, Manitoba",2020-04-01,4138.0,7425.0,-29.568,low,-44.269,True
+"Winnipeg/St. Andrews, Manitoba",2020-04-01,1656.0,7430.0,-32.996,low,-77.712,True
+"Yellowknife, Northwest Territories",2020-04-01,2191.0,3840.0,-19.959,low,-42.944,True
+"Yorkton Municipal, Saskatchewan",2020-04-01,977.0,1653.0,-5.346,low,-40.903,True
+"Îles-de-la-Madeleine, Quebec",2020-04-01,100.0,226.0,-15.43,low,-55.711,True
+"Boundary Bay, British Columbia",2020-03-01,12982.0,20709.0,-14.504,low,-37.311,True
+"Calgary/Springbank, Alberta",2020-03-01,7770.0,15544.0,-13.724,low,-50.013,True
+"Dawson Creek, British Columbia",2020-03-01,204.0,373.0,-6.19,low,-45.236,True
+"Edmonton International, Alberta",2020-03-01,8390.0,6258.0,11.064,high,34.071,True
+"Edmonton/Villeneuve, Alberta",2020-03-01,4020.0,7970.0,-8.224,low,-49.559,True
+"Fort Nelson, British Columbia",2020-03-01,209.0,407.0,-11.323,low,-48.64,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2020-03-01,4632.0,3228.0,13.494,high,43.513,True
+"High Level, Alberta",2020-03-01,287.0,423.0,-5.003,low,-32.135,True
+"Lethbridge, Alberta",2020-03-01,1284.0,3169.0,-11.419,low,-59.483,True
+"Lloydminster, Alberta",2020-03-01,535.0,1252.0,-6.913,low,-57.267,True
+"London, Ontario",2020-03-01,4684.0,7930.0,-6.972,low,-40.937,True
+"Medicine Hat, Alberta",2020-03-01,1413.0,2633.0,-8.213,low,-46.325,True
+"Moncton/Greater Moncton International, New Brunswick",2020-03-01,5152.0,8375.0,-8.585,low,-38.48,True
+"Montréal/Pierre Elliott Trudeau International, Quebec",2020-03-01,14945.0,11356.0,7.051,high,31.608,True
+"Muskoka, Ontario",2020-03-01,426.0,633.0,-6.128,low,-32.707,True
+"Norman Wells, Northwest Territories",2020-03-01,362.0,564.0,-5.254,low,-35.794,True
+"Peace River, Alberta",2020-03-01,262.0,458.0,-6.417,low,-42.804,True
+"Port Hardy, British Columbia",2020-03-01,390.0,561.0,-5.178,low,-30.431,True
+"Québec/Jean Lesage International, Quebec",2020-03-01,7301.0,11951.0,-7.172,low,-38.908,True
+"Resolute Bay, Nunavut",2020-03-01,203.0,319.0,-49.029,low,-36.291,True
+"Stony Rapids, Saskatchewan",2020-03-01,746.0,340.0,10.648,high,119.715,True
+"Îles-de-la-Madeleine, Quebec",2020-03-01,334.0,535.0,-8.968,low,-37.603,True
+"Boundary Bay, British Columbia",2020-02-01,13790.0,10361.0,8.883,high,33.1,True
+"Brandon Municipal, Manitoba",2020-02-01,1507.0,753.0,5.722,high,100.15,True
+"Calgary International, Alberta",2020-02-01,17626.0,9022.0,18.011,high,95.361,True
+"Calgary/Springbank, Alberta",2020-02-01,13098.0,8574.0,8.54,high,52.76,True
+"Castlegar, British Columbia",2020-02-01,545.0,292.0,5.12,high,86.845,True
+"Comox, British Columbia",2020-02-01,1002.0,729.0,5.244,high,37.412,True
+"Cranbrook, British Columbia",2020-02-01,1682.0,972.0,6.877,high,73.131,True
+"Deer Lake, Newfoundland and Labrador",2020-02-01,1022.0,767.0,6.919,high,33.27,True
+"Edmonton International, Alberta",2020-02-01,9784.0,5803.0,19.728,high,68.598,True
+"Flin Flon, Manitoba",2020-02-01,242.0,140.0,5.893,high,72.935,True
+"Fort McMurray, Alberta",2020-02-01,2419.0,1476.0,10.636,high,63.884,True
+"Fort Nelson, British Columbia",2020-02-01,354.0,236.0,6.839,high,49.872,True
+"Fort Smith, Northwest Territories",2020-02-01,445.0,282.0,8.235,high,57.986,True
+"Gaspé, Quebec",2020-02-01,307.0,226.0,7.847,high,35.661,True
+"Goose Bay, Newfoundland and Labrador",2020-02-01,2119.0,1625.0,8.41,high,30.402,True
+"Grande Prairie, Alberta",2020-02-01,2991.0,2074.0,9.379,high,44.188,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2020-02-01,5013.0,2747.0,22.429,high,82.509,True
+"Island Lake, Manitoba",2020-02-01,320.0,879.0,-14.179,low,-63.585,True
+"Kamloops, British Columbia",2020-02-01,3153.0,1850.0,10.549,high,70.418,True
+"La Ronge, Saskatchewan",2020-02-01,1250.0,841.0,6.215,high,48.601,True
+"Moncton/Greater Moncton International, New Brunswick",2020-02-01,9834.0,6777.0,6.735,high,45.11,True
+"Montréal/Pierre Elliott Trudeau International, Quebec",2020-02-01,17148.0,8899.0,16.928,high,92.7,True
+"Moosonee, Ontario",2020-02-01,1172.0,624.0,10.031,high,87.701,True
+"Nanaimo, British Columbia",2020-02-01,2612.0,1618.0,9.52,high,61.44,True
+"Norway House, Manitoba",2020-02-01,256.0,152.0,5.52,high,68.344,True
+"Ottawa/Macdonald-Cartier International, Ontario",2020-02-01,7835.0,4372.0,19.146,high,79.215,True
+"Pitt Meadows, British Columbia",2020-02-01,8958.0,5429.0,7.968,high,65.005,True
+"Prince Albert, Saskatchewan",2020-02-01,929.0,688.0,5.887,high,35.072,True
+"Red Deer Regional, Alberta",2020-02-01,5684.0,2031.0,11.114,high,179.858,True
+"Regina International, Saskatchewan",2020-02-01,5541.0,2270.0,12.936,high,144.12,True
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",2020-02-01,8058.0,5220.0,8.055,high,54.372,True
+"Sault Ste. Marie, Ontario",2020-02-01,5160.0,2679.0,5.687,high,92.638,True
+"Sioux Lookout, Ontario",2020-02-01,2873.0,2126.0,10.5,high,35.15,True
+"St. John's International, Newfoundland and Labrador",2020-02-01,2633.0,1942.0,8.839,high,35.607,True
+"St. Theresa Point, Manitoba",2020-02-01,240.0,614.0,-9.154,low,-60.91,True
+"Sudbury, Ontario",2020-02-01,2491.0,1749.0,6.75,high,42.385,True
+"Sydney, Nova Scotia",2020-02-01,469.0,235.0,6.119,high,99.184,True
+"Terrace, British Columbia",2020-02-01,1549.0,1039.0,5.557,high,49.045,True
+"Thunder Bay, Ontario",2020-02-01,9212.0,5952.0,7.249,high,54.778,True
+"Timmins, Ontario",2020-02-01,1612.0,1151.0,8.307,high,40.056,True
+"Toronto/Billy Bishop Toronto City, Ontario",2020-02-01,8070.0,4998.0,7.033,high,61.45,True
+"Toronto/Lester B. Pearson International, Ontario",2020-02-01,33017.0,16901.0,16.833,high,95.353,True
+"Vancouver Harbour, British Columbia",2020-02-01,3224.0,1802.0,9.825,high,78.961,True
+"Vancouver International, British Columbia",2020-02-01,23364.0,13151.0,16.434,high,77.665,True
+"Victoria Harbour, British Columbia",2020-02-01,2017.0,1095.0,11.678,high,84.154,True
+"Victoria International, British Columbia",2020-02-01,8392.0,5142.0,12.406,high,63.219,True
+"Wabush, Newfoundland and Labrador",2020-02-01,810.0,573.0,7.314,high,41.312,True
+"Windsor, Ontario",2020-02-01,3196.0,2014.0,5.94,high,58.727,True
+"Winnipeg/St. Andrews, Manitoba",2020-02-01,11212.0,7279.0,9.517,high,54.039,True
+"Yorkton Municipal, Saskatchewan",2020-02-01,781.0,461.0,5.072,high,69.299,True
+"Îles-de-la-Madeleine, Quebec",2020-02-01,370.0,249.0,7.588,high,48.848,True
+"Boundary Bay, British Columbia",2020-01-01,6455.0,13392.0,-22.667,low,-51.8,True
+"Calgary International, Alberta",2020-01-01,18979.0,13043.0,10.005,high,45.51,True
+"Churchill, Manitoba",2020-01-01,325.0,212.0,11.605,high,53.655,True
+"Comox, British Columbia",2020-01-01,1048.0,749.0,5.539,high,39.925,True
+"Edmonton International, Alberta",2020-01-01,10393.0,7453.0,12.552,high,39.452,True
+"Flin Flon, Manitoba",2020-01-01,239.0,135.0,6.181,high,77.693,True
+"Fort McMurray, Alberta",2020-01-01,2341.0,1685.0,7.049,high,38.899,True
+"Fort Nelson, British Columbia",2020-01-01,447.0,305.0,6.48,high,46.689,True
+"Halifax/Robert L. Stanfield International, Nova Scotia",2020-01-01,4915.0,2995.0,18.478,high,64.106,True
+"Kamloops, British Columbia",2020-01-01,3317.0,2383.0,6.547,high,39.222,True
+"Langley, British Columbia",2020-01-01,1740.0,3059.0,-7.968,low,-43.125,True
+"Medicine Hat, Alberta",2020-01-01,2522.0,1569.0,6.295,high,60.755,True
+"Mont-Joli, Quebec",2020-01-01,724.0,485.0,5.997,high,49.15,True
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",2020-01-01,7745.0,5026.0,5.707,high,54.087,True
+"Montréal/Mirabel International, Quebec",2020-01-01,4026.0,2703.0,6.278,high,48.944,True
+"Montréal/Pierre Elliott Trudeau International, Quebec",2020-01-01,18445.0,11383.0,12.439,high,62.039,True
+"Norway House, Manitoba",2020-01-01,303.0,175.0,5.848,high,73.596,True
+"Ottawa/Macdonald-Cartier International, Ontario",2020-01-01,8292.0,5822.0,11.603,high,42.417,True
+"Pitt Meadows, British Columbia",2020-01-01,3545.0,5395.0,-6.589,low,-34.296,True
+"Saint John, New Brunswick",2020-01-01,1433.0,958.0,6.041,high,49.544,True
+"Sault Ste. Marie, Ontario",2020-01-01,3861.0,2113.0,5.23,high,82.737,True
+"Sept-Îles, Quebec",2020-01-01,1790.0,1310.0,8.396,high,36.621,True
+"Sioux Lookout, Ontario",2020-01-01,3173.0,2010.0,15.838,high,57.835,True
+"The Pas, Manitoba",2020-01-01,236.0,131.0,6.173,high,80.191,True
+"Thunder Bay, Ontario",2020-01-01,8016.0,4684.0,8.891,high,71.129,True
+"Tofino, British Columbia",2020-01-01,149.0,269.0,-5.845,low,-44.588,True
+"Toronto/Lester B. Pearson International, Ontario",2020-01-01,35623.0,19272.0,15.438,high,84.845,True
+"Vancouver Harbour, British Columbia",2020-01-01,2775.0,1981.0,5.665,high,40.105,True
+"Vancouver International, British Columbia",2020-01-01,24337.0,14858.0,14.109,high,63.802,True
+"Kingston, Ontario",2019-11-01,1516.0,2480.0,-5.702,low,-38.879,False
+"Muskoka, Ontario",2019-11-01,485.0,1046.0,-11.944,low,-53.623,False
+"Resolute Bay, Nunavut",2019-11-01,152.0,262.0,-59.329,low,-42.094,False
+"Hall Beach, Nunavut",2019-10-01,217.0,98.0,41.86,high,121.63,False
+"Dauphin, Manitoba",2019-09-01,220.0,473.0,-5.096,low,-53.463,False
+"Norman Wells, Northwest Territories",2019-09-01,995.0,502.0,8.31,high,98.107,False
+"Regina International, Saskatchewan",2019-09-01,3909.0,6105.0,-6.341,low,-35.972,False
+"Moosonee, Ontario",2019-08-01,1158.0,772.0,6.5,high,50.076,False
+"Resolute Bay, Nunavut",2019-08-01,469.0,256.0,65.745,high,83.351,False
+"High Level, Alberta",2019-07-01,2975.0,992.0,14.191,high,199.756,False
+"Lloydminster, Alberta",2019-07-01,2148.0,830.0,7.651,high,158.7,False
+"Resolute Bay, Nunavut",2019-07-01,517.0,284.0,64.926,high,81.943,False
+"St-Jean, Quebec",2019-07-01,10297.0,3584.0,13.989,high,187.314,False
+"Sudbury, Ontario",2019-07-01,4740.0,3024.0,8.592,high,56.758,False
+"Calgary International, Alberta",2019-06-01,20235.0,14402.0,9.053,high,40.501,False
+"Hamilton, Ontario",2019-06-01,4059.0,2699.0,18.229,high,50.369,False
+"Montréal/Pierre Elliott Trudeau International, Quebec",2019-06-01,21432.0,15584.0,8.191,high,37.529,False
+"Toronto/Lester B. Pearson International, Ontario",2019-06-01,39044.0,10254.0,33.662,high,280.754,False
+"Vancouver International, British Columbia",2019-06-01,29705.0,13809.0,21.906,high,115.107,False
+"Calgary International, Alberta",2019-05-01,19856.0,13319.0,10.664,high,49.08,False
+"Deer Lake, Newfoundland and Labrador",2019-05-01,1321.0,946.0,8.047,high,39.712,False
+"Edmonton International, Alberta",2019-05-01,11717.0,8431.0,12.421,high,38.968,False
+"Halifax/Robert L. Stanfield International, Nova Scotia",2019-05-01,7613.0,2746.0,37.966,high,177.197,False
+"Hamilton, Ontario",2019-05-01,3518.0,2468.0,15.859,high,42.569,False
+"Lethbridge, Alberta",2019-05-01,2971.0,1530.0,8.331,high,94.232,False
+"Moncton/Greater Moncton International, New Brunswick",2019-05-01,11445.0,7180.0,8.412,high,59.399,False
+"Montréal/Pierre Elliott Trudeau International, Quebec",2019-05-01,19839.0,15244.0,6.76,high,30.14,False
+"Red Deer Regional, Alberta",2019-05-01,7641.0,3944.0,7.15,high,93.749,False
+"Red Lake, Ontario",2019-05-01,2147.0,1403.0,7.16,high,52.978,False
+"Regina International, Saskatchewan",2019-05-01,5836.0,2486.0,12.372,high,134.746,False
+"Sioux Lookout, Ontario",2019-05-01,3634.0,2696.0,10.412,high,34.8,False
+"St. Catharines, Ontario",2019-05-01,4161.0,373.0,15.448,high,1014.94,False
+"Sydney, Nova Scotia",2019-05-01,783.0,207.0,11.83,high,278.339,False
+"Thompson, Manitoba",2019-05-01,2602.0,1935.0,7.234,high,34.478,False
+"Tofino, British Columbia",2019-05-01,875.0,220.0,13.794,high,297.537,False
+"Toronto/Lester B. Pearson International, Ontario",2019-05-01,38841.0,18784.0,18.266,high,106.775,False
+"Vancouver Harbour, British Columbia",2019-05-01,6979.0,4295.0,8.186,high,62.492,False
+"Vancouver International, British Columbia",2019-05-01,28169.0,12928.0,22.274,high,117.895,False
+"Victoria Harbour, British Columbia",2019-05-01,3662.0,2385.0,8.192,high,53.532,False
+"Wabush, Newfoundland and Labrador",2019-05-01,895.0,637.0,7.178,high,40.407,False
+"Abbotsford, British Columbia",2019-04-01,13300.0,20292.0,-9.068,low,-34.457,False
+"Baie-Comeau, Quebec",2019-04-01,853.0,482.0,7.679,high,76.886,False
+"Comox, British Columbia",2019-04-01,1435.0,863.0,8.335,high,66.205,False
+"Edmonton International, Alberta",2019-04-01,11204.0,8296.0,11.342,high,35.058,False
+"Mont-Joli, Quebec",2019-04-01,797.0,466.0,8.033,high,71.097,False
+"Montréal/Mirabel International, Quebec",2019-04-01,6490.0,2702.0,13.851,high,140.22,False
+"St. Catharines, Ontario",2019-04-01,3238.0,638.0,10.381,high,407.399,False
+"Toronto/Lester B. Pearson International, Ontario",2019-04-01,37406.0,19499.0,16.374,high,91.835,False
+"Vancouver International, British Columbia",2019-04-01,26242.0,12871.0,20.373,high,103.892,False
+"Whitehorse/Erik Nielsen International, Yukon",2019-04-01,5855.0,3235.0,17.432,high,80.966,False
+"Windsor, Ontario",2019-04-01,3087.0,545.0,22.218,high,466.671,False
+"Winnipeg/St. Andrews, Manitoba",2019-04-01,10915.0,8322.0,5.981,high,31.166,False
+"Îles-de-la-Madeleine, Quebec",2019-04-01,382.0,287.0,5.486,high,33.276,False
+"Flin Flon, Manitoba",2019-03-01,283.0,628.0,-8.437,low,-54.958,False
+"Montréal/Pierre Elliott Trudeau International, Quebec",2019-03-01,20048.0,39354.0,-17.534,low,-49.057,False
+"Rankin Inlet, Nunavut",2019-03-01,833.0,1248.0,-8.531,low,-33.237,False
+"St. Anthony, Newfoundland and Labrador",2019-03-01,352.0,239.0,7.688,high,47.566,False
+"Toronto/Lester B. Pearson International, Ontario",2019-03-01,38804.0,61087.0,-11.498,low,-36.478,False
+"Abbotsford, British Columbia",2019-02-01,8264.0,13235.0,-10.116,low,-37.56,False
+"Kitchener/Waterloo, Ontario",2019-02-01,7478.0,12058.0,-6.793,low,-37.982,False
+"Kuujjuaq, Quebec",2019-02-01,738.0,1201.0,-9.874,low,-38.551,False
+"Langley, British Columbia",2019-02-01,2153.0,6466.0,-15.649,low,-66.704,False
+"Lourdes-de-Blanc-Sablon, Quebec",2019-02-01,420.0,604.0,-5.644,low,-30.477,False
+"Medicine Hat, Alberta",2019-02-01,1350.0,2431.0,-7.764,low,-44.475,False
+"Montréal/Pierre Elliott Trudeau International, Quebec",2019-02-01,17078.0,29023.0,-13.799,low,-41.157,False
+"Muskoka, Ontario",2019-02-01,280.0,494.0,-8.811,low,-43.36,False
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",2019-02-01,5310.0,7629.0,-6.735,low,-30.398,False
+"Chicoutimi/St-Honoré, Quebec",2019-01-01,835.0,2932.0,-10.256,low,-71.522,False
+"Kitchener/Waterloo, Ontario",2019-01-01,7119.0,13256.0,-8.871,low,-46.298,False
+"Montréal (St-Hubert)/Montréal Metropolitan, Quebec",2019-01-01,4450.0,6648.0,-5.158,low,-33.066,False
+"Montréal/Pierre Elliott Trudeau International, Quebec",2019-01-01,18503.0,37895.0,-18.633,low,-51.174,False
+"Oshawa, Ontario",2019-01-01,3388.0,6816.0,-6.653,low,-50.292,False
+"Ottawa/Gatineau, Quebec",2019-01-01,1866.0,4429.0,-13.78,low,-57.864,False
+"Rankin Inlet, Nunavut",2019-01-01,817.0,1442.0,-12.046,low,-43.346,False
+"Saskatoon/John G. Diefenbaker International, Saskatchewan",2019-01-01,6766.0,10195.0,-7.619,low,-33.631,False
+"St-Jean, Quebec",2019-01-01,391.0,945.0,-11.593,low,-58.631,False
+"Toronto/Billy Bishop Toronto City, Ontario",2019-01-01,8034.0,12730.0,-6.527,low,-36.889,False
+"Victoria Harbour, British Columbia",2019-01-01,2056.0,3187.0,-8.446,low,-35.486,False
+"Îles-de-la-Madeleine, Quebec",2019-01-01,347.0,555.0,-8.915,low,-37.425,False

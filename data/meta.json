@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-14 12:23 UTC",
+  "first_month": "2019-01",
+  "last_month": "2026-09",
+  "airports": 126,
+  "best_model": "ensemble",
+  "explained_model": "random_forest",
+  "backtest_origins": [
+    "2024-09",
+    "2025-03",
+    "2025-09"
+  ],
+  "horizon": 12,
+  "interval": 0.8,
+  "anomalies": 889,
+  "anomalies_last12": 31
+}
